@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T14:16:44.962441",
-  "count": 4113,
+  "updated_at": "2026-11-28T15:16:32.536579",
+  "count": 4115,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -137623,6 +137623,69 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "1 Lucent33 (Long Island City) 1 Bed 1 Bath Occupancy: Starting January 2027 Term: Long Term (1 Year) 2 Calvert",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29145710265098449",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 900,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "walk-in closet",
+        "shared bathroom",
+        "laundromat nearby",
+        "near transit"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Telugu-speaking household",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29145710265098449",
+      "posted_at": "Saturday 28 November 2026 at 15:06",
+      "first_scraped_at": "2026-11-28T23:06:53.202504+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "\ud835\uddee \ud835\udfee\ud835\uddd5/\ud835\udfed\ud835\uddd5 \ud835\uddd4\ud835\uddfd\ud835\uddee\ud835\uddff\ud835\ude01\ud835\uddfa\ud835\uddf2\ud835\uddfb\ud835\ude01 \ud835\udde7\ud835\uddf2\ud835\uddf9\ud835\ude02\ud835\uddf4\ud835\ude02-\ud835\udde6\ud835\uddfd\ud835\uddf2\ud835\uddee\ud835\uddf8\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\udddb\ud835\uddfc\ud835\ude02\ud835\ude00\ud835\uddf2\ud835\uddf5\ud835\uddfc\ud835\uddf9\ud835\uddf1 \ud835\udddd\ud835\uddfc\ud835\ude02\ud835\uddff\ud835\uddfb\ud835\uddee\ud835\uddf9 \ud835\udde6\ud835\uddfe\ud835\ude02\ud835\uddee\ud835\uddff\ud835\uddf2, \ud835\udddd\ud835\uddf2\ud835\uddff\ud835\ude00\ud835\uddf2\ud835\ude06 \ud835\uddd6\ud835\uddf6\ud835\ude01\ud835\ude06 $900/\ud835\uddfa\ud835\uddfc \ud835\udde0\ud835\uddfc\ud835\ude03\ud835\uddf2 \ud835\uddf6\ud835\uddfb \ud835\uddd7\ud835\uddf2\ud835\uddf0 \ud835\udfed A private bedroom with a walk-in",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29145660675103408",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "shared_bathroom"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29145660675103408",
+      "posted_at": "Saturday 28 November 2026 at 14:58",
+      "first_scraped_at": "2026-11-28T23:06:53.202504+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "have private room available with sharing bathroom in 3 bedroom 2 bathroom apartment Immediately move in 15 min to Jsq",
+      "group_id": "765841576845364"
     }
   ]
 }
