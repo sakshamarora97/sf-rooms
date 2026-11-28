@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T11:08:26.239939",
-  "count": 4106,
+  "updated_at": "2026-11-28T12:07:49.813921",
+  "count": 4107,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -137357,6 +137357,40 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "1st 2027 July 31st 2027. Opportunity to join lease after sublet term is completed, longer term applicant preferred. Monthly rent:",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2815846228811181",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 2700,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "laundry_on_site",
+        "fiber_optic_internet",
+        "on_street_parking",
+        "furnished",
+        "near_public_transit"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Courtyard tenants are quiet scholars, postdocs, professionals; pets not allowed",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2815846228811181",
+      "posted_at": "Saturday 28 November 2026 at 11:44",
+      "first_scraped_at": "2026-11-28T20:00:02.304866+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "fully-furnished 1BR half-duplex apartment very near campus. $2,700/month. Available starting now or January 1. Located in a quiet residential neighborhood",
+      "group_id": "128476910881473"
     }
   ]
 }
