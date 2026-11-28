@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T14:06:24.818501",
-  "count": 3930,
+  "updated_at": "2026-11-28T15:06:48.664825",
+  "count": 3933,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125277,6 +125277,92 @@
       "first_scraped_at": "2026-11-28T21:00:05.496820+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "is Kate, I\u2019m 23 and a UC Berkeley grad. I\u2019m currently working at cal doing psych research and I\u2019m looking",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2077533349604903",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-05-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Searching for a room in San Francisco within a $800/month budget, utilities included; planning to move by May 2027.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2077533349604903",
+      "posted_at": "Saturday 28 November 2026 at 14:34",
+      "first_scraped_at": "2026-11-28T23:00:02.344736+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for rent in San Francisco for $800 max monthly with utilities included, Just browsing to see what's out there as",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2077527469605491",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1200,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Oakland"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Prefers queer and POC roommates; has an ESA cat.",
+      "reason": null,
+      "age": 21,
+      "bio": "21-year-old barista who is outgoing but values personal space; neurodivergent and prefers structured household responsibilities.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2077527469605491",
+      "posted_at": "Saturday 28 November 2026 at 14:27",
+      "first_scraped_at": "2026-11-28T23:00:02.344736+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name is Kaiyn, I\u2019m 21, and I\u2019m currently working as a barista. I\u2019m looking for a private room in an",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1429652845601625",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-09",
+      "move_out_date": "2027-04-30",
+      "budget_min": 1300,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "He is a student research fellow at LBL for the semester, quiet and clean.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1429652845601625",
+      "posted_at": "Saturday 28 November 2026 at 14:18",
+      "first_scraped_at": "2026-11-28T23:00:02.344736+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "is looking for a sublet for Spring 2027 from Jan to end of April. Looking for a private room in",
       "group_id": "558742412692677"
     }
   ]
