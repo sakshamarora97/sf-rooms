@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T09:06:25.281575",
-  "count": 4101,
+  "updated_at": "2026-11-28T10:06:29.958700",
+  "count": 4102,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -137191,6 +137191,34 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": ":37 Grand View Terrace -37 Grand View Ter, San Francisco, CA 9411 Open house Saturdays and by appointment Top floor",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1429429652290611",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1429429652290611",
+      "posted_at": "Saturday 28 November 2026 at 08:32",
+      "first_scraped_at": "2026-11-28T18:00:02.840084+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "UC Berkeley 2B1B Brand-New Apartment! Only a 8minute walk to UC Berkeley and bart! Brand-new, semi-furnished 2-bedroom, 1-bathroom apartment See",
+      "group_id": "558742412692677"
     }
   ]
 }
