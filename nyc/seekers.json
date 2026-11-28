@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T09:13:56.054979",
-  "count": 1358,
+  "updated_at": "2026-11-28T10:13:57.388380",
+  "count": 1360,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -42305,6 +42305,68 @@
       "first_scraped_at": "2026-11-28T17:06:29.980651+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "female looking for a room to rent with a lease starting in Jan. Ideally close to either Journal Square, Newport,",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2955585671474364",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Newport",
+        "Jersey City",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Working professional seeking a private room; clean, respectful, responsible, fun, and easygoing; vegetarian, prefers safe, well-maintained apartment near transit.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2955585671474364",
+      "posted_at": "Saturday 28 November 2026 at 09:11",
+      "first_scraped_at": "2026-11-28T18:06:34.702198+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "am a working professional looking for a private room in Newport, Jersey City, or nearby, ideally starting around mid-December/January 1.",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "29143629838639825",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a woman",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29143629838639825",
+      "posted_at": "Saturday 28 November 2026 at 09:59",
+      "first_scraped_at": "2026-11-28T18:06:34.702198+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "here have a room for rent in Jersey City? Preferably close to the train?",
       "group_id": "765841576845364"
     }
   ]
