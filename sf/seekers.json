@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T12:07:49.813921",
-  "count": 3929,
+  "updated_at": "2026-11-28T13:06:12.111031",
+  "count": 3930,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125250,6 +125250,34 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "in Dec/Jan Hey! Looking for a month to month sublease starting in December or the beginning of January! Ideal location",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1429604742273102",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 23,
+      "bio": "Recent UC Berkeley graduate working at Cal doing psychology research. Quiet, clean, active outdoors person who enjoys running, climbing, hiking, sewing and crafts.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1429604742273102",
+      "posted_at": "Saturday 28 November 2026 at 12:51",
+      "first_scraped_at": "2026-11-28T21:00:05.496820+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "is Kate, I\u2019m 23 and a UC Berkeley grad. I\u2019m currently working at cal doing psych research and I\u2019m looking",
+      "group_id": "558742412692677"
     }
   ]
 }
