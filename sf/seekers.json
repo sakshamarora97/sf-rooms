@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T10:06:29.958700",
-  "count": 3925,
+  "updated_at": "2026-11-28T11:08:26.239939",
+  "count": 3926,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125126,6 +125126,34 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "housing! Hi everyone! My three friends and I are looking for a 4 bedroom house or apartment to rent from",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2077380542953517",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-06-12",
+      "move_out_date": "2026-08-10",
+      "budget_min": null,
+      "budget_max": 3500,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": [
+        "Financial District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "Seeking short-term housing for a summer internship in the Financial District; budget $3500/month.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2077380542953517",
+      "posted_at": "Saturday 28 November 2026 at 10:38",
+      "first_scraped_at": "2026-11-28T19:00:02.677313+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "place from June 12th through August 10th in going to be interning in the financial district budget is 3500$ a",
+      "group_id": "242765489748374"
     }
   ]
 }
