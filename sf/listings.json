@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T16:05:39.673870",
-  "count": 4114,
+  "updated_at": "2026-11-28T17:06:40.785531",
+  "count": 4115,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -137627,6 +137627,36 @@
       "first_scraped_at": "2026-11-28T23:00:02.344736+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "Available ASAP I'm looking for someone (FEMALE) to take over my master bedroom sublease in Berkeley. I need to move",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1429745985592311",
+      "post_type": "listing",
+      "listing_type": null,
+      "duration_type": "long_term",
+      "rent": 2417,
+      "neighborhood": "Oakland",
+      "area": "East Bay",
+      "available_from": "2026-12-01",
+      "available_until": "2027-08-31",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "garage_parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1429745985592311",
+      "posted_at": "Saturday 28 November 2026 at 17:01",
+      "first_scraped_at": "2026-11-29T01:00:04.927123+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "takeover my 1b1b apartment in 94606. Dec 2026 to Aug 2027, can extend. Rent 2417/mo. Garage Parking +180.",
       "group_id": "558742412692677"
     }
   ]

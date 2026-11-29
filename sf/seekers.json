@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T16:05:39.673870",
-  "count": 3933,
+  "updated_at": "2026-11-28T17:06:40.785531",
+  "count": 3934,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125364,6 +125364,42 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "is looking for a sublet for Spring 2027 from Jan to end of April. Looking for a private room in",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2077589706265934",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-01-01",
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "studio",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Hayes Valley",
+        "Castro",
+        "Noe Valley",
+        "South Beach",
+        "Rincon Hill",
+        "Embarcadero"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "23-year-old starting a full-time job in San Francisco in January; seeking a long-term studio or private room with private bath.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2077589706265934",
+      "posted_at": "Saturday 28 November 2026 at 16:07",
+      "first_scraped_at": "2026-11-29T01:00:04.927123+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "studio or room with private bath in SF, Jan 1 Hey! I'm 23 and starting a full-time job in SF",
+      "group_id": "242765489748374"
     }
   ]
 }
