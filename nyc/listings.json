@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-29T13:15:02.578583",
-  "count": 4164,
+  "updated_at": "2026-11-29T14:15:00.974802",
+  "count": 4165,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -139341,6 +139341,41 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "LONG ISLAND CITY (HUNTERS POINT SOUTH) 2 Beds 2 Bath (Furnished or unfurnished) Devastated to be leaving this apartment. We",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2294075304490597",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": 2024,
+      "neighborhood": "Hell's Kitchen",
+      "area": "Manhattan",
+      "available_from": "2026-12-16",
+      "available_until": "2027-01-20",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "furnished_living_room",
+        "dine-in_kitchen",
+        "hardwood_floors",
+        "high_speed_wifi",
+        "utilities_included",
+        "cleaning_of_shared_areas"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2294075304490597",
+      "posted_at": "Sunday 29 November 2026 at 12:53",
+      "first_scraped_at": "2026-11-29T22:07:26.106271+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in Hell's Kitchen $2,024/mo all-in Move in Dec 16 to Jan 20 flexible lease length Large south-facing room (165 sq",
+      "group_id": "149460102285472"
     }
   ]
 }
