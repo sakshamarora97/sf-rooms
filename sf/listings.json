@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T07:06:56.471144",
-  "count": 4126,
+  "updated_at": "2026-11-29T08:06:27.228236",
+  "count": 4128,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -138013,6 +138013,67 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Polk St. Washington St. (Polk Gulch/Russian Hill/Nob Hill neighbourhoods) 2 bed 2.5 bath Rent: $2,600 (negotiable for right tenant) In-unit",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4808079372760398",
+      "post_type": "listing",
+      "listing_type": null,
+      "duration_type": null,
+      "rent": 1915,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": null,
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": null,
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4808079372760398",
+      "posted_at": "Sunday 29 November 2026 at 02:15",
+      "first_scraped_at": "2026-11-29T16:00:03.703732+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": null,
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1430361842197392",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1378,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": "2027-06-01",
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bike_racks",
+        "gas_stove",
+        "heating",
+        "on_site_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1430361842197392",
+      "posted_at": "Sunday 29 November 2026 at 07:32",
+      "first_scraped_at": "2026-11-29T16:00:03.703732+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for \u201927 Spring semester Hello! I am subletting a fully furnished single in a 2 bedroom apartment in Berkeley southside",
+      "group_id": "558742412692677"
     }
   ]
 }
