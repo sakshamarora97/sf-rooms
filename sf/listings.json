@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T20:06:27.978639",
-  "count": 4117,
+  "updated_at": "2026-11-28T21:06:39.398233",
+  "count": 4118,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -137723,6 +137723,34 @@
       "first_scraped_at": "2026-11-29T04:00:03.157430+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "for a second person to fill in a furnished room in a 2 bed/2 bath apartment with a female student!",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4807697139465288",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 4800,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": "2026-12-01",
+      "available_until": "2027-01-31",
+      "unit_config": "2B2B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4807697139465288",
+      "posted_at": "Saturday 28 November 2026 at 19:07",
+      "first_scraped_at": "2026-11-29T05:00:04.191640+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "apartment for sublease December January, flexible dates $4,800/month utilities Subleasing my furnished 2-bed, 2-bath apartment at 561 Minna St, San",
       "group_id": "2176716625896699"
     }
   ]
