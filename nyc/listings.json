@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-29T08:13:51.316167",
-  "count": 4145,
+  "updated_at": "2026-11-29T09:12:53.560771",
+  "count": 4147,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -138673,6 +138673,72 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Crown Heights 1060 Pacific St Unit 1001 (10th floor, unique layout) 1 Bed 1 Bath 481 SF Private Terrace $4,500",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2293828561181938",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 3260,
+      "neighborhood": "Harlem",
+      "area": "Manhattan",
+      "available_from": "2026-12-01",
+      "available_until": "2027-01-01",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "pet_friendly"
+      ],
+      "utilities_included": true,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2293828561181938",
+      "posted_at": "Sunday 29 November 2026 at 07:33",
+      "first_scraped_at": "2026-11-29T17:06:29.403140+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "1st! 1 bed 1 bath available Dec 1st or latest Dec 15th. West Harlem. Pet friendly. $3260 utilities included! One",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29153375434331932",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 3627,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-03",
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "manhattan_skyline_view",
+        "hudson_river_view",
+        "bay_windows",
+        "hardwood_floors",
+        "3_closets",
+        "laundry_on_same_floor",
+        "doorman"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Newport Pacific",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29153375434331932",
+      "posted_at": "Sunday 29 November 2026 at 08:53",
+      "first_scraped_at": "2026-11-29T17:06:29.403140+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Bath in Newport, Jersey City Available for Immediate December Move-in Newport Pacific, 25 River Drive South, Jersey City, NJ 07310",
+      "group_id": "765841576845364"
     }
   ]
 }
