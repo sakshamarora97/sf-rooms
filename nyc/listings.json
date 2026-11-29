@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T17:15:37.955915",
-  "count": 4120,
+  "updated_at": "2026-11-28T18:14:59.342120",
+  "count": 4121,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -137849,6 +137849,45 @@
       "first_scraped_at": "2026-11-29T01:06:45.249388+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "Fully Furnished Apartment Jersey City Heights (Contact Owner Directly: +19086711989 No WhatsApp) Rent: $850 plus utilities Deposit: $1.5k Location: Jersey",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29146813521654790",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2200,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "balcony",
+        "in_unit_laundry",
+        "dishwasher",
+        "central_heating",
+        "air_conditioning",
+        "gym",
+        "rooftop_deck",
+        "swimming_pool",
+        "shuttle_to_PATH",
+        "near_retail"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29146813521654790",
+      "posted_at": "Saturday 28 November 2026 at 18:06",
+      "first_scraped_at": "2026-11-29T02:06:15.986267+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Available in Luxury 2B2B Apartment Jersey City Looking for someone to take over a spacious master bedroom with an attached",
       "group_id": "765841576845364"
     }
   ]
