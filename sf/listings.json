@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T11:06:58.941600",
-  "count": 4133,
+  "updated_at": "2026-11-29T12:06:48.770009",
+  "count": 4135,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -138244,6 +138244,67 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "a 4b2ba! I\u2019m moving out of this cozy spot and we\u2019re seeking our next flatmate! Rent: $882 Utilities: ~100 Location:",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4808600736041595",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1200,
+      "neighborhood": "Pacific Heights",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-01-12",
+      "unit_config": "5B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 4,
+      "amenities": [
+        "street_parking",
+        "laundry_in_basement"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 guys and 2 girls",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4808600736041595",
+      "posted_at": "Sunday 29 November 2026 at 10:34",
+      "first_scraped_at": "2026-11-29T20:00:07.040026+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "room in a 5 bed 2 bath for about 2 months. Currently 2 guys and 2 girls are living here",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2078555706169334",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "No roommates; seeking sublessee; pets OK",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2078555706169334",
+      "posted_at": "Sunday 29 November 2026 at 11:25",
+      "first_scraped_at": "2026-11-29T20:00:07.040026+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "here! I\u2019m looking for someone that will sublease my place it is furnished pet friendly and has in unit laundry",
+      "group_id": "242765489748374"
     }
   ]
 }
