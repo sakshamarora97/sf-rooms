@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-29T07:14:18.493482",
-  "count": 1377,
+  "updated_at": "2026-11-29T08:13:51.316167",
+  "count": 1378,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -42899,6 +42899,36 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "months rent UES up to 4k pls",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2293811741183620",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-02-01",
+      "budget_min": 1000,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Guy",
+      "reason": null,
+      "age": null,
+      "bio": "French man seeking a one-month room rental in Brooklyn in January; flexible on dates.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2293811741183620",
+      "posted_at": "Sunday 29 November 2026 at 07:14",
+      "first_scraped_at": "2026-11-29T16:06:32.249997+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "guy looking for a room to rent in Brooklyn for 1 month in January can be a little more I",
+      "group_id": "149460102285472"
     }
   ]
 }
