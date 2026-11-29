@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T08:06:27.228236",
-  "count": 3946,
+  "updated_at": "2026-11-29T09:06:24.353721",
+  "count": 3947,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125783,6 +125783,34 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "name is Hudson. I am moving to the San Fransisco area because it is my dream city, and I just",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1430433925523517",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1400,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female",
+      "reason": "student",
+      "age": 21,
+      "bio": "Fourth-year civil engineering undergraduate returning from a semester abroad, seeking a private room for Spring; enjoys drawing, hiking, and climbing.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1430433925523517",
+      "posted_at": "Sunday 29 November 2026 at 09:02",
+      "first_scraped_at": "2026-11-29T17:00:02.183827+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "27 housing! Hi! My name is Jin, I'm 21F and a 4th year civil engineering undergrad returning from a semester",
+      "group_id": "558742412692677"
     }
   ]
 }
