@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T21:06:39.398233",
-  "count": 3938,
+  "updated_at": "2026-11-28T22:05:55.781166",
+  "count": 3939,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125530,6 +125530,45 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "all! my name is sam, 26 y/o guy looking for a place in the city to call home! mission/castro/hayes valley",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4807775036124165",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-03",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Hayes Valley",
+        "Lower Haight",
+        "NoPa",
+        "Nob Hill",
+        "North Beach",
+        "Marina",
+        "Inner Sunset",
+        "Richmond District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Single; no pets",
+      "reason": "relocation",
+      "age": 25,
+      "bio": "Recent UC San Diego graduate, self-employed in AI, works from coworking spaces, active lifestyle, no pets.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4807775036124165",
+      "posted_at": "Saturday 28 November 2026 at 20:37",
+      "first_scraped_at": "2026-11-29T06:00:03.982095+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a room in SF, move in Dec 3, up to $1,500 Hey! I'm Jon, 25, a recent UC San Diego",
+      "group_id": "2176716625896699"
     }
   ]
 }
