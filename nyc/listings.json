@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T20:15:39.787612",
-  "count": 4125,
+  "updated_at": "2026-11-28T21:16:03.409564",
+  "count": 4126,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -138032,6 +138032,40 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "roommate: 2 bed 2 bath in North Bergen, NJ about $1,775 each January move-in Hi everyone! I'm Ananay. I'm finishing",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2293295904568537",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1280,
+      "neighborhood": "Prospect Heights",
+      "area": "Brooklyn",
+      "available_from": "2026-12-17",
+      "available_until": "2027-03-01",
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "rooftop",
+        "closet",
+        "natural_light",
+        "near_public_transport",
+        "near_park"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with two roommates; wants no men, queer friendly; no pets",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2293295904568537",
+      "posted_at": "Saturday 28 November 2026 at 19:55",
+      "first_scraped_at": "2026-11-29T05:06:44.705438+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "HEIGHTS BEDROOM AVAILABLE DEC 17 or JAN 1 (flexible move-in) UPDATE: Just wanted to give an update that my roommate",
+      "group_id": "149460102285472"
     }
   ]
 }
