@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T14:07:20.986699",
-  "count": 4140,
+  "updated_at": "2026-11-29T15:07:04.601925",
+  "count": 4141,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -138481,6 +138481,38 @@
       "first_scraped_at": "2026-11-29T22:00:02.788614+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Inner Richmond, San Francisco December 25 January 24 $1,500 (all utilities included) I\u2019m subleasing my fully furnished private room for",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2078700932821478",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2800,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": "2026-12-01",
+      "available_until": "2027-03-01",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "parking",
+        "private_bathroom"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2078700932821478",
+      "posted_at": "Sunday 29 November 2026 at 14:57",
+      "first_scraped_at": "2026-11-29T23:00:04.886858+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in Nob Hill (Powell Pine) $2,800/month. Move-in December 1, through March 1. 3-bed/2-bath, 1,590 sqft, fully furnished, private bathroom, in-unit",
       "group_id": "242765489748374"
     }
   ]
