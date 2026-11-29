@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T17:06:40.785531",
-  "count": 3934,
+  "updated_at": "2026-11-28T18:06:11.151346",
+  "count": 3936,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -125399,6 +125399,67 @@
       "first_scraped_at": "2026-11-29T01:00:04.927123+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "studio or room with private bath in SF, Jan 1 Hey! I'm 23 and starting a full-time job in SF",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2077642222927349",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-05-31",
+      "budget_min": 1500,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "25-year-old student; wants female roommates only",
+      "reason": "student",
+      "age": 25,
+      "bio": "25-year-old full-time cinema student at SFSU who works on campus. Clean, respectful, easygoing; enjoys watching movies.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2077642222927349",
+      "posted_at": "Saturday 28 November 2026 at 17:26",
+      "first_scraped_at": "2026-11-29T02:00:03.906072+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Private Room February\u2013May 2027 Hi everyone! I'm a 25-year-old full-time Cinema student at SFSU and also work on campus. I'm",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2077613172930254",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Potrero Hill",
+        "Nob Hill",
+        "SoMa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two people; wants young female roommates",
+      "reason": null,
+      "age": null,
+      "bio": "Two outgoing people seeking sociable, clean roommates; enjoy workout classes, food runs and concerts.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2077613172930254",
+      "posted_at": "Saturday 28 November 2026 at 16:43",
+      "first_scraped_at": "2026-11-29T02:00:03.906072+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "female roomies in sf hii we're looking for young female roommates to house with! we're both outgoing and we want",
       "group_id": "242765489748374"
     }
   ]
