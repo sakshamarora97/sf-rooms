@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T18:14:59.342120",
-  "count": 4121,
+  "updated_at": "2026-11-28T19:16:07.864804",
+  "count": 4123,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -137889,6 +137889,74 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Available in Luxury 2B2B Apartment Jersey City Looking for someone to take over a spacious master bedroom with an attached",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29146871204982355",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 950,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "balcony",
+        "wifi_included"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Any gender welcome",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29146871204982355",
+      "posted_at": "Saturday 28 November 2026 at 18:15",
+      "first_scraped_at": "2026-11-29T03:06:30.309439+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "for Rent Available January 2027 Two private bedrooms are available in a 3-bedroom, 2-bathroom house a short walk from the",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "28542091648802355",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1400,
+      "neighborhood": "Bushwick",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "private_bathroom",
+        "shared_kitchen",
+        "common_areas",
+        "rooftop",
+        "roommate_matching",
+        "modern_layouts"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28542091648802355",
+      "posted_at": "Saturday 28 November 2026 at 16:18",
+      "first_scraped_at": "2026-11-29T03:06:30.309439+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "BATHROOMS FROM $1,400 334 Evergreen Avenue, Brooklyn, NY ONLY 4 ROOMS REMAINING! Looking for a beautiful apartment in Bushwick without",
+      "group_id": "812568135514746"
     }
   ]
 }
