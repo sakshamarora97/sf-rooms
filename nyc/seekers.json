@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T21:16:03.409564",
-  "count": 1370,
+  "updated_at": "2026-11-28T22:16:11.146902",
+  "count": 1371,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -42678,6 +42678,42 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "near Lincoln Center Jan-July Looking for a 1-bedroom or studio apartment, Furnished long term sublet/ Air B&B etc, located in",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2293169417914519",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Midtown",
+        "Midtown East",
+        "Murray Hill",
+        "Upper East Side",
+        "Astoria",
+        "Long Island City"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "22-year-old relocating from Sydney to start a full-time finance role in Midtown; tidy, gym-oriented, laid-back and sociable.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2293169417914519",
+      "posted_at": "Saturday 28 November 2026 at 16:49",
+      "first_scraped_at": "2026-11-29T06:06:00.782150+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Nikhil, 22, moving from Sydney, Australia to NYC in February for a full-time finance role in Midtown Manhattan, and I\u2019m",
+      "group_id": "149460102285472"
     }
   ]
 }
