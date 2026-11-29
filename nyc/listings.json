@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-28T16:13:59.942645",
-  "count": 4119,
+  "updated_at": "2026-11-28T17:15:37.955915",
+  "count": 4120,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -137812,6 +137812,44 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "roommate! Manhattan Upper West Side, great neighborhood 235 West 109th Street The lease start date must be between December 3",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29146321805037295",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 850,
+      "neighborhood": "The Heights",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "central_ac",
+        "heating",
+        "fully_equipped_kitchen",
+        "furnished",
+        "fridge",
+        "oven",
+        "stove",
+        "microwave"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29146321805037295",
+      "posted_at": "Saturday 28 November 2026 at 16:48",
+      "first_scraped_at": "2026-11-29T01:06:45.249388+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Fully Furnished Apartment Jersey City Heights (Contact Owner Directly: +19086711989 No WhatsApp) Rent: $850 plus utilities Deposit: $1.5k Location: Jersey",
+      "group_id": "765841576845364"
     }
   ]
 }
