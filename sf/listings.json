@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-28T18:06:11.151346",
-  "count": 4115,
+  "updated_at": "2026-11-28T19:06:25.428388",
+  "count": 4116,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -137657,6 +137657,40 @@
       "first_scraped_at": "2026-11-29T01:00:04.927123+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "takeover my 1b1b apartment in 94606. Dec 2026 to Aug 2027, can extend. Rent 2417/mo. Garage Parking +180.",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1429817058918537",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_microwave",
+        "private_fridge",
+        "fully_furnished",
+        "laundry",
+        "wifi"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "LLM student; wants girl identified roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1429817058918537",
+      "posted_at": "Saturday 28 November 2026 at 19:01",
+      "first_scraped_at": "2026-11-29T03:00:05.277019+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "BERKELEY 10 MINS WALKING DISTANCE MOVE IN SPRING (Jan 2027) Hi, I am an LLM student at UC Berkeley now",
       "group_id": "558742412692677"
     }
   ]
