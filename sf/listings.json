@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T16:07:57.557520",
-  "count": 4142,
+  "updated_at": "2026-11-29T17:07:40.026405",
+  "count": 4143,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -138552,6 +138552,37 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "for a place to live in San Francisco that's affordable, easy, and full of awesome people? Check out Hive Coliving,",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2817184472010690",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 2190,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "on-site laundry",
+        "gated parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "UC Berkeley students; seeks quiet, considerate tenants; no pets allowed",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2817184472010690",
+      "posted_at": "Sunday 29 November 2026 at 16:27",
+      "first_scraped_at": "2026-11-30T01:00:01.233724+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "Bedroom Apartment (1 bedroom 1 living room 1 bathroom) Prime UC Berkeley, Downtown Berkeley, Gourmet Ghetto Location (Northside) **Room Apartment",
+      "group_id": "128476910881473"
     }
   ]
 }

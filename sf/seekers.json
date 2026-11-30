@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T16:07:57.557520",
-  "count": 3956,
+  "updated_at": "2026-11-29T17:07:40.026405",
+  "count": 3957,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -126094,6 +126094,38 @@
       "first_scraped_at": "2026-11-30T00:00:01.690763+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "room, move-in Dec 1 (latest Dec 12) Hi everyone! I'm looking for a private room to rent, long-term. Ideally moving",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4808840639350938",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "studio",
+        "private_room"
+      ],
+      "preferred_neighborhoods": [
+        "Union Square",
+        "Sunnyvale"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; wants all-male apartment with working professionals",
+      "reason": null,
+      "age": null,
+      "bio": "Male seeking short-term accommodation (4\u20136 months) in Downtown San Francisco or Sunnyvale; prefers studio or private room with attached bath, in-unit laundry, and all-male working-professional household.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4808840639350938",
+      "posted_at": "Sunday 29 November 2026 at 15:39",
+      "first_scraped_at": "2026-11-30T01:00:01.233724+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "male friend Looking for short-term accommodation (preferably a sublet or lease transfer for 4\u20136 months) in Downtown San Francisco or",
       "group_id": "2176716625896699"
     }
   ]
