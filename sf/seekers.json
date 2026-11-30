@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T18:07:27.325888",
-  "count": 3958,
+  "updated_at": "2026-11-29T19:10:01.764544",
+  "count": 3960,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -126159,6 +126159,67 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "2B/1B or 2B/2B in North Berkeley or downtown Berkeley. Its for me and my friend. Please let me know if",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1430779072155669",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-04-30",
+      "budget_min": 1200,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "private_room",
+        "double"
+      ],
+      "preferred_neighborhoods": [
+        "North Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Seeking a private or double room near campus for Spring 2027 sublet (Jan\u2013Apr). Shared bathroom acceptable; budget about $1200/month.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1430779072155669",
+      "posted_at": "Sunday 29 November 2026 at 18:23",
+      "first_scraped_at": "2026-11-30T03:00:04.015489+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "looking for a sublet for Spring 2027 from Jan to end of April. Ideally a private room, though also considering",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4441075379536546",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4441075379536546",
+      "posted_at": "Sunday 29 November 2026 at 19:03",
+      "first_scraped_at": "2026-11-30T03:00:04.015489+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "rent near 94404 I need to rent a private room near 94404 from feb 1st(can negociate). If anyone have please",
+      "group_id": "1511607562483357"
     }
   ]
 }
