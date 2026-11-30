@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T20:08:40.838774",
-  "count": 3960,
+  "updated_at": "2026-11-29T21:09:36.030008",
+  "count": 3962,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -126220,6 +126220,65 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "rent near 94404 I need to rent a private room near 94404 from feb 1st(can negociate). If anyone have please",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4809037765997892",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-01-24",
+      "move_out_date": "2026-04-17",
+      "budget_min": 2300,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "2B"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two people; one female roommate",
+      "reason": "internship",
+      "age": null,
+      "bio": "Two interns seeking a 2-bedroom sublet in San Francisco from Jan 24 to Apr 17; prefer in-unit laundry; budget about $2,300/month.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4809037765997892",
+      "posted_at": "Sunday 29 November 2026 at 19:49",
+      "first_scraped_at": "2026-11-30T05:00:02.954659+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "my female roommate are looking for a 2 bedroom apartment to sublet from January 24th to April 17 while we",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2078742272817344",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "1B1B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeker looking to take over a lease in Mission Bay, open to a private 1B1B in a 2B2B or an entire 2B2B; flexible timing and willing to offer a one-time financial incentive.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2078742272817344",
+      "posted_at": "Sunday 29 November 2026 at 16:05",
+      "first_scraped_at": "2026-11-30T05:00:02.954659+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "lease takeover in Mission Bay! I'm looking to take over a lease for either: A private bedroom and bathroom (1B1B)",
+      "group_id": "242765489748374"
     }
   ]
 }
