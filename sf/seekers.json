@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T15:07:04.601925",
-  "count": 3955,
+  "updated_at": "2026-11-29T16:07:57.557520",
+  "count": 3956,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -126055,6 +126055,46 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking for housing in the Berkeley area and I've been using Housing Helper to find a place, and have had",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4808810342687301",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Daly City",
+        "South San Francisco",
+        "San Bruno",
+        "Millbrae",
+        "Brisbane",
+        "Richmond District",
+        "Outer Sunset",
+        "Excelsior",
+        "Parkmerced",
+        "Portola",
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Single occupant; no pets.",
+      "reason": null,
+      "age": null,
+      "bio": "Works full-time in tech and is in the office most days. Single occupant, clean, quiet, respectful; enjoys pickleball, board games, and trying new restaurants. Can provide proof of income and references.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4808810342687301",
+      "posted_at": "Sunday 29 November 2026 at 14:55",
+      "first_scraped_at": "2026-11-30T00:00:01.690763+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "room, move-in Dec 1 (latest Dec 12) Hi everyone! I'm looking for a private room to rent, long-term. Ideally moving",
+      "group_id": "2176716625896699"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-29T15:07:04.601925",
-  "count": 4141,
+  "updated_at": "2026-11-29T16:07:57.557520",
+  "count": 4142,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -138514,6 +138514,44 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "in Nob Hill (Powell Pine) $2,800/month. Move-in December 1, through March 1. 3-bed/2-bath, 1,590 sqft, fully furnished, private bathroom, in-unit",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29315829501407659",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 625,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": null,
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "gym",
+        "living_room",
+        "kitchen",
+        "movie_theater",
+        "hot_desks",
+        "laundry",
+        "daily_cleaning",
+        "internet",
+        "utilities"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Hive Coliving",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29315829501407659",
+      "posted_at": "Sunday 29 November 2026 at 15:43",
+      "first_scraped_at": "2026-11-30T00:00:01.690763+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "for a place to live in San Francisco that's affordable, easy, and full of awesome people? Check out Hive Coliving,",
+      "group_id": "843764532374203"
     }
   ]
 }
