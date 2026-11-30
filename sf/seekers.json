@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-30T12:09:44.462296",
-  "count": 3978,
+  "updated_at": "2026-11-30T13:08:41.023140",
+  "count": 3981,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -126778,6 +126778,99 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "currently looking for a room to rent in the Bay Area, ideally around San Francisco or the peninsula or surrounding",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4809945579240444",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Russian Hill",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "Recent graduate working in AI governance/engineering at a startup; enjoys traveling, hiking, cafes; tidy, social, often out for work or gym.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4809945579240444",
+      "posted_at": "Monday 30 November 2026 at 11:33",
+      "first_scraped_at": "2026-11-30T21:00:04.822195+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "graduated from Cambridge, did my undergrad at UW before that (am from Seattle originally). I've been in SF for the",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29319205167736759",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Solo; wants studio/1BR; pet friendly",
+      "reason": null,
+      "age": null,
+      "bio": "Works in healthcare and lives a quiet life. Seeking a studio or 1BR on the Peninsula; shared space okay and needs pet-friendly (cat).",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29319205167736759",
+      "posted_at": "Monday 30 November 2026 at 09:57",
+      "first_scraped_at": "2026-11-30T21:00:04.822195+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "studio/1 BR ideally in the peninsula around 1800, shared space would be okay as well but pet (cat) friendly. I",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "1431593088740934",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-12",
+      "move_out_date": "2027-01-19",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Downtown Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "A senior undergraduate at Yale seeking a short winter-break sublet in Berkeley with a private room and private bath.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1431593088740934",
+      "posted_at": "Monday 30 November 2026 at 12:48",
+      "first_scraped_at": "2026-11-30T21:00:04.822195+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "senior at Yale and will be in Berkeley over winter break (Dec 12 to Jan 19). I'm looking for a",
+      "group_id": "558742412692677"
     }
   ]
 }
