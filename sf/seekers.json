@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T06:11:48.847105",
-  "count": 4009,
+  "updated_at": "2026-12-01T07:08:55.906945",
+  "count": 4010,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127761,6 +127761,37 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Female Roommate Private Master Bedroom Hi everyone! I\u2019m a female looking for a private master bedroom with an attached bathroom",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1432323765334533",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-11",
+      "move_out_date": "2027-06-19",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Downtown Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Incoming international student-athlete transferring to UC Berkeley for a one-semester certificate and joining Cal Track & Field. Clean, organized, responsible, easygoing; focused on studying and training.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1432323765334533",
+      "posted_at": "Tuesday 1 December 2026 at 06:46",
+      "first_scraped_at": "2026-12-01T15:00:02.427325+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "2027 January June Hey everyone! My name is Will Dibo and I\u2019m an incoming international student-athlete from Vienna, Austria, transferring",
+      "group_id": "558742412692677"
     }
   ]
 }
