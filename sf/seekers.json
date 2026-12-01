@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-30T17:08:27.206872",
-  "count": 3990,
+  "updated_at": "2026-11-30T18:09:18.489501",
+  "count": 3993,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127164,6 +127164,97 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "in SF (Dec 2026 Jan 2027 move-in) Hi everyone! My roommate and I are looking for a 2-bedroom apartment in",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2079923922699179",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": [
+        "Embarcadero",
+        "Rincon Hill",
+        "Financial District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2079923922699179",
+      "posted_at": "Monday 30 November 2026 at 17:45",
+      "first_scraped_at": "2026-12-01T02:00:06.641560+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking for a sublet or a long term lease to sign, ideally starting Jan 1st or Feb 1st. If you",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2079896766035228",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2B2B",
+        "private_room"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": "new_job",
+      "age": 21,
+      "bio": "21-year-old who is super clean and laid-back; prefers organized spaces. Enjoys exploring city and nature, weightlifting, hiking, restaurants, chess and music.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2079896766035228",
+      "posted_at": "Monday 30 November 2026 at 17:12",
+      "first_scraped_at": "2026-12-01T02:00:06.641560+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Aditya. I'm 21M and will be working in San Mateo starting in February. I'm looking for a roommate to find",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1431763422057234",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Albany"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeks a grad student roommate to apply together for a quiet, clean 3-bedroom apartment in Albany.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1431763422057234",
+      "posted_at": "Monday 30 November 2026 at 17:36",
+      "first_scraped_at": "2026-12-01T02:00:06.641560+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a new apartment in Albany. Looking for a grad student who is interested in moving into a new, quiet, clean",
+      "group_id": "558742412692677"
     }
   ]
 }
