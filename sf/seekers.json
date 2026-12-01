@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T07:08:55.906945",
-  "count": 4010,
+  "updated_at": "2026-12-01T08:09:37.039049",
+  "count": 4012,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127792,6 +127792,68 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "2027 January June Hey everyone! My name is Will Dibo and I\u2019m an incoming international student-athlete from Vienna, Austria, transferring",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29325812457076030",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 800,
+      "budget_max": 1100,
+      "unit_type_wanted": [
+        "room",
+        "in-law"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29325812457076030",
+      "posted_at": "Tuesday 1 December 2026 at 07:51",
+      "first_scraped_at": "2026-12-01T16:00:05.736492+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "spot in sf or peninsula 800 to 1100 private room or in law",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29328835066773769",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "1B1B",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Haight-Ashbury",
+        "Richmond District",
+        "Sunset District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Works in healthcare and runs an online business; enjoys beach volleyball, endurance training, and traveling; quiet and courteous at home.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29328835066773769",
+      "posted_at": "Tuesday 1 December 2026 at 07:51",
+      "first_scraped_at": "2026-12-01T16:00:05.736492+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "John. I currently live in Haight in a subleased space and will need to move out this month as the",
+      "group_id": "843764532374203"
     }
   ]
 }
