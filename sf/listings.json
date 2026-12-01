@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T10:09:34.886759",
-  "count": 4229,
+  "updated_at": "2026-12-01T11:08:37.219170",
+  "count": 4230,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -141468,6 +141468,34 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Takeover Private Bedroom Bathroom Hanover Broadway $2,200/month] Hi everyone! I\u2019m graduating early, so I\u2019m looking for someone to take over",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4811118102456525",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1700,
+      "neighborhood": "Alamo Square",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-04-30",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 female roommates; has a cat.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4811118102456525",
+      "posted_at": "Tuesday 1 December 2026 at 09:26",
+      "first_scraped_at": "2026-12-01T19:00:04.005114+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "am subletting my bedroom in Alamo Square from January through April while I lease a house in Tahoe to ski.",
+      "group_id": "2176716625896699"
     }
   ]
 }
