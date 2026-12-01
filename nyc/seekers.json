@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T08:20:05.568625",
-  "count": 1423,
+  "updated_at": "2026-12-01T10:21:40.324525",
+  "count": 1425,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -44325,6 +44325,66 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Dec 20 to Jan 15 LF for a fully furnished place in Manhattan to stay from Dec 20 to Jan",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29175285752140900",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Solo; prefers another woman; loves animals",
+      "reason": null,
+      "age": null,
+      "bio": "Seeks to share a room starting in early January; describes herself as responsible and trustworthy, studied marketing and digital communication, loves animals.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29175285752140900",
+      "posted_at": "Tuesday 1 December 2026 at 08:59",
+      "first_scraped_at": "2026-12-01T18:09:40.046577+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "name is Gabriela, and I\u2019m looking to share a room with someone\u2014preferably another woman. I plan to move in on",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29174990238837118",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Journal Square",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 30,
+      "bio": "30-year-old professional nanny; clean, friendly, respectful; seeking a private-bathroom room starting 2027-01-01 with budget up to $1,000.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29174990238837118",
+      "posted_at": "Tuesday 1 December 2026 at 08:26",
+      "first_scraped_at": "2026-12-01T18:09:40.046577+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "am Mica, 30 YO, clean, friendly, respectful and professional nanny, looking for a room with a private bathroom starting January",
+      "group_id": "765841576845364"
     }
   ]
 }
