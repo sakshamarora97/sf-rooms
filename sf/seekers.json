@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T09:08:46.604968",
-  "count": 4012,
+  "updated_at": "2026-12-01T10:09:34.886759",
+  "count": 4013,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127854,6 +127854,38 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "John. I currently live in Haight in a subleased space and will need to move out this month as the",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4811038365797832",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 3000,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room",
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Recently moved to San Francisco from Las Vegas; works in SoMa and is building a startup, seeking a short-term room.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4811038365797832",
+      "posted_at": "Tuesday 1 December 2026 at 08:07",
+      "first_scraped_at": "2026-12-01T18:00:02.677083+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a sublease/let/room as soon as possible A little about me- Moved to sf a couple of weeks ago,previously working and",
+      "group_id": "2176716625896699"
     }
   ]
 }
