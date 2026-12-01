@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T10:21:40.324525",
-  "count": 1425,
+  "updated_at": "2026-12-01T11:19:57.038390",
+  "count": 1427,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -44384,6 +44384,65 @@
       "first_scraped_at": "2026-12-01T18:09:40.046577+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "am Mica, 30 YO, clean, friendly, respectful and professional nanny, looking for a room with a private bathroom starting January",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2295998870964907",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-11",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": false,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 21,
+      "bio": "Exchange student studying Green Transition Engineering/Sustainability. Social, active, enjoys travel and exploring; flexible and willing to help with chores or pet-sitting.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2295998870964907",
+      "posted_at": "Tuesday 1 December 2026 at 08:36",
+      "first_scraped_at": "2026-12-01T19:08:42.478635+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "a Christmas wish Hey all! I moved to the US from Europe in mid-July due to my exchange year and",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29176267722042703",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1100,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They are a civil engineer working in NYC seeking a month-to-month room. Clean, respectful, social, often away on weekends; needs parking.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29176267722042703",
+      "posted_at": "Tuesday 1 December 2026 at 10:57",
+      "first_scraped_at": "2026-12-01T19:08:42.478635+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "room in north jersey, up to $1,100/mo Hey everyone! Im a civil engineer working in NYC (upper west side by",
       "group_id": "765841576845364"
     }
   ]
