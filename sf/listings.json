@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T14:08:02.527185",
-  "count": 4237,
+  "updated_at": "2026-12-01T15:07:57.818830",
+  "count": 4239,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -141719,6 +141719,77 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "North Berkeley December 20 January 12th. Prorated to include utilities. Send me a message!",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4811369835764685",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1575,
+      "neighborhood": "Merced Heights",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 3,
+      "amenities": [
+        "gym",
+        "in_building_laundry",
+        "hardwood_floors",
+        "private_bathroom",
+        "street_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Parkmerced Apartments",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with two adult women and a child; wants a responsible, clean, organized, respectful roommate",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4811369835764685",
+      "posted_at": "Tuesday 1 December 2026 at 14:10",
+      "first_scraped_at": "2026-12-01T23:00:04.392830+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "privativo para alugar em San Francisco $1,575 por m\u00eas Parkmerced Apartments 3711 19th Avenue, San Francisco, CA. Dispon\u00edvel para mudan\u00e7a",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2080896519268586",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2000,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2028-03-31",
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "dishwasher",
+        "courtyard",
+        "remote_work_lounge",
+        "ev_charging",
+        "key_fob_access",
+        "parking",
+        "quartz_countertops",
+        "central_heating_and_air"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Trinity Place",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2080896519268586",
+      "posted_at": "Tuesday 1 December 2026 at 14:11",
+      "first_scraped_at": "2026-12-01T23:00:04.392830+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking for someone to sublease my apartment at Trinity Place (1190 Mission St) starting ASAP. The sublease runs through March",
+      "group_id": "242765489748374"
     }
   ]
 }
