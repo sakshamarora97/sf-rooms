@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T08:09:37.039049",
-  "count": 4224,
+  "updated_at": "2026-12-01T09:08:46.604968",
+  "count": 4226,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -141300,6 +141300,69 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "for Sublet Sun-Filled Home by the Panhandle Private room available in a thoughtfully designed, plant-filled Victorian home steps from the",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4811035992464736",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2300,
+      "neighborhood": "North Beach",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-07-31",
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "rooftop"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4811035992464736",
+      "posted_at": "Tuesday 1 December 2026 at 08:05",
+      "first_scraped_at": "2026-12-01T17:00:02.117202+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "sublettor for my room in North Beach from Mid-Dec/Jan to July 2027. Rent: $2,300/mo Spacious room in a 2bed/1ba in",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2080606902630881",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 3000,
+      "neighborhood": "Sausalito",
+      "area": "North Bay",
+      "available_from": "2026-12-12",
+      "available_until": "2027-01-05",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "street_parking",
+        "views"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2080606902630881",
+      "posted_at": "Tuesday 1 December 2026 at 07:34",
+      "first_scraped_at": "2026-12-01T17:00:02.117202+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Sausalito, Dec 12-Jan 5th. $3,000. Large one bedroom with stunning sf views in a beautiful house. Washer in unit, safe",
+      "group_id": "242765489748374"
     }
   ]
 }
