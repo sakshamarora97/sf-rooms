@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-11-30T16:19:32.071105",
-  "count": 1407,
+  "updated_at": "2026-11-30T17:19:27.268699",
+  "count": 1409,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -43832,6 +43832,66 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "a 1,2,3,4 bedroom property to rent asap Inbox your zipcode for info!",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2958297897869808",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": null,
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2958297897869808",
+      "posted_at": "Monday 30 November 2026 at 16:18",
+      "first_scraped_at": "2026-12-01T01:08:32.253540+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "monthly rental or lease takeover till Mar end. Available immediately. Semi-furnished option to take the furniture or empty.",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2295236381041156",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "Bed-Stuy",
+        "Bushwick",
+        "Financial District"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "She is a 22-year-old model with a degree in fashion and textiles who currently works in retail. Social, tidy, and considerate; enjoys concerts, coffee shops, thrifting and going out.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2295236381041156",
+      "posted_at": "Monday 30 November 2026 at 15:50",
+      "first_scraped_at": "2026-12-01T01:08:32.253540+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "i\u2019m 22, from north carolina, and i\u2019m graduating college from NC State next week! I\u2019m looking for an apartment in",
+      "group_id": "149460102285472"
     }
   ]
 }
