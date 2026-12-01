@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-30T21:11:57.745015",
-  "count": 4210,
+  "updated_at": "2026-11-30T22:08:47.985232",
+  "count": 4211,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -140834,6 +140834,38 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "SHARE 2BR/2BA IN ADAMS POINT(LAKE MERRITT) OAKLAND-$1750+UTILITIES (Negotiable) Hello there! I\u2019m looking for a roommate in an 2 BR/ 2",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4810393619195640",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 3750,
+      "neighborhood": "Pacific Heights",
+      "area": "San Francisco",
+      "available_from": "2026-02-01",
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "fully_furnished",
+        "street_parking",
+        "walking_distance"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Seeks quiet, mature single occupant; no pets allowed",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4810393619195640",
+      "posted_at": "Monday 30 November 2026 at 20:50",
+      "first_scraped_at": "2026-12-01T06:00:06.034124+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "CENTRAL LOCATION AVAILABLE FEBRUARY 1 $3,750 month $3,750 security deposit Walking distance to most of SF Located at Van Ness/Vallejo",
+      "group_id": "2176716625896699"
     }
   ]
 }

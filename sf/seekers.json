@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-30T21:11:57.745015",
-  "count": 4001,
+  "updated_at": "2026-11-30T22:08:47.985232",
+  "count": 4002,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127506,6 +127506,41 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "looking for a private room in a 2B/3B apartment in Warm Springs Milpitas North San Jose. Move-in: Around December 22nd",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4810432429191759",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset",
+        "Richmond District",
+        "Outer Sunset",
+        "NoPa",
+        "Cole Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "USF student; wants 1\u20132 female housemates; has a dog.",
+      "reason": "student",
+      "age": 25,
+      "bio": "They are a 25-year-old incoming USF undergraduate who enjoys outdoor activities, crafts, and is clean and easygoing.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4810432429191759",
+      "posted_at": "Monday 30 November 2026 at 21:36",
+      "first_scraped_at": "2026-12-01T06:00:06.034124+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for 1\u20132 female housemates who want to apartment hunt together, or to take over a room in an existing",
+      "group_id": "2176716625896699"
     }
   ]
 }
