@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T07:20:14.699086",
-  "count": 1421,
+  "updated_at": "2026-12-01T08:20:05.568625",
+  "count": 1423,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -44266,6 +44266,65 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Private Room (Shared) with Attached Bathroom Near Exchange Place January 2027 Hi everyone! I\u2019m a working professional looking for a",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2295936004304527",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-18",
+      "move_out_date": "2026-12-27",
+      "budget_min": 800,
+      "budget_max": 900,
+      "unit_type_wanted": [
+        "room",
+        "entire_unit"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "21-year-old male.",
+      "reason": null,
+      "age": 21,
+      "bio": "21-year-old male seeking a short-term room or place in Manhattan from 2026-12-18 to 2026-12-27; budget $800\u2013900.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2295936004304527",
+      "posted_at": "Tuesday 1 December 2026 at 07:24",
+      "first_scraped_at": "2026-12-01T16:09:44.060475+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "for a room or a place to stay in Manhattan from December 18th to 27th. It's just for me, a",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2295849780979816",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-20",
+      "move_out_date": "2027-01-15",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": true,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Single dad; no pets",
+      "reason": "other",
+      "age": 54,
+      "bio": "Single father, 54, non-smoker who doesn't drink; enjoys cooking and seeking a short furnished stay with his son.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2295849780979816",
+      "posted_at": "Tuesday 1 December 2026 at 05:49",
+      "first_scraped_at": "2026-12-01T16:09:44.060475+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Dec 20 to Jan 15 LF for a fully furnished place in Manhattan to stay from Dec 20 to Jan",
+      "group_id": "149460102285472"
     }
   ]
 }
