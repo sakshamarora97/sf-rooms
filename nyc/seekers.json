@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T11:19:57.038390",
-  "count": 1427,
+  "updated_at": "2026-12-01T12:16:50.170245",
+  "count": 1428,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -44444,6 +44444,39 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "room in north jersey, up to $1,100/mo Hey everyone! Im a civil engineer working in NYC (upper west side by",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2296153584282769",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room",
+        "sublease",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Queens"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "22-year-old recent University of Maryland graduate relocating from DC for a new job in criminal investigations; also works at ALO. Enjoys exploring the city, trying restaurants and coffee spots, shopping, socializing, and cozy nights in.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2296153584282769",
+      "posted_at": "Tuesday 1 December 2026 at 11:59",
+      "first_scraped_at": "2026-12-01T20:06:54.023848+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "is Tahlia, and I\u2019m looking for a roommate or a sublease/lease takeover in NYC by February at the latest! I\u2019m",
+      "group_id": "149460102285472"
     }
   ]
 }
