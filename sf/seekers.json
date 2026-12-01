@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-11-30T16:09:27.209109",
-  "count": 3989,
+  "updated_at": "2026-11-30T17:08:27.206872",
+  "count": 3990,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127126,6 +127126,44 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking to rent a single one bedroom or studio apartment for the spring semester. I am open to renting to",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4810158992552436",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 5000,
+      "unit_type_wanted": [
+        "2B1B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Russian Hill",
+        "North Beach",
+        "Telegraph Hill",
+        "Polk Gulch",
+        "Union Square",
+        "Financial District",
+        "South Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 23,
+      "bio": "Two 23-year-old full-time software engineers from Canada, tidy and responsible; enjoy hiking, baking, dancing, volleyball, tennis, and exploring the city.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4810158992552436",
+      "posted_at": "Monday 30 November 2026 at 16:09",
+      "first_scraped_at": "2026-12-01T01:00:05.916180+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in SF (Dec 2026 Jan 2027 move-in) Hi everyone! My roommate and I are looking for a 2-bedroom apartment in",
+      "group_id": "2176716625896699"
     }
   ]
 }
