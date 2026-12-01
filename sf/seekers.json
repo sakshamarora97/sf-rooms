@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T11:08:37.219170",
-  "count": 4014,
+  "updated_at": "2026-12-01T12:06:48.742432",
+  "count": 4015,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -127914,6 +127914,37 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for a room to move into! Im Talmage, I'm 19 and wanting to move to San Francisco in January. My",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4811161335785535",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Marina"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4811161335785535",
+      "posted_at": "Tuesday 1 December 2026 at 10:12",
+      "first_scraped_at": "2026-12-01T20:00:03.924304+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "/1 bedroom 3-6 month lease preferably in marina district or nearby under $3000 Dec 15th or after a little",
+      "group_id": "2176716625896699"
     }
   ]
 }
