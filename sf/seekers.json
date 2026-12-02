@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T06:11:07.165510",
-  "count": 4031,
+  "updated_at": "2026-12-02T07:09:29.893604",
+  "count": 4032,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -128433,6 +128433,40 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "one bedroom/studio private bathroom outside space would be great in Sebastopol or Petaluma no drugs no drinking over 50 years",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4812123395689329",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Lower Pacific Heights",
+        "Cow Hollow",
+        "Marina",
+        "North Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "25-year-old; prefers women in mid-to-late 20s",
+      "reason": null,
+      "age": 25,
+      "bio": "Works in clean tech, active (runs and plays sports), enjoys cooking and hosting dinner parties. Clean, tidy, communicative roommate.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4812123395689329",
+      "posted_at": "Wednesday 2 December 2026 at 04:30",
+      "first_scraped_at": "2026-12-02T15:00:06.296382+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "25-year-old looking for a stint in SF during the first half of next year, ideally January through March or April",
+      "group_id": "2176716625896699"
     }
   ]
 }
