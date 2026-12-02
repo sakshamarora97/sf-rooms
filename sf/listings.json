@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T21:10:32.887998",
-  "count": 4259,
+  "updated_at": "2026-12-01T22:08:41.227706",
+  "count": 4260,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -142458,6 +142458,42 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "studio 220 sq-ft in Milpitas (milpitas) All utilities and high speed internet included Quiet Heat Exchange for Heating and Air",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1432926745274235",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 2450,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": false,
+      "roommates_count": null,
+      "amenities": [
+        "dishwasher",
+        "laundry_in_building",
+        "parking",
+        "bridge_view",
+        "water_included",
+        "trash_included",
+        "575_sqft"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1432926745274235",
+      "posted_at": "Tuesday 1 December 2026 at 21:42",
+      "first_scraped_at": "2026-12-02T06:00:04.101995+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "(Unfurnished) Available Jan 1, 2027 $2,450 per month, water and trash included 575 sq ft 15 min walk to UC",
+      "group_id": "558742412692677"
     }
   ]
 }
