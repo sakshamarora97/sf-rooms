@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T15:07:57.818830",
-  "count": 4018,
+  "updated_at": "2026-12-01T16:08:21.180952",
+  "count": 4020,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -128031,6 +128031,63 @@
       "first_scraped_at": "2026-12-01T23:00:04.392830+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "name is Michelle, and am looking to move to SF around February 1st but am flexible with dates. I just",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4811421025759566",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a cat.",
+      "reason": "relocation",
+      "age": 34,
+      "bio": "34-year-old currently in Los Angeles seeking an approximately three-month sublease starting in January to evaluate moving to San Francisco.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4811421025759566",
+      "posted_at": "Tuesday 1 December 2026 at 15:23",
+      "first_scraped_at": "2026-12-02T00:00:05.474427+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a sublease starting in January I am flexible. Planning for around 3 months. I am 34, have a cat, and",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2080919775932927",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "23-year-old female; wants roommates who want friendship; has no pets, likes cats.",
+      "reason": null,
+      "age": 23,
+      "bio": "23-year-old landscape designer who commutes from Marin; clean, easygoing, values tidy common areas; enjoys cooking, drawing, crafting and exploring the city.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2080919775932927",
+      "posted_at": "Tuesday 1 December 2026 at 14:54",
+      "first_scraped_at": "2026-12-02T00:00:05.474427+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Sam, a 23-year-old female looking for a room in SF or a couple of people to apartment hunt with for",
       "group_id": "242765489748374"
     }
   ]
