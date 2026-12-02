@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T16:08:21.180952",
-  "count": 4243,
+  "updated_at": "2026-12-01T17:08:14.440227",
+  "count": 4244,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -141913,6 +141913,44 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Takeover (1b/1b, fully furnished) I'm looking for someone to take over my lease for the spring semester. The apartment is",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2819548248440979",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1000,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "personal_fridge",
+        "parking",
+        "gym_equipment",
+        "shared_bathrooms",
+        "shared_kitchen",
+        "washer_dryer",
+        "high_speed_wifi",
+        "study_room",
+        "tv"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants a Male-identifying student",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2819548248440979",
+      "posted_at": "Tuesday 1 December 2026 at 16:18",
+      "first_scraped_at": "2026-12-02T01:00:07.128695+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "SPRING 2027 from January to May (summer extension optional) Single room available for Spring 2027 just 1 BLOCK from campus",
+      "group_id": "128476910881473"
     }
   ]
 }
