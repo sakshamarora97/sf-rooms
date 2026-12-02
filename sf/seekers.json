@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T07:09:29.893604",
-  "count": 4032,
+  "updated_at": "2026-12-02T08:08:33.023233",
+  "count": 4033,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -128467,6 +128467,41 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "25-year-old looking for a stint in SF during the first half of next year, ideally January through March or April",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2080644855960419",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 3000,
+      "budget_max": 5000,
+      "unit_type_wanted": [
+        "2B",
+        "3B"
+      ],
+      "preferred_neighborhoods": [
+        "Marina",
+        "Cow Hollow",
+        "Presidio Heights",
+        "Pacific Heights",
+        "Inner Richmond"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 31,
+      "bio": "31-year-old product and engineering professional at an AI startup; outdoorsy, active, likes cooking, hosting, and a clean calm home.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2080644855960419",
+      "posted_at": "Wednesday 2 December 2026 at 06:56",
+      "first_scraped_at": "2026-12-02T16:00:04.883997+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "roommates to find a great place near the Presidio Hey! I'm Dan, 31. I work in product and engineering at",
+      "group_id": "242765489748374"
     }
   ]
 }
