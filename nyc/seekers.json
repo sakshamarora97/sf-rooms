@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-02T10:20:14.245938",
-  "count": 1457,
+  "updated_at": "2026-12-02T11:21:12.929168",
+  "count": 1459,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -45386,6 +45386,66 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Jan to Aug 2027 Hi everyone! My daughter will be doing her co-op in Midtown Manhattan and is looking for",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2297180524180075",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 22,
+      "bio": "Works in tech near Hudson Yards; enjoys trying new restaurants, going to the gym, playing pickleball, and hiking. Clean, easygoing, and respectful of others' space.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2297180524180075",
+      "posted_at": "Wednesday 2 December 2026 at 10:23",
+      "first_scraped_at": "2026-12-02T19:10:01.589411+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "22 and work in tech at Hudson Yards, looking for a place with an early January move-in. Budget is around",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29188488914153917",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-15",
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Midtown"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Solo; wants 1-2 roommates; has a Pomeranian.",
+      "reason": null,
+      "age": 29,
+      "bio": "She is a 29-year-old who works from home and recently moved from Florida. Very clean, social, and a Pomeranian owner who wants friendly roommates.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29188488914153917",
+      "posted_at": "Wednesday 2 December 2026 at 10:51",
+      "first_scraped_at": "2026-12-02T19:10:01.589411+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "roommates to apartment hunt to move in Mid-March. Hi everyone I\u2019m Andressa (29), originally from Brazil but moved from Florida.",
+      "group_id": "765841576845364"
     }
   ]
 }
