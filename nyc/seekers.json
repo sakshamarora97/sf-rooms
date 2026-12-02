@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T19:25:13.524677",
-  "count": 1445,
+  "updated_at": "2026-12-01T20:25:31.611442",
+  "count": 1447,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -45005,6 +45005,69 @@
       "first_scraped_at": "2026-12-02T03:09:32.338051+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "to Start a New Lease in NJ! Hi everyone! We are two people planning to start a new lease for",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2296385044259623",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-31",
+      "move_out_date": "2027-04-30",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Queens",
+        "Harlem"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Prefers female roommates.",
+      "reason": null,
+      "age": 24,
+      "bio": "24-year-old digital marketing professional from California seeking a 4-month sublease starting around December 31. Prefers female roommates and is open to Brooklyn, Queens, or Harlem with a convenient commute.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2296385044259623",
+      "posted_at": "Tuesday 1 December 2026 at 18:12",
+      "first_scraped_at": "2026-12-02T04:10:32.534012+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Hannah, 24, and I work in digital marketing and I\u2019m from California. I\u2019m looking for a place to live in",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29180533308282811",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-01",
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "No gender preference",
+      "reason": null,
+      "age": null,
+      "bio": "Responsible professional working in New York, in-office five days a week; cooks occasionally and keeps shared spaces clean and organized.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29180533308282811",
+      "posted_at": "Tuesday 1 December 2026 at 20:07",
+      "first_scraped_at": "2026-12-02T04:10:32.534012+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "current house subleasing mu current house too and Seeking Private Room with a parking spot in Jersey City Close to",
       "group_id": "765841576845364"
     }
   ]
