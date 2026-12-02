@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T21:24:36.649649",
-  "count": 1448,
+  "updated_at": "2026-12-01T22:20:07.676216",
+  "count": 1450,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -45101,6 +45101,68 @@
       "first_scraped_at": "2026-12-02T05:10:37.962767+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Sublet in Manhattan Hi friends! My name is Emma, I\u2019m 28, work remotely in marketing, and am looking for a",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2296549580909836",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "25-year-old remote worker; prefers girl roommates",
+      "reason": "relocation",
+      "age": 25,
+      "bio": "25-year-old remote worker for a NYC nonprofit, clean, organized and easygoing. Enjoys running, thrifting, and coffee shops; wants to befriend roommates.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2296549580909836",
+      "posted_at": "Tuesday 1 December 2026 at 22:08",
+      "first_scraped_at": "2026-12-02T06:08:46.612683+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "seeking 2-3 month sublet Hi! My name is Jasmine, I'm 25, work remotely, and am looking for a 2-3 month",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2296342900930504",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-01-17",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "DUMBO",
+        "Greenpoint",
+        "Williamsburg",
+        "Manhattan"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 27,
+      "bio": "She is a 27-year-old tech professional (law firm) moving to New York and working hybrid/remote. She enjoys cooking, travel, exercise, and social weekends.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2296342900930504",
+      "posted_at": "Tuesday 1 December 2026 at 17:13",
+      "first_scraped_at": "2026-12-02T06:08:46.612683+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Abby and I am 27 from Delaware. I'm moving from Austin Texas to New York on Jan 17th, but open",
       "group_id": "149460102285472"
     }
   ]
