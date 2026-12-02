@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T10:08:48.999538",
-  "count": 4035,
+  "updated_at": "2026-12-02T11:09:56.221709",
+  "count": 4036,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -128561,6 +128561,37 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking to rent a 2BR, dog-friendly place (not a share) for Jan and Feb. Grateful for any leads on either",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4812482715653397",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-15",
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Dogpatch",
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 22,
+      "bio": "Seeks a roommate or open room; tidy, communicative, early-to-bed on weekdays. Enjoys making art, coffee, running, and occasional nights out.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4812482715653397",
+      "posted_at": "Wednesday 2 December 2026 at 10:01",
+      "first_scraped_at": "2026-12-02T19:00:03.480332+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "(22F) and I\u2019m looking for a roommate to house hunt or an open room! I\u2019m mostly interested in Dogpatch, Mission",
+      "group_id": "2176716625896699"
     }
   ]
 }

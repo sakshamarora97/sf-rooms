@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T10:08:48.999538",
-  "count": 4283,
+  "updated_at": "2026-12-02T11:09:56.221709",
+  "count": 4284,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -143260,6 +143260,44 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "IN AL NASR READY FOR FAMILY LIVING \u2757\ufe0fNo Comision",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2820488691680268",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2268,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": "2026-12-07",
+      "available_until": "2027-01-13",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "laundry_in_building",
+        "elevator",
+        "private_balcony",
+        "furnished",
+        "high_speed_internet",
+        "gated_entry",
+        "courtyard",
+        "tv",
+        "desk"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Wants UC Berkeley grad/postdoc student or young professional; no pets",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2820488691680268",
+      "posted_at": "Wednesday 2 December 2026 at 10:43",
+      "first_scraped_at": "2026-12-02T19:00:03.480332+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "in excellent quiet, downtown location. Available Dec 7, 2026-Jan 13, 2027, dates negotiable. Rent 2268.66, can be negotiated for the",
+      "group_id": "128476910881473"
     }
   ]
 }
