@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-01T16:18:22.786297",
-  "count": 1436,
+  "updated_at": "2026-12-01T17:22:51.141822",
+  "count": 1439,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -44726,6 +44726,98 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "from Jan 20th-Feb20th. Tight budget so something under $1200 is preferred! Not picky!",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29179076135095195",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-13",
+      "move_out_date": "2027-01-25",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private_room",
+        "shared_room"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female; wants private or shared room",
+      "reason": null,
+      "age": null,
+      "bio": "Female seeking short-term accommodation in Jersey City from 2026-12-13 to 2027-01-25; open to private or shared rooms near PATH.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29179076135095195",
+      "posted_at": "Tuesday 1 December 2026 at 17:08",
+      "first_scraped_at": "2026-12-02T01:08:19.691864+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "for short-term accommodation for a female in Jersey City, NJ, from December 13, 2026, to January 25, 2027. Both private",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1031600312643978",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Greenwich Village"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "NYU student; wants girls",
+      "reason": "student",
+      "age": null,
+      "bio": "NYU student seeking a spring semester sublet near campus; open to extending through summer or signing a year-long lease.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1031600312643978",
+      "posted_at": "Tuesday 1 December 2026 at 16:58",
+      "first_scraped_at": "2026-12-02T01:08:19.691864+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "FOR SPRING SEMESTER Hi! I\u2019m Abigail, an NYU student looking for a spring semester sublet, preferably in lower manhattan close",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "1031583442645665",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Recently arrived person seeking an affordable room or studio in central Manhattan; clean, tidy, and quiet.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1031583442645665",
+      "posted_at": "Tuesday 1 December 2026 at 16:27",
+      "first_scraped_at": "2026-12-02T01:08:19.691864+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "arrived and am looking for an affordable room or studio in central Manhattan. I am clean, tidy, and quiet; I",
+      "group_id": "312692887868061"
     }
   ]
 }
