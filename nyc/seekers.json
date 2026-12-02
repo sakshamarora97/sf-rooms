@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-02T09:21:26.377122",
-  "count": 1455,
+  "updated_at": "2026-12-02T10:20:14.245938",
+  "count": 1457,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -45316,6 +45316,75 @@
       "first_scraped_at": "2026-12-02T17:09:41.036173+00:00",
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "BETWEEN MID MAY UNTIL MID SEPTEMBER 2027",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2296569934241134",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1325,
+      "unit_type_wanted": [
+        "room",
+        "sublet",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a queer-friendly, inclusive, sex-positive household; 420-friendly; no hard drugs.",
+      "reason": null,
+      "age": 29,
+      "bio": "Works in delivery and logistics and pursues filmmaking, writing, directing, acting, and music. Clean, mostly a homebody but social with roommates; seeks considerate, communicative housemates.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2296569934241134",
+      "posted_at": "Tuesday 1 December 2026 at 22:36",
+      "first_scraped_at": "2026-12-02T18:08:54.344809+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Future Roommates January 1 Move-In Budget: $1,325 Utilities Hey everyone! I\u2019m Reuben (he/him), 29, turning 30 in January, and looking",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1032274842576525",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "entire_unit"
+      ],
+      "preferred_neighborhoods": [
+        "Kips Bay",
+        "Turtle Bay",
+        "Midtown Manhattan",
+        "Hell's Kitchen",
+        "West Village",
+        "East Village"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Student doing a co-op seeking a sublet in Midtown Manhattan from January through mid-August 2027; available for viewings this weekend.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1032274842576525",
+      "posted_at": "Wednesday 2 December 2026 at 08:47",
+      "first_scraped_at": "2026-12-02T18:08:54.344809+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Jan to Aug 2027 Hi everyone! My daughter will be doing her co-op in Midtown Manhattan and is looking for",
       "group_id": "312692887868061"
     }
   ]
