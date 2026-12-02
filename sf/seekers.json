@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-01T18:09:07.624162",
-  "count": 4020,
+  "updated_at": "2026-12-01T19:09:27.526679",
+  "count": 4022,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -128088,6 +128088,66 @@
       "first_scraped_at": "2026-12-02T00:00:05.474427+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Sam, a 23-year-old female looking for a room in SF or a couple of people to apartment hunt with for",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2081052545919650",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Software engineer; no pets",
+      "reason": null,
+      "age": null,
+      "bio": "Software engineer in San Francisco and USC graduate; clean, respectful, quiet non-smoker who enjoys badminton, the gym, and Topgolf.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2081052545919650",
+      "posted_at": "Tuesday 1 December 2026 at 18:23",
+      "first_scraped_at": "2026-12-02T03:00:06.374216+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "a software engineer currently living in SF and looking for a new place with move-in around January 1, 2027. I'm",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2081029619255276",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 3000,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Cow Hollow"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Solo roommate; prefers a dude; no pets.",
+      "reason": "relocation",
+      "age": null,
+      "bio": "Works in tech and recently moved to San Francisco. Active and tidy; enjoys hiking, tennis, working out, hockey, reading and writing; seeking a clean, responsible roommate.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2081029619255276",
+      "posted_at": "Tuesday 1 December 2026 at 17:49",
+      "first_scraped_at": "2026-12-02T03:00:06.374216+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "2-bed rent-controlled apartment in Cow Hollow Hi everyone! I moved to SF recently from San Diego and am looking for",
       "group_id": "242765489748374"
     }
   ]
