@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T07:07:10.941764",
-  "count": 4319,
+  "updated_at": "2026-12-03T08:07:07.053764",
+  "count": 4320,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -144477,6 +144477,47 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": null,
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "2082303082461263",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1694,
+      "neighborhood": "Los Altos",
+      "area": "South Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 8,
+      "amenities": [
+        "gym",
+        "pool_table",
+        "home_theater",
+        "backyard",
+        "garden",
+        "fire_pit",
+        "grill",
+        "modern_kitchen",
+        "living_rooms",
+        "in_house_laundry",
+        "parking",
+        "bike_storage"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 8 housemates; LGBTQ+ friendly; has a cat and a dog",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2082303082461263",
+      "posted_at": "Wednesday 2 December 2026 at 22:57",
+      "first_scraped_at": "2026-12-03T16:00:02.257209+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "is relocating, so I'm moving out of my room in our 8-bedroom Los Altos Hills house sooner than I expected",
+      "group_id": "242765489748374"
     }
   ]
 }
