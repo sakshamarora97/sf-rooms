@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-03T11:23:28.895932",
-  "count": 1480,
+  "updated_at": "2026-12-03T12:16:49.823696",
+  "count": 1481,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -46107,6 +46107,45 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "long-term room for Jan 1st. $1,400 max including utilities (Brooklyn Upper Manhattan Woodside or Astoria). I\u2019m 26, work full-time in",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2298298997401561",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "studio",
+        "private room",
+        "lease_takeover",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "West Village",
+        "Tribeca",
+        "SoHo",
+        "Chinatown",
+        "Two Bridges",
+        "Financial District",
+        "NoHo"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 32,
+      "bio": "Engineer relocating from Texas to NYC in January for a new job in SoHo; tidy, respectful, and easygoing.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2298298997401561",
+      "posted_at": "Thursday 3 December 2026 at 11:17",
+      "first_scraped_at": "2026-12-03T20:09:32.443684+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in NYC January 2027 Hi everyone! I\u2019m an Engineer (32F), relocating from Texas to NYC in January for my new",
+      "group_id": "149460102285472"
     }
   ]
 }
