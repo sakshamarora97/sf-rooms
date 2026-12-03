@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-03T13:18:04.333638",
-  "count": 4584,
+  "updated_at": "2026-12-03T14:16:10.201662",
+  "count": 4585,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -153515,6 +153515,40 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "ONE-BEDROOM APARTMENT! 215 East 84th Street, #5C $3,395 Enjoy plenty of room to relax in this beautiful, oversized one-bedroom apartment.",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2298361007395360",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 3900,
+      "neighborhood": "East Village",
+      "area": "Manhattan",
+      "available_from": "2026-02-01",
+      "available_until": "2026-06-25",
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "natural_light",
+        "laundry_outside_unit",
+        "walk_up",
+        "street_facing",
+        "rent_stabilized"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2298361007395360",
+      "posted_at": "Thursday 3 December 2026 at 12:48",
+      "first_scraped_at": "2026-12-03T22:07:10.800495+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Bath Apartment East Village whole apartment sublet available 2/1!! My roommate and I are looking for someone to sublet our",
+      "group_id": "149460102285472"
     }
   ]
 }
