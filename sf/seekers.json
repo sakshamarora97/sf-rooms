@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T14:07:05.232107",
-  "count": 4061,
+  "updated_at": "2026-12-03T15:08:15.145642",
+  "count": 4064,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -129363,6 +129363,97 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "female roommate to start lease in a 2B2B Hello everyone, I\u2019m moving to San Jose soon! And I\u2019m looking for",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4813964255505243",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "NoPa",
+        "Nob Hill",
+        "Russian Hill",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two 22-year-old recent grads; wants rooms or lease takeover; pets not mentioned",
+      "reason": "relocation",
+      "age": null,
+      "bio": "Two 22-year-old recent graduates from Colorado seeking two rooms or lease takeover; easygoing, friendly, clean, enjoy outdoors and exploring SF.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4813964255505243",
+      "posted_at": "Thursday 3 December 2026 at 14:14",
+      "first_scraped_at": "2026-12-03T23:00:04.807361+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for 2 rooms, starting January 2027! Hi everyone, we're Ella and Ashley, two 22-year-old recent grads who just moved",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1434624228437820",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; wants a private room near BART",
+      "reason": "relocation",
+      "age": 22,
+      "bio": "Berkeley 2026 graduate with double majors in data science and history, currently working as an ML Engineer.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1434624228437820",
+      "posted_at": "Thursday 3 December 2026 at 14:43",
+      "first_scraped_at": "2026-12-03T23:00:04.807361+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a Berkeley 2026 grad, 22 YR Male. Looking to relocate back to the bay. Aiming for a private room lease/",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1434618631771713",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "entire_unit"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Group of 3-6 students studying abroad in Spring 2028 seeking to split a year-long lease with another group.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1434618631771713",
+      "posted_at": "Thursday 3 December 2026 at 14:32",
+      "first_scraped_at": "2026-12-03T23:00:04.807361+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a group of 3-6 that is studying abroad in Fall 2027 and needs housing for Spring 2028? We are a",
+      "group_id": "558742412692677"
     }
   ]
 }
