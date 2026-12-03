@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-03T12:16:49.823696",
-  "count": 1481,
+  "updated_at": "2026-12-03T13:18:04.333638",
+  "count": 1482,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -46145,6 +46145,40 @@
       "first_scraped_at": "2026-12-03T20:09:32.443684+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "in NYC January 2027 Hi everyone! I\u2019m an Engineer (32F), relocating from Texas to NYC in January for my new",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2298337937397667",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1100,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "sublet",
+        "lease_takeover",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Upper West Side",
+        "Manhattan",
+        "Brooklyn"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 26,
+      "bio": "Actress, singer, and dancer working professionally in theatre, returning to NYC after a show contract. Clean, respectful, easygoing, social but values a peaceful home.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2298337937397667",
+      "posted_at": "Thursday 3 December 2026 at 12:16",
+      "first_scraped_at": "2026-12-03T21:08:43.753291+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "SUBLET LEASE TAKEOVER ROOMMATE ASAP! Hi everyone! I\u2019m looking for a long-term sublet, lease takeover, or potential roommate to find",
       "group_id": "149460102285472"
     }
   ]
