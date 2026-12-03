@@ -2434,6 +2434,10 @@
     "lat": 37.7194642,
     "lon": -122.4801598
   },
+  "Parkmerced, East Bay": {
+    "lat": 37.6016892,
+    "lon": -121.7195459
+  },
   "Parkmerced, San Francisco": {
     "lat": 37.7171762,
     "lon": -122.4789473
@@ -2993,6 +2997,11 @@
   "Santa Clara, The Peninsula": {
     "lat": 37.5410937,
     "lon": -122.2879771
+  },
+  "Santa Cruz, South Bay": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
   },
   "Santa Rosa, North Bay": {
     "lat": 37.8551564,

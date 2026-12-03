@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T20:10:43.187923",
-  "count": 4305,
+  "updated_at": "2026-12-02T21:09:17.070412",
+  "count": 4306,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -143995,6 +143995,49 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "SUBLEASE Southside Berkeley, College Ave I'm studying abroad next semester, so my spot is up for grabs! January August 20,",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4447376438906440",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1350,
+      "neighborhood": "Santa Cruz",
+      "area": "South Bay",
+      "available_from": "2026-12-01",
+      "available_until": "2027-12-01",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": null,
+      "amenities": [
+        "full_kitchen",
+        "dishwasher",
+        "shared_bathroom",
+        "washer_dryer_on_site",
+        "carport_parking",
+        "air_conditioning",
+        "electric_heat",
+        "propane_heater",
+        "backup_generator",
+        "private_storage",
+        "fenced_backyard",
+        "deck",
+        "outdoor_space",
+        "pond_view"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4447376438906440",
+      "posted_at": "Wednesday 2 December 2026 at 21:01",
+      "first_scraped_at": "2026-12-03T05:00:02.858001+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "in Santa Cruz Bonny Doon $1,350 1-Year Lease Posting on behalf of my sister. If you're interested, please feel free",
+      "group_id": "1511607562483357"
     }
   ]
 }
