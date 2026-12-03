@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T15:08:19.300791",
-  "count": 4041,
+  "updated_at": "2026-12-02T16:07:58.866051",
+  "count": 4042,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -128735,6 +128735,37 @@
       "first_scraped_at": "2026-12-02T23:00:02.144775+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "roomies in SF! Hey everyone! I'm Rosie I'm a Cal grad currently working in operations and marketing at an early-stage",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4812766778958324",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-05-31",
+      "budget_min": 2500,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "rotation",
+      "age": null,
+      "bio": "Healthcare professional relocating from Boston to San Francisco for a temporary UCSF assignment (Jan\u2013May 2027). Clean, quiet, responsible non-smoker.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4812766778958324",
+      "posted_at": "Wednesday 2 December 2026 at 15:35",
+      "first_scraped_at": "2026-12-03T00:00:04.754705+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a healthcare professional relocating from Boston to San Francisco for a temporary assignment at UCSF from January through May 2027.",
       "group_id": "2176716625896699"
     }
   ]

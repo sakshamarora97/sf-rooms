@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T15:08:19.300791",
-  "count": 4296,
+  "updated_at": "2026-12-02T16:07:58.866051",
+  "count": 4297,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -143695,6 +143695,37 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "looking to sublet my fully furnished 1-bedroom apartment in San Francisco from January through the end of July. Dates are",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4812734682294867",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "furnished"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4812734682294867",
+      "posted_at": "Wednesday 2 December 2026 at 14:54",
+      "first_scraped_at": "2026-12-03T00:00:04.754705+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "for roommates in Nob Hill. 3 bedrooms, 2 baths, fully furnished apartment with in-unit laundry. Primary bedroom with attached bath:",
+      "group_id": "2176716625896699"
     }
   ]
 }
