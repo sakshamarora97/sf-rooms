@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T06:09:21.588538",
-  "count": 4318,
+  "updated_at": "2026-12-03T07:07:10.941764",
+  "count": 4319,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -144449,6 +144449,34 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Beautiful sunny Studio apartment on University and California St in Central/Downtown Berkeley available soon! -2000$ month utilities -unfurnished -pet friendly",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2821545704907900",
+      "post_type": "listing",
+      "listing_type": null,
+      "duration_type": null,
+      "rent": 25,
+      "neighborhood": "Oakland",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": null,
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2821545704907900",
+      "posted_at": "Thursday 3 December 2026 at 06:40",
+      "first_scraped_at": "2026-12-03T15:00:01.573443+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": null,
+      "group_id": "128476910881473"
     }
   ]
 }
