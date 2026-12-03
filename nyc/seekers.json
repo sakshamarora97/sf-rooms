@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-03T10:15:39.046533",
-  "count": 1479,
+  "updated_at": "2026-12-03T11:23:28.895932",
+  "count": 1480,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -46074,6 +46074,39 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "private room near journal square and new port location Mostly near to PATH Pls Dm if any leads",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1033297635807579",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1400,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Manhattan",
+        "Woodside",
+        "Astoria"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "26-year-old full-time worker; wants long-term room; no pets",
+      "reason": null,
+      "age": 26,
+      "bio": "26-year-old full-time worker in Manhattan seeking a long-term room. Quiet, clean, non-smoker with first month's rent and deposit ready.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1033297635807579",
+      "posted_at": "Thursday 3 December 2026 at 10:12",
+      "first_scraped_at": "2026-12-03T19:10:35.976399+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "long-term room for Jan 1st. $1,400 max including utilities (Brooklyn Upper Manhattan Woodside or Astoria). I\u2019m 26, work full-time in",
+      "group_id": "312692887868061"
     }
   ]
 }
