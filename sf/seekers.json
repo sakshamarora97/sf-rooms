@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T22:09:14.968259",
-  "count": 4050,
+  "updated_at": "2026-12-03T06:09:21.588538",
+  "count": 4052,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -129024,6 +129024,71 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "2BR apartment from January 1, 2027 Hi everyone! A friend and I are looking for a 2B1B or 2B2B in",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29355802450743697",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2900,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mountain View",
+        "Los Altos"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29355802450743697",
+      "posted_at": "Thursday 3 December 2026 at 05:30",
+      "first_scraped_at": "2026-12-03T14:00:01.616387+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "looking for a roommate to split a 2-bedroom apartment, ideally in Mountain View near the Caltrain station, with a preference",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4446992555611495",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Leandro",
+        "Hayward",
+        "Castro Valley",
+        "San Lorenzo",
+        "Union City"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They work in San Leandro, do not have a car, and are seeking a private room for two near BART/bus for an easy commute.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4446992555611495",
+      "posted_at": "Wednesday 2 December 2026 at 19:37",
+      "first_scraped_at": "2026-12-03T14:00:01.616387+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "for a private room for 2 people from the end of December or first week of January preferably around San",
+      "group_id": "1511607562483357"
     }
   ]
 }
