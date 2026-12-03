@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T21:09:17.070412",
-  "count": 4306,
+  "updated_at": "2026-12-02T22:09:14.968259",
+  "count": 4308,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -143997,6 +143997,38 @@
       "group_id": "558742412692677"
     },
     {
+      "listing_id": "4812940872274248",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": null,
+      "rent": 2023,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": "2026-12-19",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "private_bathroom",
+        "in_building_laundry",
+        "rent_controlled"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4812940872274248",
+      "posted_at": "Wednesday 2 December 2026 at 19:05",
+      "first_scraped_at": "2026-12-03T05:00:02.858001+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a large room with private bathroom in a 3b/2br rent controlled apartment in the mission on valencia and duboce available",
+      "group_id": "2176716625896699"
+    },
+    {
       "listing_id": "4447376438906440",
       "post_type": "listing",
       "listing_type": "room_rental",
@@ -144038,6 +144070,34 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "in Santa Cruz Bonny Doon $1,350 1-Year Lease Posting on behalf of my sister. If you're interested, please feel free",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2082210902470481",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Russian Hill",
+      "area": "San Francisco",
+      "available_from": "2026-12-24",
+      "available_until": "2027-01-02",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2082210902470481",
+      "posted_at": "Wednesday 2 December 2026 at 20:45",
+      "first_scraped_at": "2026-12-03T06:00:04.569143+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Hill* I'm subletting my 1bd apartment from Dec 24 to Jan 2. The place is fully equipped, has great sunlight,",
+      "group_id": "242765489748374"
     }
   ]
 }
