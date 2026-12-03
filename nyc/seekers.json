@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-02T15:19:04.952745",
-  "count": 1463,
+  "updated_at": "2026-12-02T16:20:23.758502",
+  "count": 1465,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -45572,6 +45572,67 @@
       "first_scraped_at": "2026-12-02T22:07:53.574687+00:00",
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "apartment in NYC February 1 move-in Yo. I\u2019m Samir (25), searching for an apartment in NYC to move into in",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2297404937490967",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Crown Heights",
+        "Bed-Stuy",
+        "Ridgewood"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two girls; wants a girl roommate",
+      "reason": null,
+      "age": null,
+      "bio": "Two fun, creative, kind roommates seeking a third roommate to join them and apply ASAP.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2297404937490967",
+      "posted_at": "Wednesday 2 December 2026 at 15:46",
+      "first_scraped_at": "2026-12-03T00:08:04.361715+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in Bushwick for 1/1 Looking for a third roomate to join us Hi hi hi everyone!! My beautiful friend and",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1032526349218041",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": null,
+      "age": null,
+      "bio": "Male seeking immediate room share in upstate New York (Buffalo, Rochester, Syracuse).",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1032526349218041",
+      "posted_at": "Wednesday 2 December 2026 at 15:22",
+      "first_scraped_at": "2026-12-03T00:08:04.361715+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "room share in upstate NY Looking for immediate accommodation for a male sharing/private in buffalo rochester, syracuse locations please share",
       "group_id": "312692887868061"
     }
   ]
