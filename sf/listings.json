@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-02T17:08:48.037591",
-  "count": 4300,
+  "updated_at": "2026-12-02T18:08:29.464948",
+  "count": 4301,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -143828,6 +143828,41 @@
       "first_scraped_at": "2026-12-03T01:00:01.435109+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "subleasing my one bedroom apartment in Berkeley, starting around December 20th and for the Spring semester. It's right next to",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1433761255190784",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Elmwood",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "furnished",
+        "wifi",
+        "hardwood_floors",
+        "shared_kitchen",
+        "shared_living_room"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 1 easygoing housemate; no pets",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1433761255190784",
+      "posted_at": "Wednesday 2 December 2026 at 17:38",
+      "first_scraped_at": "2026-12-03T02:00:03.221821+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "in Elmwood, 10 min walk to UC Berkeley CA. $1,250/per person ALL utilities Wi-Fi included We have one furnished shared",
       "group_id": "558742412692677"
     }
   ]
