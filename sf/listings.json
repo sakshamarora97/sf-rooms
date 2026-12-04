@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T07:08:35.038419",
-  "count": 4365,
+  "updated_at": "2026-12-04T08:08:30.841440",
+  "count": 4366,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -146061,6 +146061,42 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "have, Charming Top-Floor Two-Bedroom in the Heart of the Marina Beautifully updated two-bedroom residence situated on the top floor of",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29366718026318806",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Inner Richmond",
+      "area": "San Francisco",
+      "available_from": "2026-12-26",
+      "available_until": "2027-01-24",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "dishwasher",
+        "equipped_kitchen",
+        "laundry_on_site",
+        "balcony",
+        "large_closet",
+        "study_desk",
+        "shared_living_areas"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29366718026318806",
+      "posted_at": "Friday 4 December 2026 at 06:38",
+      "first_scraped_at": "2026-12-04T16:00:04.676867+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "Room in Inner Richmond, SF Dec 26\u2013Jan 24 $1,400 Utilities Hi! I\u2019m looking to confirm a subletter this week for",
+      "group_id": "843764532374203"
     }
   ]
 }
