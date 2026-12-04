@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T20:10:05.890120",
-  "count": 4354,
+  "updated_at": "2026-12-03T21:08:38.032445",
+  "count": 4355,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -145680,6 +145680,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "room in the Berkeley Hills! reposting again for visibility Hi! Looking for someone to fill my room in my huge,",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4814260038808998",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1800,
+      "neighborhood": "Panhandle",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "parking",
+        "shared_laundry",
+        "near_park"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "No pets",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4814260038808998",
+      "posted_at": "Thursday 3 December 2026 at 20:21",
+      "first_scraped_at": "2026-12-04T05:00:02.193622+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "$1,800/mo Mid-Jan, 6 months Furnished private room in a 2BR/1BA right on the Panhandle, a few blocks from Haight-Ashbury. Quiet",
+      "group_id": "2176716625896699"
     }
   ]
 }

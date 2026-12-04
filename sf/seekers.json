@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T20:10:05.890120",
-  "count": 4074,
+  "updated_at": "2026-12-03T21:08:38.032445",
+  "count": 4076,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -129765,6 +129765,68 @@
       "first_scraped_at": "2026-12-04T04:00:02.400858+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "ROOM Hi everyone. My name is Luke, currently living near salinas. I recently got hired by a robotics company, and",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4814224645479204",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-31",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo",
+        "Foster City",
+        "Redwood City"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Looking for a private room in San Mateo, Foster City, or Redwood City, aiming to move by the end of December.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4814224645479204",
+      "posted_at": "Thursday 3 December 2026 at 19:38",
+      "first_scraped_at": "2026-12-04T05:00:02.193622+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "around Foster City ISO Private room around Foster City Hello, I'm looking for a private room to rent by the",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2083224749035763",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 6000,
+      "budget_max": 6000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "SoMa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 25,
+      "bio": "25-year-old professional seeking a house in San Francisco with roommates; active on weekends, quiet on weekdays. Needs garage parking for a truck and dirt bike; budget $6000/month per person.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2083224749035763",
+      "posted_at": "Thursday 3 December 2026 at 19:49",
+      "first_scraped_at": "2026-12-04T05:00:02.193622+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "just got a huge breakthrough in my career and I'm looking to move out of my SOMA apartment into a",
       "group_id": "242765489748374"
     }
   ]
