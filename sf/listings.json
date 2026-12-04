@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T13:07:12.224072",
-  "count": 4369,
+  "updated_at": "2026-12-04T14:06:23.945410",
+  "count": 4370,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -146195,6 +146195,34 @@
       "first_scraped_at": "2026-12-04T20:00:01.876565+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "or Lease-Takeover! Hi everyone! I\u2019m looking for a Subletter or lease-takeover for my single in Northside. Dates are flexible, but",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1435615768338666",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": null,
+      "rent": 1960,
+      "neighborhood": null,
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1435615768338666",
+      "posted_at": "Friday 4 December 2026 at 13:51",
+      "first_scraped_at": "2026-12-04T22:00:02.493866+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "lease takeover! Hey!! I\u2019m looking for someone to takeover my lease for a private bedroom in a 2bed 1 bath",
       "group_id": "558742412692677"
     }
   ]
