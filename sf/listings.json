@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T17:10:25.395306",
-  "count": 4349,
+  "updated_at": "2026-12-03T18:09:23.451447",
+  "count": 4350,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -145514,6 +145514,41 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "near BART for $1000 Cozy Room for Rent in Orinda $1,000/month Utilities Included Looking for a clean, respectful, and friendly",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2083077805717124",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Albany",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "gated_entrance",
+        "parking",
+        "swimming_pool",
+        "gym",
+        "sauna",
+        "views"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Quiet home; welcomes couples/2 people; no pets",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2083077805717124",
+      "posted_at": "Thursday 3 December 2026 at 16:34",
+      "first_scraped_at": "2026-12-04T02:00:01.448953+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "BATHROOM FOR RENT Albany, CA Beautiful Bay Area Golden Gate Bridge views Plenty of natural sunlight Spacious 1,235 sq ft",
+      "group_id": "242765489748374"
     }
   ]
 }

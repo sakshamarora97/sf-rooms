@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T17:10:25.395306",
-  "count": 4068,
+  "updated_at": "2026-12-03T18:09:23.451447",
+  "count": 4070,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -129580,6 +129580,70 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "2B2B Apartment in Santa Clara starting April 2027 Hi everyone! I\u2019m looking for a roommate to share a 2B2B apartment",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4814126522155683",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Richmond District",
+        "Inner Richmond",
+        "Pacific Heights",
+        "Cow Hollow",
+        "Marina",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Must allow small dogs",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4814126522155683",
+      "posted_at": "Thursday 3 December 2026 at 17:50",
+      "first_scraped_at": "2026-12-04T02:00:01.448953+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Looking to take over a studio or one bed lease. Ideally in the following locations: Richmond/inner Richmond, pac heights, cow",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4814012315500437",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "Recent Cal Poly SLO graduate working in FiDi seeking roommate or room; enjoys off-roading, welding, social activities.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4814012315500437",
+      "posted_at": "Thursday 3 December 2026 at 15:19",
+      "first_scraped_at": "2026-12-04T02:00:01.448953+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "move-in! Hi I\u2019m Jackson, and looking for roommates or a room to fill! I\u2019m 22 from San Luis Obispo, CA",
+      "group_id": "2176716625896699"
     }
   ]
 }
