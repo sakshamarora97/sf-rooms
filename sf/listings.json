@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T09:07:24.539865",
-  "count": 4366,
+  "updated_at": "2026-12-04T10:07:01.901225",
+  "count": 4368,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -146097,6 +146097,75 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "Room in Inner Richmond, SF Dec 26\u2013Jan 24 $1,400 Utilities Hi! I\u2019m looking to confirm a subletter this week for",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2083804218977816",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2500,
+      "neighborhood": "Marina",
+      "area": "San Francisco",
+      "available_from": "2026-01-01",
+      "available_until": "2026-09-30",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "parking",
+        "private_bathroom",
+        "private_bedroom",
+        "guest_room"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2083804218977816",
+      "posted_at": "Friday 4 December 2026 at 07:55",
+      "first_scraped_at": "2026-12-04T18:00:02.143355+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Fort Mason, San Francisco Available to move in January 1st. Lease is through September. $2,500/month utilities. Private bedroom, bathroom, and",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2822920914770379",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": null,
+      "rent": 1800,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "gym",
+        "lounge",
+        "grills",
+        "lobby",
+        "amazon_locker",
+        "street_parking",
+        "paid_building_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Lives with 27F working professional; wants women only, preferably working professional or grad student",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2822920914770379",
+      "posted_at": "Friday 4 December 2026 at 09:16",
+      "first_scraped_at": "2026-12-04T18:00:02.143355+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "sublet or lease takeover for my private room in a 2B1Ba in Berkeley/Emeryville Rent is $1800 (negotiable) utilities (about $100/mo)",
+      "group_id": "128476910881473"
     }
   ]
 }
