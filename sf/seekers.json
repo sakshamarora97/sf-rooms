@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T16:07:38.009022",
-  "count": 4065,
+  "updated_at": "2026-12-03T17:10:25.395306",
+  "count": 4068,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -129489,6 +129489,97 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "PLACE TO RENT JANUARY 2027 Hello everyone! My family and I are looking for a place to rent starting in",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4441891842788233",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Palo Alto"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Works in the office five days a week; social yet values downtime, enjoys reading, exploring restaurants and an occasional glass of wine.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4441891842788233",
+      "posted_at": "Thursday 3 December 2026 at 17:03",
+      "first_scraped_at": "2026-12-04T01:00:05.104369+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "relocated to the Bay Area for work and looking for a great roommate or shared living situation! MOVE-IN TIMELINE: Mid-to-late",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4445967149047369",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Oakland"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Solo seeker; wants a roommate; has an ESA cat",
+      "reason": "relocation",
+      "age": 27,
+      "bio": "They are moving to Oakland in February and seeking a private room with a maximum budget of $1500 including utilities. Keeps shared areas clean, prefers a weekly chores schedule, and has an ESA cat.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4445967149047369",
+      "posted_at": "Thursday 3 December 2026 at 17:01",
+      "first_scraped_at": "2026-12-04T01:00:05.104369+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "27, and I will be moving to Oakland in February. Just putting out a feeler for a room/roomie in Oakland",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4448291728814911",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-04-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Santa Clara"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeks a roommate to share a 2B2B apartment in Santa Clara. Values cleanliness, responsibility, and a peaceful, respectful living environment; open to searching together.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4448291728814911",
+      "posted_at": "Thursday 3 December 2026 at 17:00",
+      "first_scraped_at": "2026-12-04T01:00:05.104369+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "2B2B Apartment in Santa Clara starting April 2027 Hi everyone! I\u2019m looking for a roommate to share a 2B2B apartment",
+      "group_id": "1511607562483357"
     }
   ]
 }
