@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-03T15:08:15.145642",
-  "count": 4064,
+  "updated_at": "2026-12-03T16:07:38.009022",
+  "count": 4065,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -129453,6 +129453,41 @@
       "first_scraped_at": "2026-12-03T23:00:04.807361+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "a group of 3-6 that is studying abroad in Fall 2027 and needs housing for Spring 2028? We are a",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1434668035100106",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment",
+        "house",
+        "studio",
+        "ADU",
+        "private unit"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley",
+        "Emeryville"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Family of two adults and a 3-year-old child seeking a comfortable, family-friendly rental starting January 2027.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1434668035100106",
+      "posted_at": "Thursday 3 December 2026 at 16:01",
+      "first_scraped_at": "2026-12-04T00:00:02.256198+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "PLACE TO RENT JANUARY 2027 Hello everyone! My family and I are looking for a place to rent starting in",
       "group_id": "558742412692677"
     }
   ]
