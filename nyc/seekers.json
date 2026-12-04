@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-04T06:26:07.975219",
-  "count": 1495,
+  "updated_at": "2026-12-04T07:22:02.055395",
+  "count": 1496,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -46588,6 +46588,37 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "roomate (male preferably) Lana apartments on 9th Ave lease start on Jan 1st 2b, 2ba total rent is 7500 3750",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2298813824016745",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-17",
+      "move_out_date": "2026-12-27",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "1B1B",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeker is looking for a 1BR or studio in Manhattan for a short stay from 2026-12-17 to 2026-12-27.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2298813824016745",
+      "posted_at": "Thursday 3 December 2026 at 23:56",
+      "first_scraped_at": "2026-12-04T15:08:40.441427+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "am looking for a 1BR, preferably a studio apartment in Manhattan from Dec 17th to 27th (10 days). Please dm",
+      "group_id": "149460102285472"
     }
   ]
 }
