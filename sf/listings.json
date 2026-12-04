@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T14:06:23.945410",
-  "count": 4370,
+  "updated_at": "2026-12-04T15:07:09.915486",
+  "count": 4371,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -146223,6 +146223,41 @@
       "first_scraped_at": "2026-12-04T22:00:02.493866+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "lease takeover! Hey!! I\u2019m looking for someone to takeover my lease for a private bedroom in a 2bed 1 bath",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1435632108337032",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1540,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2026-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "parking",
+        "balcony",
+        "dishwasher",
+        "garbage_disposal",
+        "in_building_laundry",
+        "gas_heater"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Female; wants a quiet, clean, respectful housemate; has a cat.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1435632108337032",
+      "posted_at": "Friday 4 December 2026 at 14:16",
+      "first_scraped_at": "2026-12-04T23:00:01.264311+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "housemate: $1,540/bedroom Lease: January 1st Location: 1739 Addison St, Berkeley, 94703 20 min walk to campus. 10 min walk to",
       "group_id": "558742412692677"
     }
   ]
