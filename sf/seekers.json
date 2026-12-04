@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T12:06:08.349004",
-  "count": 4085,
+  "updated_at": "2026-12-04T13:07:12.224072",
+  "count": 4086,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130099,6 +130099,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Search! Hi everyone! I recently relocated to the Bay Area for work and am looking for a great roommate or",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2083940495630855",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "ADU",
+        "in-law"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Single male; wants dog-friendly housing; has a dog",
+      "reason": "relocation",
+      "age": 36,
+      "bio": "36-year-old psychotherapist (remote) who enjoys outdoor activities, live music, yoga, and creative arts; tidy, low-conflict, and responsible.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2083940495630855",
+      "posted_at": "Friday 4 December 2026 at 10:41",
+      "first_scraped_at": "2026-12-04T21:00:01.659979+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "is Charlie (he/him). I\u2019m a 36 y/o single white male. Hoping to move to SF from the Peninsula. Currently on",
+      "group_id": "242765489748374"
     }
   ]
 }
