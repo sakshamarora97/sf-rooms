@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T18:06:28.154118",
-  "count": 4089,
+  "updated_at": "2026-12-04T19:09:51.967096",
+  "count": 4090,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130216,6 +130216,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking for a private room to sublease in Berkeley from January 1 to April 1, 2027. Ideally, somewhere within walking",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4815199638715038",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Cat dad; wants a roommate; has an ESA",
+      "reason": "relocation",
+      "age": null,
+      "bio": "Tall, arts-oriented roommate with a background in theater, writing, and music production. Considerate, communicative, punctual with payments and household responsibilities; has an ESA.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4815199638715038",
+      "posted_at": "Friday 4 December 2026 at 12:32",
+      "first_scraped_at": "2026-12-05T03:00:01.764240+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Kevin! Tall Virgo Cat dad arrived back in the bay on 12/01. Originally born and raised in the Mission, but",
+      "group_id": "2176716625896699"
     }
   ]
 }
