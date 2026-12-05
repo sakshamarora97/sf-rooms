@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T14:07:45.879611",
-  "count": 4106,
+  "updated_at": "2026-12-05T15:07:45.678621",
+  "count": 4109,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130742,6 +130742,94 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "is Leila Rae, I am looking for roomates in the Bay Area (San Francisco, Berkeley, or Oakland) who are looking",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4816699061898429",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Potrero Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeks a 1\u20132 bedroom apartment or studio in San Francisco; flexible start date (ideally Dec 15); prefers near Potrero Hill.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4816699061898429",
+      "posted_at": "Saturday 5 December 2026 at 14:09",
+      "first_scraped_at": "2026-12-05T23:00:03.032532+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for a sublease or lease takeover for a 1-2 bedroom apartment or studio in SF. Ideally starting Dec 15",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4816647545236914",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "22M; wants roommates who hang out",
+      "reason": "relocation",
+      "age": 22,
+      "bio": "22-year-old software engineer who commutes to the South Bay; quiet on weeknights, active (gym and runs), tidy and social on weekends.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4816647545236914",
+      "posted_at": "Saturday 5 December 2026 at 13:06",
+      "first_scraped_at": "2026-12-05T23:00:03.032532+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "late Jan, early Feb Hi everyone! I recently moved to SF and am looking for a new place and roommates.",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2085142978843940",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": 1200,
+      "budget_max": 1400,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Professional; wants female roommates",
+      "reason": null,
+      "age": 31,
+      "bio": "31-year-old professional seeking a room in San Francisco; prefers in-unit washer/dryer and proximity to public transportation.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2085142978843940",
+      "posted_at": "Saturday 5 December 2026 at 13:10",
+      "first_scraped_at": "2026-12-05T23:00:03.032532+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "31 year old professional looking for a room in the San francisco area and to move in by Jan 15.",
+      "group_id": "242765489748374"
     }
   ]
 }
