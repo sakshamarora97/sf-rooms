@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T08:07:29.349680",
-  "count": 4100,
+  "updated_at": "2026-12-05T09:09:00.209474",
+  "count": 4102,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130555,6 +130555,64 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for a 1 week stay flexible dates in December! Also a sublease for January 1st full month open to extending.",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4816339021934433",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Graduate student at CIIS studying East-West Psychology who volunteers in conscious communities. Clean, tidy, warm, artistic, enjoys dancing, music, and shared meals.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4816339021934433",
+      "posted_at": "Saturday 5 December 2026 at 07:54",
+      "first_scraped_at": "2026-12-05T17:00:02.663015+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "room rental in SF! (Ideally starting mid Jan/feb 2027) Hello everyone!! I\u2019m looking for a lovely space to enter for",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1436449121588664",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-03",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Visiting student researcher in Mechanical Engineering at UC Berkeley from Jan 15 to May 3, 2027; seeking a private room near campus, open to a sublet or short-term lease.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1436449121588664",
+      "posted_at": "Saturday 5 December 2026 at 08:35",
+      "first_scraped_at": "2026-12-05T17:00:02.663015+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "private room near UC Berkeley Jan-April 2027 Hi everyone! I\u2019m Namai, and I\u2019ll be at UC Berkeley as a visiting",
+      "group_id": "558742412692677"
     }
   ]
 }

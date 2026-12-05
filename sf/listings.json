@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T08:07:29.349680",
-  "count": 4412,
+  "updated_at": "2026-12-05T09:09:00.209474",
+  "count": 4413,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -147592,6 +147592,37 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": null,
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1436435788256664",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": null,
+      "rent": 125,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "gated_parking",
+        "indoor_parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1436435788256664",
+      "posted_at": "Saturday 5 December 2026 at 08:19",
+      "first_scraped_at": "2026-12-05T17:00:02.663015+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "space for rent \u2026Located on Channing way near shattuck ave. \u2026.$125/ month",
+      "group_id": "558742412692677"
     }
   ]
 }
