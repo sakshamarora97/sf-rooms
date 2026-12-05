@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T22:09:10.682431",
-  "count": 4094,
+  "updated_at": "2026-12-05T06:09:50.832819",
+  "count": 4096,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130367,6 +130367,70 @@
       "first_scraped_at": "2026-12-05T06:00:04.199353+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "a place in the Downtown Sunnyvale area. Ideally a 1b1b in a 2b2b apartment/house. What I'm looking for: Move-in: December",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2084297598928478",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "2B2B",
+        "3B3B"
+      ],
+      "preferred_neighborhoods": [
+        "Dublin",
+        "Pleasanton"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Working professional seeking a private room with a private bathroom near Dublin/Pleasanton BART; open to teaming up for a 2B2B or 3B3B.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2084297598928478",
+      "posted_at": "Friday 4 December 2026 at 19:27",
+      "first_scraped_at": "2026-12-05T14:00:07.337060+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "a working professional looking for a private room with a private bathroom near Dublin/Pleasanton BART station (within a 10-minute walk).",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4448864068757677",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-01-03",
+      "move_out_date": "2026-04-04",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Jose",
+        "Palo Alto"
+      ],
+      "area": "South Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Travel nurse who enjoys exploring new cities, trying restaurants, and outdoor activities; seeks a furnished room and would like to get to know roommates.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4448864068757677",
+      "posted_at": "Saturday 5 December 2026 at 04:06",
+      "first_scraped_at": "2026-12-05T14:00:07.337060+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "travel nurse looking to rent a furnished room near San Jose or Palo Alto. I\u2019m looking to move in on",
       "group_id": "1511607562483357"
     }
   ]
