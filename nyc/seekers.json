@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-04T19:27:20.873618",
-  "count": 1514,
+  "updated_at": "2026-12-04T20:20:19.458336",
+  "count": 1516,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -47183,6 +47183,67 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "3bed/ 1.5 bath house I was trying to sublet a room to Queer Black Woman ended up being a mess",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2963125267387071",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 3000,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Newport"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple; wants pet-friendly",
+      "reason": null,
+      "age": null,
+      "bio": "A couple seeking a 1-bedroom apartment in Newport/Jersey City with a $3,000\u2013$3,500 budget; requires pet-friendly and in-unit washer/dryer.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2963125267387071",
+      "posted_at": "Friday 4 December 2026 at 17:11",
+      "first_scraped_at": "2026-12-05T04:08:26.798932+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "wife and I are currently looking for a 1-bedroom apartment in Jersey City/ Newport with a maximum budget of $3000-$3,500/month.",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2299620103936117",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 1550,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Harlem"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants Black and/or POC roommates; open to co-living with women",
+      "reason": null,
+      "age": null,
+      "bio": "They are easygoing and value a clean, respectful living environment. Originally from Chicago and has lived in NYC five years; prefers Black and/or POC roommates and is open to co-living with women.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2299620103936117",
+      "posted_at": "Friday 4 December 2026 at 16:52",
+      "first_scraped_at": "2026-12-05T04:08:26.798932+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "My name is Jeremy and I\u2019m looking for a room to rent preferably in Harlem or the Heights, but open",
+      "group_id": "149460102285472"
     }
   ]
 }
