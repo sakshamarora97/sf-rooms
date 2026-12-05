@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T09:09:00.209474",
-  "count": 4102,
+  "updated_at": "2026-12-05T10:09:03.566853",
+  "count": 4103,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130613,6 +130613,46 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "private room near UC Berkeley Jan-April 2027 Hi everyone! I\u2019m Namai, and I\u2019ll be at UC Berkeley as a visiting",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2084953168862921",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "3BR",
+        "entire_unit"
+      ],
+      "preferred_neighborhoods": [
+        "Marina",
+        "Cow Hollow",
+        "Russian Hill",
+        "North Beach",
+        "Pacific Heights",
+        "Lower Pacific Heights",
+        "Nob Hill",
+        "Hayes Valley",
+        "Mission District",
+        "Presidio Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": false,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "A small startup team of three from Austria, Australia and the US relocating to San Francisco; seeking a furnished 3-bedroom from Jan 1 for about three months; open to sublets and lease takeovers.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2084953168862921",
+      "posted_at": "Saturday 5 December 2026 at 08:54",
+      "first_scraped_at": "2026-12-05T18:00:05.277338+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in SF from early January We're a small startup team of three, from Austria, Australia and the US, moving to",
+      "group_id": "242765489748374"
     }
   ]
 }

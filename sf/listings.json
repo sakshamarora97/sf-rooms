@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T09:09:00.209474",
-  "count": 4413,
+  "updated_at": "2026-12-05T10:09:03.566853",
+  "count": 4415,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -147622,6 +147622,73 @@
       "first_scraped_at": "2026-12-05T17:00:02.663015+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "space for rent \u2026Located on Channing way near shattuck ave. \u2026.$125/ month",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4816405158594486",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1725,
+      "neighborhood": "NoPa",
+      "area": "San Francisco",
+      "available_from": "2026-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "deck",
+        "grill",
+        "storage",
+        "heated_floors"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 2 males; no pets; no couples",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4816405158594486",
+      "posted_at": "Saturday 5 December 2026 at 08:53",
+      "first_scraped_at": "2026-12-05T18:00:05.277338+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "room opening in NoPa starting Jan 1. The room available is pictured with a queen bed and a desk. It",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1436504024916507",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 1300,
+      "neighborhood": null,
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "walking_distance_to_campus",
+        "near_public_transportation",
+        "near_shopping_and_dining",
+        "clean_and_well_maintained"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1436504024916507",
+      "posted_at": "Saturday 5 December 2026 at 09:40",
+      "first_scraped_at": "2026-12-05T18:00:05.277338+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Rent Excellent Location Near Campus An inviting 1-bedroom, 1-bathroom apartment is available for rent in a peaceful residential neighborhood, offering",
       "group_id": "558742412692677"
     }
   ]
