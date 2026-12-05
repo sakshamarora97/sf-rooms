@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-04T17:15:32.170604",
-  "count": 1512,
+  "updated_at": "2026-12-04T18:16:27.070681",
+  "count": 1514,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -47121,6 +47121,68 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "are Dylan and Benjamin; we're two friends from the DC area moving to NYC for the first time. We are",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2299637843934343",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Astoria"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 27,
+      "bio": "He is 27 and relocating from Virginia to NYC for work, seeking a room or a roommate to split a 2BR. He is chill, respectful, and into dance and photography.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2299637843934343",
+      "posted_at": "Friday 4 December 2026 at 17:17",
+      "first_scraped_at": "2026-12-05T02:06:33.284932+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Michael. I\u2019m 27 and moving to NYC from Virginia in January for work. I'm looking for a room or a",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29215077231495085",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "2B1.5B",
+        "2B2B",
+        "3B1.5B",
+        "3B2B"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Was trying to sublet to a queer woman",
+      "reason": "other",
+      "age": null,
+      "bio": "Seeker leaving a house with public health violations and taking the landlord to court. Looking for a roommate and a 2\u20133BR unit to move into together; ready to move ASAP, budget $1,800 solo and $3,600 together.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29215077231495085",
+      "posted_at": "Friday 4 December 2026 at 16:24",
+      "first_scraped_at": "2026-12-05T02:06:33.284932+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "3bed/ 1.5 bath house I was trying to sublet a room to Queer Black Woman ended up being a mess",
+      "group_id": "765841576845364"
     }
   ]
 }
