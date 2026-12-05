@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T06:09:50.832819",
-  "count": 4096,
+  "updated_at": "2026-12-05T07:08:57.715377",
+  "count": 4099,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130432,6 +130432,97 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "travel nurse looking to rent a furnished room near San Jose or Palo Alto. I\u2019m looking to move in on",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4815822088652793",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-07-01",
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "sublease"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has two ESA-certified cats.",
+      "reason": null,
+      "age": null,
+      "bio": "Works in tech; enjoys baking, board games, and playing pickleball; has two ESA-certified cats.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4815822088652793",
+      "posted_at": "Saturday 5 December 2026 at 00:10",
+      "first_scraped_at": "2026-12-05T15:00:04.510083+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "is Lily and I\u2019m interested in a sublease starting Jan 1, for around 6 months, but I\u2019m flexible. I\u2019m currently",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29373507058973236",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-01-16",
+      "move_out_date": "2026-05-23",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "Seeking housing in San Mateo for a work internship from 2026-01-16 to 2026-05-23; seeks a private bedroom and bathroom with shared kitchen, laundry access, and Caltrain proximity.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29373507058973236",
+      "posted_at": "Saturday 5 December 2026 at 06:19",
+      "first_scraped_at": "2026-12-05T15:00:04.510083+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "looking for a place to stay in the San Mateo Bay Area area from January 16 to May 23 for",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2084418272249744",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2200,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Hayes Valley",
+        "Mission District",
+        "Duboce Triangle"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "Recent college graduate starting a tech job in February. Enjoys hiking, sports, board games, cafes, and hosting dinners; seeks friendly roommates to explore the city.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2084418272249744",
+      "posted_at": "Friday 4 December 2026 at 22:13",
+      "first_scraped_at": "2026-12-05T15:00:04.510083+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in SF! (Early Feb Move-In) Hi! I'm Tanvi! I'm 22, just graduated college and will be working in tech. I'm",
+      "group_id": "242765489748374"
     }
   ]
 }
