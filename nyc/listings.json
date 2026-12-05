@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-04T21:20:57.720985",
-  "count": 4712,
+  "updated_at": "2026-12-04T22:18:45.130671",
+  "count": 4713,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -157820,6 +157820,45 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Bedroom Available for Sublease Jersey City, NJ! Prospect Street, Jersey City Private Fully Furnished Bedroom Open to Single or Double",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1034762605661082",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": null,
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "parking",
+        "air_conditioning",
+        "water_heater",
+        "reserved_water_tanks",
+        "solar_power",
+        "terrace",
+        "ocean_view",
+        "paved_roads",
+        "secure_neighborhood",
+        "water_bowser_supply"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Signal Hill",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1034762605661082",
+      "posted_at": "Friday 4 December 2026 at 21:45",
+      "first_scraped_at": "2026-12-05T06:09:16.457585+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "RENT SIGNAL HILL PROPERTY FEATURES: 3 spacious bedrooms 2 bathrooms Fully furnished Spacious living room Large parking space Air conditioning",
+      "group_id": "312692887868061"
     }
   ]
 }
