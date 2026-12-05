@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-05T13:15:23.323888",
-  "count": 4753,
+  "updated_at": "2026-12-05T14:14:58.044064",
+  "count": 4755,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -159159,6 +159159,74 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "Rent in Kew garden hills Full Size Bed in the Room Ready IMMEDIATE move in 1st come, 1st Serve NO",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2300591127172348",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 2050,
+      "neighborhood": "Kips Bay",
+      "area": "Manhattan",
+      "available_from": "2027-01-05",
+      "available_until": "2027-10-09",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "doorman",
+        "elevator",
+        "fitness_center",
+        "rooftop_terrace",
+        "laundry_in_building",
+        "pet_friendly",
+        "dishwasher"
+      ],
+      "utilities_included": false,
+      "pets_allowed": true,
+      "building_name": "Parc East",
+      "gender_restriction": "male_only",
+      "pets_policy": "allowed",
+      "prefs_notes": "Lives with one guy and one girl; wants early-mid 20s male; pets OK",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2300591127172348",
+      "posted_at": "Saturday 5 December 2026 at 13:00",
+      "first_scraped_at": "2026-12-05T22:07:50.500574+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "NEW START DATE* LEASE TAKEOVER: $2,050/mo flex room in a doorman building in Kips Bay. No broker fee. Available Jan",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29225550993781042",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1500,
+      "neighborhood": "Hoboken",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": "2027-01-30",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "kitchen_access",
+        "large_windows"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a professional roommate; wants exceptionally clean, responsible roommate; pets not mentioned.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29225550993781042",
+      "posted_at": "Saturday 5 December 2026 at 13:58",
+      "first_scraped_at": "2026-12-05T22:07:50.500574+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "in a Loft Hoboken, NJ Short-Term Sublet Available immediately through January 30, 2027 (December 2026 January 2027 only). Prime Hoboken",
+      "group_id": "765841576845364"
     }
   ]
 }
