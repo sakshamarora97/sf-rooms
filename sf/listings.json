@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T13:06:14.346906",
-  "count": 4420,
+  "updated_at": "2026-12-05T14:07:45.879611",
+  "count": 4421,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -147875,6 +147875,39 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Rooms starting at $1595 Shared Rooms starting at $950 2 Blocks from the UC Berkeley campus! Immediate access to UC",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2085155608842677",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1850,
+      "neighborhood": "Redwood City",
+      "area": "The Peninsula",
+      "available_from": "2026-12-26",
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "gym",
+        "swimming_pool",
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Working professional; prefers a male roommate",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2085155608842677",
+      "posted_at": "Saturday 5 December 2026 at 13:30",
+      "first_scraped_at": "2026-12-05T22:00:03.499844+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "bath for Rent Redwood City, CA $1850 Looking for a preferably male, clean, quiet, and professional roommate to share a",
+      "group_id": "242765489748374"
     }
   ]
 }
