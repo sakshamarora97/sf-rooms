@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-05T10:15:42.020735",
-  "count": 1523,
+  "updated_at": "2026-12-05T11:20:48.609969",
+  "count": 1524,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -47460,6 +47460,38 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "in Date: Jan 1st Looking for sublet/roommates starting January 1st! Hi, I\u2019m Louise! I need a room starting January 1st",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1035363475600995",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 4500,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2 bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Downtown Brooklyn",
+        "Boerum Hill",
+        "Cobble Hill"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Two people looking to move into Downtown Brooklyn/Boerum Hill/Cobble Hill; flexible on move-in date.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1035363475600995",
+      "posted_at": "Saturday 5 December 2026 at 10:16",
+      "first_scraped_at": "2026-12-05T19:09:25.446112+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "~Jan. Rental/Lease Takeover My roommate and I are looking to move into the Downtown Brooklyn/Boerum Hill/Cobble Hill area. Our budget",
+      "group_id": "312692887868061"
     }
   ]
 }
