@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-04T16:08:28.343183",
-  "count": 4372,
+  "updated_at": "2026-12-04T17:06:42.472645",
+  "count": 4373,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -146290,6 +146290,36 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "to fill a room in our house (3 BR 1 bath) in NOPA. 2.3k a month (Plus 2.3k security deposit).",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1435728431660733",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1435,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "shared_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Southside",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 females; wants female-identifying student; has roommate with ESA cat",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1435728431660733",
+      "posted_at": "Friday 4 December 2026 at 16:55",
+      "first_scraped_at": "2026-12-05T01:00:05.553468+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Jan to June 2027 Southside on 2210 Durant Ave $1,435/mo SINGLE MUST BE FEMALE IDENTIFYING Looking for a female-identifying student",
+      "group_id": "558742412692677"
     }
   ]
 }
