@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-05T07:17:28.912154",
-  "count": 4723,
+  "updated_at": "2026-12-05T08:14:22.725621",
+  "count": 4724,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -158178,6 +158178,44 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": null,
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2963908543975410",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 850,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-01-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "wifi",
+        "electricity",
+        "heat",
+        "air_conditioning",
+        "biweekly_cleaning",
+        "basement_laundry",
+        "private_backyard",
+        "kitchen_appliances",
+        "furnished"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 1 male",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2963908543975410",
+      "posted_at": "Saturday 5 December 2026 at 07:48",
+      "first_scraped_at": "2026-12-05T16:07:34.429204+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "Baths Room only 3269 John F Kennedy Blvd, Jersey City, NJ 07306-3418, United States Private Fully Furnished Room Journal Square,",
+      "group_id": "1138638939835722"
     }
   ]
 }
