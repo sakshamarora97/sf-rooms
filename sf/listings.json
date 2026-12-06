@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T18:08:14.405503",
-  "count": 4431,
+  "updated_at": "2026-12-05T19:07:57.607857",
+  "count": 4433,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -148248,6 +148248,73 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "subletting my room in the heart of Potrero Hill, 18th and Missouri, from now until mid Jan. $1900 monthly utilities",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4816948055206863",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1450,
+      "neighborhood": "Lower Pacific Heights",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-01-31",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_building_laundry",
+        "street_parking",
+        "natural_lighting"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 females",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4816948055206863",
+      "posted_at": "Saturday 5 December 2026 at 18:44",
+      "first_scraped_at": "2026-12-06T03:00:06.009866+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Pac Heights Just posting to see if anyone would be interested in subletting my room for the month of January!",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1436883091545267",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "parking",
+        "storage",
+        "front_yard",
+        "wifi",
+        "furnished_kitchen"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a female and a male; wants responsible, reliable, clean roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1436883091545267",
+      "posted_at": "Saturday 5 December 2026 at 18:55",
+      "first_scraped_at": "2026-12-06T03:00:06.009866+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a duplex in North Berkeley. Clean, peaceful living. Master bedroom is available starting January 1st in North Berkeley duplex. Quiet",
+      "group_id": "558742412692677"
     }
   ]
 }
