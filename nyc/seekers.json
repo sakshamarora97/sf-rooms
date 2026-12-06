@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-06T11:19:47.926985",
-  "count": 1551,
+  "updated_at": "2026-12-06T12:26:29.264163",
+  "count": 1552,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -48330,6 +48330,38 @@
       "source_group": "Newport Jersey City 07310",
       "search_snippet": "3rd roommate Jersey City (3B3B or 3B/2B) Hi all! We're 2 working professionals (1F, 1M) looking for a third person",
       "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2301683250396469",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Long Island City",
+        "Financial District"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 19,
+      "bio": "19-year-old full-time employee relocating to NYC, seeking a long-term room or sublet in Long Island City or Lower Manhattan. Describes themself as clean, respectful, and easy to live with.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301683250396469",
+      "posted_at": "Sunday 6 December 2026 at 11:27",
+      "first_scraped_at": "2026-12-06T20:09:54.284829+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "I'm 19 and moving to NYC around the end of December/start of January. Looking for a room, roommate situation or",
+      "group_id": "149460102285472"
     }
   ]
 }
