@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T11:08:25.816991",
-  "count": 4124,
+  "updated_at": "2026-12-06T12:09:51.635740",
+  "count": 4126,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -131213,6 +131213,39 @@
       "group_id": "242765489748374"
     },
     {
+      "listing_id": "4817876575114011",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-03-01",
+      "move_out_date": null,
+      "budget_min": 5000,
+      "budget_max": 6000,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo",
+        "Redwood City",
+        "Menlo Park",
+        "Palo Alto"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Looking for a 2B2B rental near Caltrain with parking for one EV; flexible move-in March 2027 or later.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4817876575114011",
+      "posted_at": "Sunday 6 December 2026 at 09:57",
+      "first_scraped_at": "2026-12-06T18:00:05.020526+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "2B2B housing rent option in Bay Area. Flexible move-in date: March 2027 or later Budget: 5-6k per month A parking",
+      "group_id": "2176716625896699"
+    },
+    {
       "listing_id": "29386285841028691",
       "post_type": "seeker",
       "duration_type": "long_term",
@@ -131337,6 +131370,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "i\u2019m 25, and i\u2019m looking for a room or roommates to look for a place with around Pac Heights, Russian",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4817908591777476",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "South San Francisco",
+        "San Bruno",
+        "Palo Alto"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Georgia Tech grad, software engineer; wants female roommates",
+      "reason": null,
+      "age": null,
+      "bio": "Georgia Tech graduate and software engineer relocating to San Francisco. Enjoys baking, cooking, exploring the city, dancing, and is easygoing and respectful of shared spaces.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4817908591777476",
+      "posted_at": "Sunday 6 December 2026 at 10:27",
+      "first_scraped_at": "2026-12-06T20:00:01.854165+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Diya! I'm a Georgia Tech grad currently working as a software engineer and looking to move to the SF area",
+      "group_id": "2176716625896699"
     }
   ]
 }
