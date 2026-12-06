@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T07:05:37.417042",
-  "count": 4444,
+  "updated_at": "2026-12-06T08:05:44.525310",
+  "count": 4445,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -148674,6 +148674,37 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "MIXED GENDER FLOOR 4-MIN WALK TO UCB NET $1400/ MTH LEASE TRANSFER $1,000 move-in bonus from me, so your effective",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2085631932128378",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1800,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "water_included"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with all male roommates in their 20s",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2085631932128378",
+      "posted_at": "Sunday 6 December 2026 at 00:26",
+      "first_scraped_at": "2026-12-06T16:00:05.768673+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "4 rooms priced $1.8k-2k at nob hill/ fidi fully furnished area for mid December or January move in! We are",
+      "group_id": "242765489748374"
     }
   ]
 }
