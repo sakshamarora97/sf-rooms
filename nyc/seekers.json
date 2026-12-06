@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-06T09:16:18.894565",
-  "count": 1547,
+  "updated_at": "2026-12-06T10:22:22.178409",
+  "count": 1550,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -48199,6 +48199,102 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Room or Studio in NYC February 1st, 2027 Hi everyone! My friend and I (22 and 26 years old) are",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2301604527071008",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 5500,
+      "budget_max": 5500,
+      "unit_type_wanted": [
+        "2 bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "Park Slope",
+        "Prospect Heights",
+        "Crown Heights",
+        "Boerum Hill",
+        "Cobble Hill",
+        "Fort Greene"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": false,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeks an unfurnished 2-bedroom apartment in Brooklyn starting January 2027; flexible timing and a $5,500/month budget.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301604527071008",
+      "posted_at": "Sunday 6 December 2026 at 09:52",
+      "first_scraped_at": "2026-12-06T18:07:05.041959+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Brooklyn 2 Bedroom January 2027 Hello!! I\u2019m looking to rent/sublet an unfurnished 2 bedroom apartment in Brooklyn starting in January.",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2301572380407556",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-30",
+      "move_out_date": "2027-03-31",
+      "budget_min": 1800,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Union Square"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 25,
+      "bio": "25-year-old coming to New York for a 3-month acting course; seeking a room within a 30-minute commute to Union Square.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301572380407556",
+      "posted_at": "Sunday 6 December 2026 at 09:18",
+      "first_scraped_at": "2026-12-06T18:07:05.041959+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "A ROOM 25 years old Coming for 3 months acting course Looking for a room/place whitin 30 minutes ride to",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2301558817075579",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 28,
+      "bio": "She is 28 and works remotely for an education services company based in Phoenix, typically on West Coast hours. She will travel 2\u20133 weekends.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301558817075579",
+      "posted_at": "Sunday 6 December 2026 at 09:02",
+      "first_scraped_at": "2026-12-06T18:07:05.041959+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Mid March Sublease Hi all!! I am looking for a furnished sublease in NYC from mid Jan to mid March!!",
+      "group_id": "149460102285472"
     }
   ]
 }
