@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T15:07:45.678621",
-  "count": 4424,
+  "updated_at": "2026-12-05T16:08:09.838023",
+  "count": 4426,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -148006,6 +148006,71 @@
       "first_scraped_at": "2026-12-05T23:00:03.032532+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "Sublease Dec. 26, 2026 April 1, 2027 3 months) NEAR ASHBY BART $1,350 A MONTH ALL BILLS INCLUDED PRIVATE BEDROOM",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2085099128848325",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1150,
+      "neighborhood": "Haight-Ashbury",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "4B2.5B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "shared_backyard",
+        "modern_kitchen_appliances"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with two males; prefers young professional; no pets mentioned",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2085099128848325",
+      "posted_at": "Saturday 5 December 2026 at 12:03",
+      "first_scraped_at": "2026-12-06T00:00:06.927656+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "have a couple of rooms available for rent in our lovely 4 bed/2.5bath in central Haight-Ashbury beginning the first week",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1436758931557683",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1995,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "bike_room",
+        "shared_laundry",
+        "large_closet",
+        "recently_remodeled"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1436758931557683",
+      "posted_at": "Saturday 5 December 2026 at 15:49",
+      "first_scraped_at": "2026-12-06T00:00:06.927656+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for spacious studio near Telegraph Woolsey around Jan 1, 2027 Looking for someone to take over my lease and move",
       "group_id": "558742412692677"
     }
   ]

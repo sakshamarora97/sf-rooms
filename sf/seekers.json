@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T15:07:45.678621",
-  "count": 4109,
+  "updated_at": "2026-12-05T16:08:09.838023",
+  "count": 4110,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -130830,6 +130830,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "31 year old professional looking for a room in the San francisco area and to move in by Jan 15.",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1436747134892196",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-03",
+      "move_out_date": "2027-04-03",
+      "budget_min": 1400,
+      "budget_max": 1400,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Emeryville",
+        "South Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "Third-year Brown University student interning in Emeryville this spring, seeking a short-term sublet. Quiet, tidy, respectful of shared spaces; likely at work most weekdays; may extend through Apr 30.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1436747134892196",
+      "posted_at": "Saturday 5 December 2026 at 15:30",
+      "first_scraped_at": "2026-12-06T00:00:06.927656+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a 3rd-year at Brown University, and I'll be interning in Emeryville this spring (this is my mom's facebook account). I'm",
+      "group_id": "558742412692677"
     }
   ]
 }
