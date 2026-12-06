@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-06T14:16:46.466273",
-  "count": 1558,
+  "updated_at": "2026-12-06T15:19:18.060027",
+  "count": 1560,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -48545,6 +48545,82 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "room near Feb 27 Hey guys, I\u2019m looking for a roommate or sublet in NY, preferably near Brooklyn early February/end",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2301809230383871",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "East Williamsburg",
+        "Flatbush",
+        "East Flatbush",
+        "Bed-Stuy",
+        "Ocean Hill",
+        "Prospect Lefferts Gardens",
+        "Red Hook",
+        "South Williamsburg",
+        "Clinton Hill",
+        "Astoria",
+        "Ridgewood",
+        "Inwood",
+        "Washington Heights"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Solo; any gender welcome; has no pets; roommate pets OK if chill",
+      "reason": "relocation",
+      "age": 24,
+      "bio": "Remote-working engineer and sound artist who also works for an underground art platform. Minimalist, quiet, organized non-smoker, active (weights, running, meditation), often out of the apartment and will occasionally care for an uncle in Brooklyn.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301809230383871",
+      "posted_at": "Sunday 6 December 2026 at 14:20",
+      "first_scraped_at": "2026-12-06T23:07:08.161811+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "1BR, Brooklyn Queens, under $1,600, Jan 1 move-in. Hi, my name is Jaime (24M) and I\u2019m looking for a room,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29237655529237255",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Solo; has a large dog",
+      "reason": null,
+      "age": null,
+      "bio": "Seeker is one person looking for a studio or one-bedroom in Jersey City; has a large dog.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29237655529237255",
+      "posted_at": "Sunday 6 December 2026 at 15:00",
+      "first_scraped_at": "2026-12-06T23:07:08.161811+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "studio or one bedroom apartment. For one person with large dog In Jersey City Please taxi me at 2012386358",
+      "group_id": "765841576845364"
     }
   ]
 }
