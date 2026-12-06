@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-05T17:18:04.904704",
-  "count": 1535,
+  "updated_at": "2026-12-05T18:18:19.613304",
+  "count": 1536,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -47839,6 +47839,36 @@
       "first_scraped_at": "2026-12-06T01:08:32.027436+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "my current sublease is ending January 1st, and I am looking for a room. Ideally $800 a month would be",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2300762437155217",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "sublease",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a queer-friendly home",
+      "reason": null,
+      "age": 28,
+      "bio": "Recent transplant to NYC who loves fashion, thrifting, travel, tattoos, and food. Easygoing and social; studied interior design and enjoys exploring the city.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2300762437155217",
+      "posted_at": "Saturday 5 December 2026 at 17:12",
+      "first_scraped_at": "2026-12-06T02:08:19.352276+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Chase, 28, and relatively new to NYC! I\u2019m looking for roommates to sign a lease with or a sublet/lease takeover",
       "group_id": "149460102285472"
     }
   ]
