@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-05T21:07:40.426994",
-  "count": 4438,
+  "updated_at": "2026-12-05T22:07:08.200823",
+  "count": 4439,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -148471,6 +148471,37 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "looking for someone to take over my room in a shared house about a 12-minute walk from UC Berkeley. The",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1437004328199810",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": "2027-07-31",
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "furnished"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Prefers female",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1437004328199810",
+      "posted_at": "Saturday 5 December 2026 at 21:42",
+      "first_scraped_at": "2026-12-06T06:00:02.887725+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "We\u2019re looking for 1 person (female preferred) to sublet an individual room in a fully furnished 2-bedroom apartment on Bancroft",
+      "group_id": "558742412692677"
     }
   ]
 }
