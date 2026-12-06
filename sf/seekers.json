@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T09:06:47.813406",
-  "count": 4120,
+  "updated_at": "2026-12-06T10:07:02.278537",
+  "count": 4122,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -131211,6 +131211,65 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "looking for roommates in either San Francisco or Oakland. I\u2019m open to living in either city, and my budget is",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29386285841028691",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2750,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 24,
+      "bio": "24-year-old seeking roommates and an apartment in the Mission District; prefers tidy common areas, enjoys nightlife and hosting on weekends, likes sports, music, movies and video games.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29386285841028691",
+      "posted_at": "Sunday 6 December 2026 at 09:01",
+      "first_scraped_at": "2026-12-06T18:00:05.020526+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "and roommates in Mission District or Surrounding neighborhoods Hi everyone, I'm a 24M looking for roommates and an apartment in",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29389565740700701",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": null,
+      "age": 35,
+      "bio": "35-year-old in technology sales who is easy-going, clean, sociable, and communicative; enjoys cooking, hiking, working out, concerts, and volunteering.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29389565740700701",
+      "posted_at": "Sunday 6 December 2026 at 09:00",
+      "first_scraped_at": "2026-12-06T18:00:05.020526+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "name is Kevin Harvey- I'm a 35 yr. old male in technology sales. I'm easy-going, clean, sociable and communicative, and",
+      "group_id": "843764532374203"
     }
   ]
 }
