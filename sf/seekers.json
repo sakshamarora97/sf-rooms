@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T12:09:51.635740",
-  "count": 4126,
+  "updated_at": "2026-12-06T13:07:25.397051",
+  "count": 4127,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -131402,6 +131402,43 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Diya! I'm a Georgia Tech grad currently working as a software engineer and looking to move to the SF area",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2086229495401955",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Mission District",
+        "Russian Hill",
+        "NoPa",
+        "North Beach",
+        "Pacific Heights",
+        "Embarcadero"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Recent University of Texas at Austin graduate and civil engineer working in-office five days a week. Enjoys hiking, trying new cafes/restaurants, workout classes, and social weekends.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2086229495401955",
+      "posted_at": "Sunday 6 December 2026 at 11:58",
+      "first_scraped_at": "2026-12-06T21:00:02.537254+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in SF (Move in: Anytime this wk-Jan 3rd) Hey everyone!! I recently graduated from the University of Texas at Austin",
+      "group_id": "242765489748374"
     }
   ]
 }
