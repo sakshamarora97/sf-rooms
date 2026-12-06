@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T10:07:02.278537",
-  "count": 4451,
+  "updated_at": "2026-12-06T11:08:25.816991",
+  "count": 4453,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -148914,6 +148914,78 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "to sublease take over our lease for our 2b2b upper floor corner unit at 150 Van Ness. Great amenities. Large",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4817896745111994",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "West Oakland",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "private_entrance",
+        "shared_kitchen",
+        "shared_living_area",
+        "yard",
+        "furnished_private_bedrooms",
+        "utilities_included_for_mid-term",
+        "BART_access"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4817896745111994",
+      "posted_at": "Sunday 6 December 2026 at 10:16",
+      "first_scraped_at": "2026-12-06T19:00:02.410118+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "rooms with BART access Furnished Private Rooms Available in West Oakland! Enjoy comfortable furnished living in a conveniently located West",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1437639911469585",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": 1150,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "furnished",
+        "kitchen_supplies",
+        "gym",
+        "lounge",
+        "on_site_laundry",
+        "study_tables"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 females",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1437639911469585",
+      "posted_at": "Sunday 6 December 2026 at 10:21",
+      "first_scraped_at": "2026-12-06T19:00:02.410118+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "furnished double with 3 other roommmates! I am studying abroad so my side of the room would be free to",
+      "group_id": "558742412692677"
     }
   ]
 }
