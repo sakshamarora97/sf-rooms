@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T17:06:10.828622",
-  "count": 4466,
+  "updated_at": "2026-12-06T18:07:10.784993",
+  "count": 4467,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -149417,6 +149417,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for a Mission sublet for 9-10 days over the holiday, lmk (12/18-12/27 ideally). $415 flat for 415",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1437937214773188",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1500,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-31",
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "back_porch",
+        "street_parking_permit"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with two females and one male; no pets info",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1437937214773188",
+      "posted_at": "Sunday 6 December 2026 at 18:02",
+      "first_scraped_at": "2026-12-07T02:00:01.088296+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for someone to sublet my single in a 4bd/2br apt for spring and summer. You would be sharing the space",
+      "group_id": "558742412692677"
     }
   ]
 }
