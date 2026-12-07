@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T06:24:31.630949",
-  "count": 1584,
+  "updated_at": "2026-12-07T07:26:12.375625",
+  "count": 1586,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -49379,6 +49379,65 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Roommates. Move in date flexible Hey everyone! I'm Nancy (23, turning 24 soon), relocating from Oklahoma to NYC for a",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2966428077056790",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female flatmate (late 20s\u2013early 30s).",
+      "reason": null,
+      "age": null,
+      "bio": "Seeks a female flatmate to share a 2B2B starting early next year, budget up to $2300.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2966428077056790",
+      "posted_at": "Monday 7 December 2026 at 06:17",
+      "first_scraped_at": "2026-12-07T15:11:48.260979+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "female flatmate in late 20s early 30s to share 2b2b with starting early next year; budget up to ~2300. Please",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "29244977155171759",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-20",
+      "move_out_date": "2027-01-27",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Paulus Hook"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "Two visitors from France seeking a short-term guest bedroom while spending most time at a nearby apartment.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29244977155171759",
+      "posted_at": "Monday 7 December 2026 at 07:06",
+      "first_scraped_at": "2026-12-07T15:11:48.260979+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "sister and her husband are visiting us from France from January 20th to 27th, and we are looking for a",
+      "group_id": "765841576845364"
     }
   ]
 }
