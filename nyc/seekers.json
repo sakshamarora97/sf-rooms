@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-06T15:19:18.060027",
-  "count": 1560,
+  "updated_at": "2026-12-06T16:24:32.925937",
+  "count": 1561,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -48621,6 +48621,38 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "studio or one bedroom apartment. For one person with large dog In Jersey City Please taxi me at 2012386358",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2301844383713689",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Manhattan",
+        "Queens"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "23-year-old working in Midtown Manhattan, originally from New York and attended UGA; enjoys traveling, fitness, sports, and socializing with friends.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301844383713689",
+      "posted_at": "Sunday 6 December 2026 at 15:02",
+      "first_scraped_at": "2026-12-07T00:06:31.733770+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "23 and work in Midtown Manhattan. I am currently living with my parents in the suburbs and looking to make",
+      "group_id": "149460102285472"
     }
   ]
 }
