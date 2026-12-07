@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T10:08:57.404742",
-  "count": 4149,
+  "updated_at": "2026-12-07T11:10:32.006207",
+  "count": 4150,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132105,6 +132105,35 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "I are looking for a private, furnished rental in Peninsula starting January 3 for at least 3 months. We\u2019re both",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2087264451965126",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-01-18",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "23-year-old travel nurse; wants female roommates",
+      "reason": "new_job",
+      "age": 23,
+      "bio": "23-year-old travel nurse starting a contract at UCSF Mission Bay; outgoing, social, clean and adventurous; enjoys hiking, volleyball, pickleball, gym and trying restaurants.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2087264451965126",
+      "posted_at": "Monday 7 December 2026 at 10:03",
+      "first_scraped_at": "2026-12-07T19:00:02.522038+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Room/Sublet Mid January April Hi everyone! I\u2019m 23, originally from Colorado, and currently a travel nurse in Connecticut. I just",
+      "group_id": "242765489748374"
     }
   ]
 }
