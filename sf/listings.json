@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T11:10:32.006207",
-  "count": 4509,
+  "updated_at": "2026-12-07T12:08:29.395254",
+  "count": 4510,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -150901,6 +150901,39 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": null,
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1438759684690941",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1425,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-06-01",
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "laundry_on_site",
+        "hardwood_floors",
+        "private_entrances",
+        "natural_light"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Female-identifying students preferred; lives with 2 roommates; pets not mentioned",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1438759684690941",
+      "posted_at": "Monday 7 December 2026 at 11:30",
+      "first_scraped_at": "2026-12-07T20:00:07.506698+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "SOUTHSIDE SPRING 2027 SUBLEASE Hello! My roommates and I are studying abroad in the Spring, we have a single bedroom",
+      "group_id": "558742412692677"
     }
   ]
 }
