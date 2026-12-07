@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T13:07:37.241704",
-  "count": 4152,
+  "updated_at": "2026-12-07T14:09:40.203266",
+  "count": 4153,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132198,6 +132198,39 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking for housing in Berkeley (preferably east berkeley) starting Jan 2027. I\u2019m looking for a longer lease rather than just",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29409229148734360",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "single-family house",
+        "3-4 bedrooms"
+      ],
+      "preferred_neighborhoods": [
+        "Noe Valley",
+        "Pacific Heights",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 4,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "French family (two adults and twin 3-year-old daughters) newly arrived in San Francisco seeking a 3\u20134 bedroom single-family house near Noe Valley, Pacific Heights, or Russian Hill with outdoor space and parking, move-in mid-January 2027.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29409229148734360",
+      "posted_at": "Monday 7 December 2026 at 13:22",
+      "first_scraped_at": "2026-12-07T22:00:03.032838+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "a French family who recently arrived in San Francisco, looking for a house for our family my husband, our twin",
+      "group_id": "843764532374203"
     }
   ]
 }
