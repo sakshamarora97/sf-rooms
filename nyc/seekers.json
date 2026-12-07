@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-06T16:24:32.925937",
-  "count": 1561,
+  "updated_at": "2026-12-06T17:25:01.030807",
+  "count": 1563,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -48652,6 +48652,70 @@
       "first_scraped_at": "2026-12-07T00:06:31.733770+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "23 and work in Midtown Manhattan. I am currently living with my parents in the suburbs and looking to make",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2301915107039950",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-04-30",
+      "budget_min": 1200,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Crown Heights",
+        "Flatbush",
+        "Park Slope"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 27,
+      "bio": "27-year-old who works seasonally in Alaska and will be working in-person in Brooklyn. Seeks a relaxing, clean, chill furnished room; enjoys coffee, nature, and movies.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301915107039950",
+      "posted_at": "Sunday 6 December 2026 at 16:47",
+      "first_scraped_at": "2026-12-07T01:06:13.518872+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "looking to sublet a furnished room in Brooklyn from Jan 1st April 30th! I\u2019d love to be in Crown Heights,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2301882703709857",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": "2027-06-06",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Crown Heights",
+        "Bed-Stuy"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Nonbinary lesbian; wants people interested in getting to know each other; null",
+      "reason": "student",
+      "age": 28,
+      "bio": "Nonbinary lesbian graduate student at NYU in interdisciplinary studies; researching sociolinguistics and trans studies; likes cooking, movies, comedy, and cleanliness.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2301882703709857",
+      "posted_at": "Sunday 6 December 2026 at 15:57",
+      "first_scraped_at": "2026-12-07T01:06:13.518872+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room/sublet! hey friends, my name is paddy, i\u2019m 28, nonbinary lesbian, i moved here last August (I\u2019m from Germany and",
       "group_id": "149460102285472"
     }
   ]
