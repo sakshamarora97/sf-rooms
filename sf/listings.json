@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-06T18:07:10.784993",
-  "count": 4467,
+  "updated_at": "2026-12-06T19:07:20.936689",
+  "count": 4469,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -149449,6 +149449,73 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "for someone to sublet my single in a 4bd/2br apt for spring and summer. You would be sharing the space",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4818314555070213",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Lake Merritt",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "patio",
+        "gas_stove",
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4818314555070213",
+      "posted_at": "Sunday 6 December 2026 at 18:06",
+      "first_scraped_at": "2026-12-07T03:00:02.450559+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "to takeover my 1bd/1ba lease starting end of January. 6 month lease takeover with option to renew 1bd/ba 612 sqft",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2086462098712028",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2200,
+      "neighborhood": "San Mateo",
+      "area": "The Peninsula",
+      "available_from": "2027-01-20",
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "swimming_pool",
+        "gym",
+        "gated_community",
+        "parking",
+        "wifi"
+      ],
+      "utilities_included": true,
+      "pets_allowed": true,
+      "building_name": "CitySouth Apartments",
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants a female roommate; pets OK",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2086462098712028",
+      "posted_at": "Sunday 6 December 2026 at 17:50",
+      "first_scraped_at": "2026-12-07T03:00:02.450559+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Simran, and I\u2019m looking for a female roommate to share a 2 bed, 2 bath apartment in San Mateo, starting",
+      "group_id": "242765489748374"
     }
   ]
 }
