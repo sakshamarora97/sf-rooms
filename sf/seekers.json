@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T06:11:00.928938",
-  "count": 4147,
+  "updated_at": "2026-12-07T07:11:45.465658",
+  "count": 4149,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132047,6 +132047,64 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Private Bedroom Private Bathroom Bay Area April 2027 Hi everyone! my name is Jovana im a 22 year old female",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "29401616982828910",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 26,
+      "bio": "They are a 26-year-old moving from Seattle to San Francisco; co-founded a SF-based fintech startup and enjoys skiing, working out, pickleball, coding, and socializing.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29401616982828910",
+      "posted_at": "Monday 7 December 2026 at 06:34",
+      "first_scraped_at": "2026-12-07T15:00:04.192309+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "Gio, I\u2019m 26, and I\u2019m moving to SF from Seattle. I\u2019m looking for a room in or near Nob Hill",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29399800579677217",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-03",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "entire_unit"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": null,
+      "age": null,
+      "bio": "A couple of traveling healthcare professionals seeking a furnished private rental on the Peninsula starting Jan 3 for at least three months.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29399800579677217",
+      "posted_at": "Monday 7 December 2026 at 06:34",
+      "first_scraped_at": "2026-12-07T15:00:04.192309+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "I are looking for a private, furnished rental in Peninsula starting January 3 for at least 3 months. We\u2019re both",
+      "group_id": "843764532374203"
     }
   ]
 }
