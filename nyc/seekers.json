@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T13:17:28.644487",
-  "count": 1607,
+  "updated_at": "2026-12-07T14:18:14.171746",
+  "count": 1608,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50091,6 +50091,38 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "sublet/lease takeover starting january 2027 Hi guys! Looking for a room in Manhattan or Brooklyn starting January 2027. long term",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29248541761481965",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2100,
+      "budget_max": 2100,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Downtown Jersey City",
+        "Newport",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Working professional relocating to the NYC area for work. Clean, respectful, easygoing; seeking a private bedroom and bathroom with a like-minded roommate.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29248541761481965",
+      "posted_at": "Monday 7 December 2026 at 13:38",
+      "first_scraped_at": "2026-12-07T22:09:46.680329+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Room Roommate Jersey City Hoboken Jan 1 Hi everyone! I'm relocating to the NYC area for work and looking for",
+      "group_id": "765841576845364"
     }
   ]
 }
