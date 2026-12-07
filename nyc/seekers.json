@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T12:20:26.723554",
-  "count": 1605,
+  "updated_at": "2026-12-07T13:17:28.644487",
+  "count": 1607,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50013,6 +50013,84 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "studio near Lincoln Center Jan to Aug Looking for a Private Furnished 1-bedroom (or studio) apartment within 30 minutes of",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2302871380277656",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "sublet",
+        "lease_takeover",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Williamsburg",
+        "Bed-Stuy",
+        "Park Slope"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Student; prefers queer people and/or women",
+      "reason": "student",
+      "age": null,
+      "bio": "She is a Musical Theatre student from Southern California working at a restaurant, passionate about ASL and accessibility in the arts. She commutes to Manhattan five days a week, is very tidy and values clear communication.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2302871380277656",
+      "posted_at": "Monday 7 December 2026 at 12:13",
+      "first_scraped_at": "2026-12-07T21:07:42.400755+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Takeover/Roommates ASAP Move-In Jan 1st Hi! I'm Aubrie, and I'm looking for a sublet, lease takeover, or potential roommates for",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2302828640281930",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "sublet",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Upper East Side",
+        "Upper West Side",
+        "Gramercy",
+        "Kips Bay",
+        "Murray Hill",
+        "East Village",
+        "Brooklyn Heights",
+        "Cobble Hill",
+        "Boerum Hill",
+        "Fort Greene",
+        "Clinton Hill",
+        "Bed-Stuy"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Girl; wants female roommates; has no pets",
+      "reason": "relocation",
+      "age": 23,
+      "bio": "She is a video editor moving from New Jersey; works from home some days, outgoing, clean, non-smoker, active and low-visitors.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2302828640281930",
+      "posted_at": "Monday 7 December 2026 at 11:16",
+      "first_scraped_at": "2026-12-07T21:07:42.400755+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "sublet/lease takeover starting january 2027 Hi guys! Looking for a room in Manhattan or Brooklyn starting January 2027. long term",
+      "group_id": "149460102285472"
     }
   ]
 }
