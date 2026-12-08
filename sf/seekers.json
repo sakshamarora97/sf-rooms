@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T15:08:26.360584",
-  "count": 4153,
+  "updated_at": "2026-12-07T16:14:31.939071",
+  "count": 4154,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132231,6 +132231,43 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "a French family who recently arrived in San Francisco, looking for a house for our family my husband, our twin",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4819275351640800",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-29",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "SoMa",
+        "Nob Hill",
+        "Pacific Heights",
+        "Mission District",
+        "Potrero Hill",
+        "Mission Bay",
+        "South Beach",
+        "Hayes Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "They are a fun, easygoing person joining PwC in SoMa; will work in-office 3\u20134 days/week and values cleanliness and tidy common spaces.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4819275351640800",
+      "posted_at": "Monday 7 December 2026 at 10:05",
+      "first_scraped_at": "2026-12-08T00:00:02.646576+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "I\u2019ll be moving to San Francisco on 29th December 2026 and joining PwC, with my office in the SoMa area,",
+      "group_id": "2176716625896699"
     }
   ]
 }
