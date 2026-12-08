@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-08T08:16:11.264376",
-  "count": 1622,
+  "updated_at": "2026-12-08T09:24:22.281988",
+  "count": 1623,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50575,6 +50575,36 @@
       "first_scraped_at": "2026-12-08T15:08:29.405867+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "are looking for a fourth roommate to join us in our search for a January 1st apartment in Brooklyn! We",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2303832546848206",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 26,
+      "bio": "26-year-old moving from Central NJ to Manhattan for work. Quiet, clean, non-smoking, health-focused, into music and culture.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303832546848206",
+      "posted_at": "Tuesday 8 December 2026 at 08:44",
+      "first_scraped_at": "2026-12-08T17:07:15.136130+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Manhattan Early January Move-In ~$1,000/mo Budget Hey everyone! I\u2019m Steven (26M), and I\u2019m looking for a room in Manhattan starting",
       "group_id": "149460102285472"
     }
   ]
