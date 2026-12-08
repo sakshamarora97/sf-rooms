@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T16:14:31.939071",
-  "count": 4154,
+  "updated_at": "2026-12-07T17:11:02.337600",
+  "count": 4156,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132268,6 +132268,71 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "I\u2019ll be moving to San Francisco on 29th December 2026 and joining PwC, with my office in the SoMa area,",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4819601508274851",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2400,
+      "budget_max": 2800,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Financial District",
+        "North Beach",
+        "Embarcadero",
+        "Rincon Hill",
+        "SoMa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommate",
+      "reason": null,
+      "age": null,
+      "bio": "Late-20s UC Berkeley grad working in marketing and operations in the VC/tech space, in-office five days a week. Outgoing, tidy, enjoys Pilates, caf\u00e9s, music, restaurants, travel, and occasionally hosts small gatherings.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4819601508274851",
+      "posted_at": "Monday 7 December 2026 at 16:05",
+      "first_scraped_at": "2026-12-08T01:00:02.405231+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "female roommate to find a beautiful 2B2B in SF together Mid\u2013Late December Move-in Hi ladies! I\u2019m looking for a like-minded",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1431447302088846",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-06",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "3 bedroom",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Southside Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Three males.",
+      "reason": "student",
+      "age": null,
+      "bio": "Three grad researchers from ETH Zurich (mech eng, robotics, math) seeking a 3BR or shared rooms for the spring semester; clean, non-smokers.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1431447302088846",
+      "posted_at": "Monday 7 December 2026 at 15:37",
+      "first_scraped_at": "2026-12-08T01:00:02.405231+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "and two friends (all grad researchers from ETH Zurich) are coming to Berkeley for the spring semester and still need",
+      "group_id": "558742412692677"
     }
   ]
 }
