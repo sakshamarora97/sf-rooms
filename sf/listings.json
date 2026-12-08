@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T11:06:55.249345",
-  "count": 4574,
+  "updated_at": "2026-12-08T12:07:15.573555",
+  "count": 4576,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -153086,6 +153086,68 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "a furnished room in San Francisco near Civic Center? Here\u2019s a look inside Hotel EPIK at 706 Polk Street, at",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2088454988512739",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1750,
+      "neighborhood": "Lower Pac Heights",
+      "area": "San Francisco",
+      "available_from": "2026-12-15",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 5,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 5 people; no gender or pets info",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088454988512739",
+      "posted_at": "Tuesday 8 December 2026 at 11:25",
+      "first_scraped_at": "2026-12-08T20:00:02.837716+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in Lower Pac Heights for a month starting December 15th ($1,750, en suite bathroom). It's a lovely old house shared",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2088412048517033",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Pacific Heights",
+      "area": "San Francisco",
+      "available_from": "2026-12-13",
+      "available_until": "2027-01-03",
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "king_bed",
+        "professionally_managed_building",
+        "in_building_gym",
+        "in_unit_laundry",
+        "secure_package_room"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088412048517033",
+      "posted_at": "Tuesday 8 December 2026 at 10:27",
+      "first_scraped_at": "2026-12-08T20:00:02.837716+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Sublet Dec 13 Jan 3 Hey everyone! I\u2019m subletting my furnished apartment right in the heart of Pacific Heights from",
+      "group_id": "242765489748374"
     }
   ]
 }

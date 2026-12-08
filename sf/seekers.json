@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T11:06:55.249345",
-  "count": 4173,
+  "updated_at": "2026-12-08T12:07:15.573555",
+  "count": 4175,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132866,6 +132866,68 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Roommates San Francisco Nearby Areas Hello everyone! I\u2019m relocating to California for work and actively looking for accommodation in San",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4820644528170549",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "SoMa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Works full-time in tech and freelances in film and video production. Early-rising fitness enthusiast who keeps a clean, quiet home.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4820644528170549",
+      "posted_at": "Tuesday 8 December 2026 at 10:00",
+      "first_scraped_at": "2026-12-08T20:00:02.837716+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "My name is Chris, and I'm currently looking for a new place to call home in the Bay Area! A",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2088461955178709",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Relocating to San Francisco for a new job in February 2027; seeking a 6-month sublet (studio, 1BR, or room) with budget up to $3000/month including utilities.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088461955178709",
+      "posted_at": "Tuesday 8 December 2026 at 11:35",
+      "first_scraped_at": "2026-12-08T20:00:02.837716+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "6-month sublet starting February 2027! Hi everyone! My name is Iandra and I am relocating other SF for my new",
+      "group_id": "242765489748374"
     }
   ]
 }
