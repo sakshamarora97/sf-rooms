@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T21:11:18.317520",
-  "count": 4556,
+  "updated_at": "2026-12-07T22:10:50.340236",
+  "count": 4557,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -152499,6 +152499,36 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "have a SICK private bedroom/bathroom in the 360 for lease takeover. This a 21st Floor gem with a balcony and",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1439184077981835",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": null,
+      "rent": 1200,
+      "neighborhood": "Grand Lake",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1439184077981835",
+      "posted_at": "Monday 7 December 2026 at 21:25",
+      "first_scraped_at": "2026-12-08T06:00:03.537025+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Oakland Now Hey everyone! I'm looking for someone to take over my room in a great apartment in the Grand",
+      "group_id": "558742412692677"
     }
   ]
 }

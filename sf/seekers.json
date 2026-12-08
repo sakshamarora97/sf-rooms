@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T21:11:18.317520",
-  "count": 4162,
+  "updated_at": "2026-12-07T22:10:50.340236",
+  "count": 4163,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132513,6 +132513,43 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "HOUSE TO RENT SAN JOSE, MILPITAS, SANTA CLARA AREA PREFER 3BDR with a Garage. THANKS!",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2087181721973399",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-08",
+      "move_out_date": "2027-07-01",
+      "budget_min": 1800,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Hayes Valley",
+        "Mission District",
+        "Duboce Triangle",
+        "Castro",
+        "SoMa",
+        "East Cut",
+        "Rincon Hill",
+        "South Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "23-year-old; has no pets",
+      "reason": "internship",
+      "age": 23,
+      "bio": "23-year-old intern, morning person who keeps a quiet, tidy home and works in the office weekdays. Enjoys baking, crafting, hiking and cozy video games.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2087181721973399",
+      "posted_at": "Monday 7 December 2026 at 08:31",
+      "first_scraped_at": "2026-12-08T06:00:03.537025+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "room in SF, Jan 8\u2013Jul 1, ~$1,800/mo I'm moving to San Francisco for a six-month, full-time, paid tech internship downtown,",
+      "group_id": "242765489748374"
     }
   ]
 }
