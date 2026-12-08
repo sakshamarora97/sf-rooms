@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-07T19:11:14.409818",
-  "count": 4157,
+  "updated_at": "2026-12-07T20:10:16.645650",
+  "count": 4158,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132366,6 +132366,34 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "2-bedroom, 2-bathroom apartment! Hi everyone! My roommate and I are currently looking for a new place to call home. Here\u2019s",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4819757214925947",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 30,
+      "bio": "Accounting professional at Zillow, remote but works from coworking spaces and out most days. Tidy, respectful, seeking a room in a 1\u20133 bedroom with outdoor space or a gym.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4819757214925947",
+      "posted_at": "Monday 7 December 2026 at 18:54",
+      "first_scraped_at": "2026-12-08T04:00:06.028366+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "am Scott, 30, moving to San Francisco next month, and I am looking to rent a room in a 1-3",
+      "group_id": "2176716625896699"
     }
   ]
 }
