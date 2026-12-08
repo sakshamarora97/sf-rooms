@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T09:07:10.145258",
-  "count": 4171,
+  "updated_at": "2026-12-08T10:07:33.857787",
+  "count": 4173,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132803,6 +132803,69 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "3BR for short term sublet Hey, I\u2019m looking for a 3BR to sublet for 1 week starting January 10. This",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2088342221857349",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-15",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "South San Francisco"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "Seeks a Jan 15\u2013May 15 sublet in South San Francisco for a son interning nearby; prefers a studio or one-bedroom independent place near Caltrain.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088342221857349",
+      "posted_at": "Tuesday 8 December 2026 at 09:00",
+      "first_scraped_at": "2026-12-08T18:00:02.838662+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "sublet from Jan 15 to May 15 in South San francisco, for my son, who is interning at a company",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1439777997922443",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-25",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Daly City",
+        "San Bruno"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Relocating working professional seeking housing in San Francisco area; friendly, responsible, organized, respectful of roommates' privacy.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1439777997922443",
+      "posted_at": "Tuesday 8 December 2026 at 09:56",
+      "first_scraped_at": "2026-12-08T18:00:02.838662+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Roommates San Francisco Nearby Areas Hello everyone! I\u2019m relocating to California for work and actively looking for accommodation in San",
+      "group_id": "558742412692677"
     }
   ]
 }

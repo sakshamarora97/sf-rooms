@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T09:07:10.145258",
-  "count": 4572,
+  "updated_at": "2026-12-08T10:07:33.857787",
+  "count": 4574,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -153021,6 +153021,71 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Private Modern Studio on Mission Valencia st, 2 blocks from Dolores Park (short, long-term both) Location 811 Valencia St, right",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2828011797594624",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 950,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "gigabit_wifi",
+        "cleaning_service",
+        "trash_service"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Haste House",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a male roommate",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2828011797594624",
+      "posted_at": "Tuesday 8 December 2026 at 10:00",
+      "first_scraped_at": "2026-12-08T18:00:02.838662+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "bed in a shared double near Cal $950/month One bed opens up in late December at Haste House, 2728 Haste",
+      "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1439780924588817",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Civic Center",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "bedding",
+        "desk",
+        "wifi",
+        "mini_fridge"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Hotel EPIK",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1439780924588817",
+      "posted_at": "Tuesday 8 December 2026 at 10:00",
+      "first_scraped_at": "2026-12-08T18:00:02.838662+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a furnished room in San Francisco near Civic Center? Here\u2019s a look inside Hotel EPIK at 706 Polk Street, at",
+      "group_id": "558742412692677"
     }
   ]
 }
