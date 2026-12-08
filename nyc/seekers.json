@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-08T11:31:00.701430",
-  "count": 1627,
+  "updated_at": "2026-12-08T12:27:22.515774",
+  "count": 1628,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50729,6 +50729,40 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "for a apartment/room near Seton Hall University in South Orange, NJ. My preferences are a place that is close to",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2303951870169607",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "West Village",
+        "Greenwich Village",
+        "Chelsea"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 26,
+      "bio": "26-year-old designer for an Australian haircare brand relocating from Copenhagen; social, enjoys dining out and cozy nights in; clean and considerate.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303951870169607",
+      "posted_at": "Tuesday 8 December 2026 at 11:13",
+      "first_scraped_at": "2026-12-08T20:07:20.407690+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "NYC looking for a place from mid-January! Hey I'm G! I am moving from Copenhagen to NYC with work, so",
+      "group_id": "149460102285472"
     }
   ]
 }
