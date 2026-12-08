@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T08:06:22.122341",
-  "count": 4169,
+  "updated_at": "2026-12-08T09:07:10.145258",
+  "count": 4171,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132740,6 +132740,69 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "and I build underwater robots ROVs that inspect ship hulls and subsea structures for clients across Europe, MENA, the Caribbean",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29414535611537047",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1899,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Richmond District",
+        "Sunset District",
+        "Japantown",
+        "Western Addition",
+        "Pacific Heights",
+        "Presidio"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Works in an office Monday\u2013Friday, typically away 6:30am\u20136:30pm. Quiet and active (runs, climbs, skis), likes to cook and values neat shared spaces.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29414535611537047",
+      "posted_at": "Tuesday 8 December 2026 at 08:01",
+      "first_scraped_at": "2026-12-08T17:00:03.119506+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "bedroom in the Richmond/Sunset area. Budget 1900$. Flexible with move in date (as soon as within the next week or",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29418788764445065",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-01-10",
+      "move_out_date": "2026-01-17",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "3BR"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "Seeking a short-term 3BR sublet for European colleagues visiting San Francisco for a conference.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29418788764445065",
+      "posted_at": "Tuesday 8 December 2026 at 08:01",
+      "first_scraped_at": "2026-12-08T17:00:03.119506+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "3BR for short term sublet Hey, I\u2019m looking for a 3BR to sublet for 1 week starting January 10. This",
+      "group_id": "843764532374203"
     }
   ]
 }
