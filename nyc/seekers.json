@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-08T06:19:41.896371",
-  "count": 1620,
+  "updated_at": "2026-12-08T07:17:40.089164",
+  "count": 1622,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50515,6 +50515,67 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Room Roommate in an and around Jersey City/ Hoboken area Hi everyone! I am currently looking to sign a new",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2303582143539913",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 700,
+      "budget_max": 1100,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan",
+        "Queens"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Safety-sensitive professional; wants gainfully employed safety-sensitive roommates",
+      "reason": null,
+      "age": 49,
+      "bio": "49-year-old safety-sensitive transportation worker seeking a quiet room near Midtown; non-smoking, non-drinking, works long hours and is home only to sleep.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303582143539913",
+      "posted_at": "Tuesday 8 December 2026 at 04:22",
+      "first_scraped_at": "2026-12-08T15:08:29.405867+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "to anyone you might know: Safety sensitive stable career person Looking for a Quiet room to rent. Budget: 700-1100 total.",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2303326566898804",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Both in LGBTQIA+ community; wants LGBTQIA+ roommate (girls/gays/theys welcome); has one dog, only pet.",
+      "reason": null,
+      "age": null,
+      "bio": "Group of three LGBTQIA+ roommates seeking a fourth for a January 1st move-in in Brooklyn. They want a communicative, clean roommate comfortable with a dog; strong rental history required.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303326566898804",
+      "posted_at": "Monday 7 December 2026 at 22:41",
+      "first_scraped_at": "2026-12-08T15:08:29.405867+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "are looking for a fourth roommate to join us in our search for a January 1st apartment in Brooklyn! We",
+      "group_id": "149460102285472"
     }
   ]
 }
