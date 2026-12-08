@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T21:23:14.583012",
-  "count": 1616,
+  "updated_at": "2026-12-07T22:22:05.612254",
+  "count": 1617,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50390,6 +50390,34 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "looking for affordable accommodation in NYC from December 27 to January 1 (5 nights). Budget: $30 per night. Open to",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2303266913571436",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Two friends seeking a short five-day stay in NYC in late March/early April. Willing to water plants or feed cats; can share a bed if needed.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303266913571436",
+      "posted_at": "Monday 7 December 2026 at 21:16",
+      "first_scraped_at": "2026-12-08T06:10:55.507187+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room in NYC late March/early April for two Hello! My friend and I are looking for a room to stay",
+      "group_id": "149460102285472"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T21:23:14.583012",
-  "count": 4955,
+  "updated_at": "2026-12-07T22:22:05.612254",
+  "count": 4956,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -165966,6 +165966,43 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "IMMEDIATE MOVE-IN Jersey City Heights, NJ Private bedroom available immediately until December 31st. Apartment Location Highlights: Comfortable private bedroom In-unit",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2303210890243705",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 4000,
+      "neighborhood": "Williamsburg",
+      "area": "Brooklyn",
+      "available_from": "2026-12-20",
+      "available_until": "2027-01-30",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "private_balcony",
+        "wfh_setup",
+        "west_elm_furniture",
+        "full_sized_kitchen",
+        "sun_shades",
+        "courtyard"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303210890243705",
+      "posted_at": "Monday 7 December 2026 at 19:58",
+      "first_scraped_at": "2026-12-08T06:10:55.507187+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "sublet $4000 with balcony Sublet New Building 1bd 1ba Williamsburg Hi! I am a full time professional and will be",
+      "group_id": "149460102285472"
     }
   ]
 }
