@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T07:08:24.449205",
-  "count": 4168,
+  "updated_at": "2026-12-08T08:06:22.122341",
+  "count": 4169,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -132704,6 +132704,42 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking for female roommates for Fall 2027 at Berkeley! My budget is under $1,000/month, preferably somewhere close to campus. If",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2088276288530609",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-20",
+      "move_out_date": "2027-05-15",
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Dogpatch",
+        "Potrero Hill",
+        "Mission Bay",
+        "Mission District",
+        "SoMa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants: studio/1BR/room; prefers Dogpatch, Potrero, Mission Bay, Mission, SoMa; up to $2,500, ideally all-in.",
+      "reason": "new_job",
+      "age": 24,
+      "bio": "Builds underwater robots; joining YC and relocating to San Francisco for the batch.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088276288530609",
+      "posted_at": "Tuesday 8 December 2026 at 07:47",
+      "first_scraped_at": "2026-12-08T16:00:07.565495+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "and I build underwater robots ROVs that inspect ship hulls and subsea structures for clients across Europe, MENA, the Caribbean",
+      "group_id": "242765489748374"
     }
   ]
 }
