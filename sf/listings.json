@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T14:05:47.480972",
-  "count": 4578,
+  "updated_at": "2026-12-08T15:05:58.951789",
+  "count": 4580,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -153215,6 +153215,76 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "by Dec 30th I have a private room (shared bathroom) available in a cute 3 bed 2 bath house in",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "2088597558498482",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1900,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-06-30",
+      "unit_config": "3B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "dishwasher",
+        "in_unit_laundry",
+        "garbage_disposal"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088597558498482",
+      "posted_at": "Tuesday 8 December 2026 at 14:54",
+      "first_scraped_at": "2026-12-08T23:00:04.192906+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in the Mission, January-June, $1900 Hi everyone! Posting this again, we are looking for a third roommate in an amazing",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2088562918501946",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2283,
+      "neighborhood": "Mission Bay",
+      "area": "San Francisco",
+      "available_from": "2026-12-31",
+      "available_until": "2027-03-01",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "basketball_court",
+        "rock_climbing_wall",
+        "resident_lounge",
+        "coworking_space",
+        "wifi",
+        "pool_table",
+        "bbq"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Avalon Mission Bay",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with one male and one female",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088562918501946",
+      "posted_at": "Tuesday 8 December 2026 at 14:01",
+      "first_scraped_at": "2026-12-08T23:00:04.192906+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Sublease: Dec 31 Mar 1 Subleasing my room in a 3BR/2BA at Avalon Mission Bay. Looking for someone ASAP! Rent:",
+      "group_id": "242765489748374"
     }
   ]
 }
