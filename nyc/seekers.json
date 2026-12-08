@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-08T12:27:22.515774",
-  "count": 1628,
+  "updated_at": "2026-12-08T13:16:35.347029",
+  "count": 1630,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50763,6 +50763,73 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "NYC looking for a place from mid-January! Hey I'm G! I am moving from Copenhagen to NYC with work, so",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2304012276830233",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2700,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Searching for a studio or one-bedroom in Manhattan with a roughly $2,700 budget (flexible); seeks about a six-month lease and immediate move-in.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2304012276830233",
+      "posted_at": "Tuesday 8 December 2026 at 12:41",
+      "first_scraped_at": "2026-12-08T21:06:11.133702+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "looking for a studio or 1 bedroom in manhattan, my budget is around 2700 but can be flexible for the",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1038669645270378",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-25",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "East Village",
+        "Lower East Side",
+        "West Village",
+        "SoHo",
+        "Midtown"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Solo; has two cats",
+      "reason": "student",
+      "age": 27,
+      "bio": "27-year-old former flight attendant from Berlin who studied in San Diego and will continue studies in NYC; social, outgoing, independent, enjoys art and culture, bringing two cats.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1038669645270378",
+      "posted_at": "Tuesday 8 December 2026 at 12:54",
+      "first_scraped_at": "2026-12-08T21:06:11.133702+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "apartment room in NYC starting late January! Hi everyone! My name is Emelle, I just turned 27, and I\u2019m originally",
+      "group_id": "312692887868061"
     }
   ]
 }
