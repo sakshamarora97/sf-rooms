@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T20:23:04.230660",
-  "count": 4954,
+  "updated_at": "2026-12-07T21:23:14.583012",
+  "count": 4955,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -165934,6 +165934,38 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "IN MANHATTAN $140/NIGHT West 109th Street, Upper West Side a nice neighborhood in Manhattan. Perfect for tourists, business travelers, or",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29251820687820739",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "The Heights",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": "2026-12-31",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "near_transit",
+        "near_shops"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29251820687820739",
+      "posted_at": "Monday 7 December 2026 at 20:26",
+      "first_scraped_at": "2026-12-08T05:11:24.054977+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "IMMEDIATE MOVE-IN Jersey City Heights, NJ Private bedroom available immediately until December 31st. Apartment Location Highlights: Comfortable private bedroom In-unit",
+      "group_id": "765841576845364"
     }
   ]
 }
