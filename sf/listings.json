@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T06:09:49.974781",
-  "count": 4564,
+  "updated_at": "2026-12-08T07:08:24.449205",
+  "count": 4565,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -152590,6 +152590,40 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Bathroom in Mission Bay $2,421/month Spacious private bedroom available in a modern 2-bedroom, 2-bathroom apartment in Mission Bay, San Francisco.",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2087940291897542",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "short_term",
+      "rent": 2370,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": "2027-01-16",
+      "available_until": "2027-07-12",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "gym",
+        "courtyard",
+        "library/game room",
+        "package_room",
+        "balcony"
+      ],
+      "utilities_included": false,
+      "pets_allowed": true,
+      "building_name": "SoMa Square Apartments",
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Lives with 1 person; wants considerate, clean roommate; pets OK",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2087940291897542",
+      "posted_at": "Tuesday 8 December 2026 at 01:36",
+      "first_scraped_at": "2026-12-08T14:00:02.530132+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Bed Bath in 2B/2B at SoMa Square (SF) Available Jan 16, 2027 Hi everyone! I'm looking for a roommate to",
+      "group_id": "242765489748374"
     },
     {
       "listing_id": "1439310804635829",
