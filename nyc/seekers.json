@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-07T16:25:24.570142",
-  "count": 1611,
+  "updated_at": "2026-12-07T17:22:36.819254",
+  "count": 1612,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -50215,6 +50215,38 @@
       "first_scraped_at": "2026-12-08T00:14:36.682917+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "name is Euna and I am looking for a roommate (or two) to live with starting early January! My current",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2303055353592592",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": 1700,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Upper West Side",
+        "Midtown East",
+        "Upper East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female",
+      "reason": "new_job",
+      "age": 22,
+      "bio": "Recent Berkeley grad starting a fintech job in NYC; tidy and organized, enjoys vintage fashion, film, tennis, travel and finding dessert spots.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2303055353592592",
+      "posted_at": "Monday 7 December 2026 at 16:28",
+      "first_scraped_at": "2026-12-08T01:11:07.396550+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Midtown/UWS/UES, Move-In Feb 1, 5-7 Months, $1,700\u20132,000 Hi everyone! I'm Zoe (22F), graduating from UC Berkeley this December and moving",
       "group_id": "149460102285472"
     }
   ]
