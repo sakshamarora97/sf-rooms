@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T12:07:15.573555",
-  "count": 4576,
+  "updated_at": "2026-12-08T13:06:05.449899",
+  "count": 4577,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -153147,6 +153147,43 @@
       "first_scraped_at": "2026-12-08T20:00:02.837716+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Sublet Dec 13 Jan 3 Hey everyone! I\u2019m subletting my furnished apartment right in the heart of Pacific Heights from",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2088505571841014",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2600,
+      "neighborhood": "Lower Pacific Heights",
+      "area": "San Francisco",
+      "available_from": "2026-12-15",
+      "available_until": null,
+      "unit_config": "7B4B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 7,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "backyard",
+        "firepit",
+        "furnished",
+        "large_living_room",
+        "3_fridges",
+        "shared_kitchen"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Group of professionals and grad students in their 20s; wants 1 female roommate",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088505571841014",
+      "posted_at": "Tuesday 8 December 2026 at 12:38",
+      "first_scraped_at": "2026-12-08T21:00:03.539016+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "\ud835\udfcf \ud835\udc05\ud835\udc04\ud835\udc0c\ud835\udc00\ud835\udc0b\ud835\udc04 \ud835\udc11\ud835\udc0e\ud835\udc0e\ud835\udc0c\ud835\udc0c\ud835\udc00\ud835\udc13\ud835\udc04! Private Fully Furnished Room in Lower Pac Heights $2,600/month, all utilities included Available Dec 15!! We're a",
       "group_id": "242765489748374"
     }
   ]
