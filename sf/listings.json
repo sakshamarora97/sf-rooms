@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T20:08:03.587082",
-  "count": 4597,
+  "updated_at": "2026-12-08T21:08:38.507742",
+  "count": 4599,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -153835,6 +153835,70 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Private Room for Rent Fremont, CA $1,385/month Available December 23 onwards! Rent: $1,385 (month on month lease) Spacious 1B/1B available",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4821036654798003",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Walnut Creek",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "private_bathroom",
+        "walking_distance_to_bart"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4821036654798003",
+      "posted_at": "Tuesday 8 December 2026 at 17:28",
+      "first_scraped_at": "2026-12-09T05:00:04.160400+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "private bathroom in downtown Walnut Creek, walking distance from bart",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2088840825140822",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2050,
+      "neighborhood": "Mid-Market",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "lounge with private conference rooms",
+        "rooftop terraces"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Trinity Apartments",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Male; prefers a guy roommate",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088840825140822",
+      "posted_at": "Tuesday 8 December 2026 at 20:02",
+      "first_scraped_at": "2026-12-09T05:00:04.160400+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in SF ~$2,050/month Jan/Feb Move-In Hey everyone! My name is Vishal (23M), and I'm looking for a roommate to share",
+      "group_id": "242765489748374"
     }
   ]
 }
