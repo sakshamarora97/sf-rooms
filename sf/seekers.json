@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T12:07:39.028346",
-  "count": 4202,
+  "updated_at": "2026-12-09T13:07:05.525435",
+  "count": 4203,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -133790,6 +133790,39 @@
       "first_scraped_at": "2026-12-09T20:00:03.721690+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "name is Ma\u00ebl, I'm 21 (turning 22 in January), and I'm a French exchange student coming to San Francisco to",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2089636435061261",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-27",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "South Beach",
+        "SoMa",
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "25F; has no pets",
+      "reason": null,
+      "age": 25,
+      "bio": "Works in tech; clean, quiet, respectful of shared spaces; non-smoker, no pets.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2089636435061261",
+      "posted_at": "Wednesday 9 December 2026 at 12:26",
+      "first_scraped_at": "2026-12-09T21:00:06.659400+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "sublease: South Beach SoMa Mission Bay, 2\u20136 months, up to $2,000/month Hi! I'm a 25F looking for a room in",
       "group_id": "242765489748374"
     }
   ]
