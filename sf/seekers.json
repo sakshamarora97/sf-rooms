@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T17:08:06.723222",
-  "count": 4179,
+  "updated_at": "2026-12-08T18:07:36.961064",
+  "count": 4181,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -133045,6 +133045,77 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "in this beautiful house! 1 year lease for 2 bedrooms in a 4-bed, 3-bath in North Berkeley Hills! January 2027",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2088629668495271",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": 2400,
+      "unit_type_wanted": [
+        "room",
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "NoPa",
+        "Lower Haight",
+        "Lower Pacific Heights",
+        "Hayes Valley",
+        "Haight-Ashbury",
+        "Nob Hill",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Solo; open to male or female roommates; pet-free due to allergies",
+      "reason": "new_job",
+      "age": 26,
+      "bio": "Moving to San Francisco for a finance job with a hybrid schedule. Active, clean, organized and easygoing; enjoys lifting, running, travel and music.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088629668495271",
+      "posted_at": "Tuesday 8 December 2026 at 15:38",
+      "first_scraped_at": "2026-12-09T02:00:03.644943+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Bret, 26, and I'm planning a move to San Francisco in early January for work in finance. I'm starting to",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2088462668511971",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-23",
+      "move_out_date": "2027-04-30",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "mother-in-law",
+        "private space"
+      ],
+      "preferred_neighborhoods": [
+        "Presidio"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Travel physical therapist seeking a short-term studio/1BR or private unit near the Presidio; will be working there and needs parking for a car.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088462668511971",
+      "posted_at": "Tuesday 8 December 2026 at 11:36",
+      "first_scraped_at": "2026-12-09T02:00:03.644943+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "travel physical therapist looking for short term leasing from January 23rd- April 30th! Hoping for studio/1 bedroom apartment/mother in law/",
+      "group_id": "242765489748374"
     }
   ]
 }
