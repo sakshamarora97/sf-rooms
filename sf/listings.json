@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T13:07:05.525435",
-  "count": 4615,
+  "updated_at": "2026-12-09T14:07:51.271778",
+  "count": 4616,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -154443,6 +154443,45 @@
       "first_scraped_at": "2026-12-09T21:00:06.659400+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "sublease my studio apartment in downtown Berkeley from January 3rd to June 19th (option to take over the lease after).",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1441007784466131",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": null,
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "fully_equipped_kitchen",
+        "air_conditioning",
+        "tv",
+        "gym",
+        "bike_storage",
+        "rooftop",
+        "trash_chutes",
+        "study_rooms",
+        "daily_shuttle"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Lives with other girls; Female only",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1441007784466131",
+      "posted_at": "Wednesday 9 December 2026 at 14:03",
+      "first_scraped_at": "2026-12-09T22:00:02.555408+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "IN BERKELEY! (FEMALE ONLY) Rent: $1,250/month Hi everyone! I'm looking for someone to take over my room as need to",
       "group_id": "558742412692677"
     }
   ]
