@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-08T18:07:36.961064",
-  "count": 4181,
+  "updated_at": "2026-12-08T19:07:20.245241",
+  "count": 4183,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -133116,6 +133116,65 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "travel physical therapist looking for short term leasing from January 23rd- April 30th! Hoping for studio/1 bedroom apartment/mother in law/",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2088680565156848",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "2B2B",
+        "3BR"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "Two people relocating to San Francisco for work seeking a 2B2B or to join a 3-bedroom; flexible on lease transfers or new leases.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2088680565156848",
+      "posted_at": "Tuesday 8 December 2026 at 16:47",
+      "first_scraped_at": "2026-12-09T03:00:06.383170+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "San Francisco Hi everyone! My roommate and I are relocating to San Francisco for work and are looking for a",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1440018124565097",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": false,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Sophomore student; wants female roommates",
+      "reason": "student",
+      "age": null,
+      "bio": "Sophomore UC Berkeley student seeking a sublease Jan\u2013May 2027; prefers walking distance to campus, single or double room, female roommates; budget under $1,700.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1440018124565097",
+      "posted_at": "Tuesday 8 December 2026 at 15:50",
+      "first_scraped_at": "2026-12-09T03:00:06.383170+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "SUBLEASE Spring 2027 Hi everyone! I'm Urja, a sophomore at Berkeley (Class of '29). I'm looking for a sublease starting",
+      "group_id": "558742412692677"
     }
   ]
 }
