@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-08T15:25:41.003296",
-  "count": 5020,
+  "updated_at": "2026-12-08T16:16:55.145984",
+  "count": 5022,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -168148,6 +168148,72 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "Private room at Luxury rental unit Hell's Kitchen Available for ASAP Heigh Ceiling LOCATION Hell's Kitchen 57th St 11 mins",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2968171393549125",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-27",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_building_laundry",
+        "walking_distance_transit",
+        "nearby_shopping",
+        "waterfront"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Parkside East",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 working professionals, one male; wants male preferred.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2968171393549125",
+      "posted_at": "Tuesday 8 December 2026 at 14:59",
+      "first_scraped_at": "2026-12-09T00:06:50.696723+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "Den room with Shared Bath 30 Newport Pkwy, Jersey City Looking for a male to take over a private den",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2304137740151020",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1050,
+      "neighborhood": "Harlem",
+      "area": "Manhattan",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "elevator",
+        "laundry_in_building",
+        "live_in_super",
+        "heat"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Female poster; lives with current roommates",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2304137740151020",
+      "posted_at": "Tuesday 8 December 2026 at 15:33",
+      "first_scraped_at": "2026-12-09T00:06:50.696723+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "be available for rent starting January 1st 2027. Historic District! Located on tree lined Hamilton Terrace, elevator building, laundry in",
+      "group_id": "149460102285472"
     }
   ]
 }
