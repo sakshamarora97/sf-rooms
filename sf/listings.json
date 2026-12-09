@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T14:07:51.271778",
-  "count": 4616,
+  "updated_at": "2026-12-09T15:06:54.258861",
+  "count": 4618,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -154196,6 +154196,40 @@
       "group_id": "242765489748374"
     },
     {
+      "listing_id": "4822085538026448",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2000,
+      "neighborhood": "Alamo Square",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "dishwasher",
+        "walk-in_closet",
+        "hardwood_floors",
+        "high_ceilings",
+        "bay_windows"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 1 person and dog; wants someone who enjoys dogs; pets OK",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4822085538026448",
+      "posted_at": "Wednesday 9 December 2026 at 11:05",
+      "first_scraped_at": "2026-12-09T20:00:03.721690+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Alamo Square $2,000/month Looking for a roommate to share a beautiful, spacious apartment in the heart of San Francisco, steps",
+      "group_id": "2176716625896699"
+    },
+    {
       "listing_id": "2089431778415060",
       "post_type": "listing",
       "listing_type": "entire_unit",
@@ -154483,6 +154517,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "IN BERKELEY! (FEMALE ONLY) Rent: $1,250/month Hi everyone! I'm looking for someone to take over my room as need to",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2829525907443213",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 939,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with two people; wants female-identifying roommate.",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2829525907443213",
+      "posted_at": "Wednesday 9 December 2026 at 14:35",
+      "first_scraped_at": "2026-12-09T23:00:06.523977+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "housemate, Angela, and I are looking for one female-identifying person to fill a space in a shared double with Angela.",
+      "group_id": "128476910881473"
     }
   ]
 }
