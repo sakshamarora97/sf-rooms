@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T14:10:40.682447",
-  "count": 4217,
+  "updated_at": "2026-12-10T15:07:36.045844",
+  "count": 4219,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -134255,6 +134255,68 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "helping me find a room for spring 2027 hi everyone! im turki, a uc berkeley civil engineering student here for",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29436343416022933",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-04",
+      "move_out_date": null,
+      "budget_min": 3000,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "South San Francisco",
+        "Daly City",
+        "San Bruno"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Two people seeking a 1-bedroom/1-bath with kitchen and preferably in-unit laundry near SFSU and surrounding areas. Budget about $3,000/month; looking to move in by 2027-01-04.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29436343416022933",
+      "posted_at": "Thursday 10 December 2026 at 09:21",
+      "first_scraped_at": "2026-12-10T23:00:03.087839+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "I are looking for a 1-bedroom, 1-bathroom unit with a kitchen and, preferably, in-unit laundry. We are open to locations",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29437568572567084",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 1900,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two people; wants female and/or queer roommate",
+      "reason": null,
+      "age": 24,
+      "bio": "Graduated MIT 2024 and works in AI safety; enjoys reading, crafts, museums; communicative, chill, keeps things clean.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29437568572567084",
+      "posted_at": "Thursday 10 December 2026 at 09:21",
+      "first_scraped_at": "2026-12-10T23:00:03.087839+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "MISSION FOR JAN/FEB Hunt with us for the new home of our many books in Mission along the L! Our",
+      "group_id": "843764532374203"
     }
   ]
 }
