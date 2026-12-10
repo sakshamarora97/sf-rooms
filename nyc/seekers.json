@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T10:17:54.688814",
-  "count": 1694,
+  "updated_at": "2026-12-10T11:19:12.192376",
+  "count": 1696,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -52818,6 +52818,70 @@
       "first_scraped_at": "2026-12-10T18:09:15.142068+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "name is Hannah; I'm moving to Manhattan in January for my job and looking for a semi-temporary living situation ideally",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2970418519991079",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Newport",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female roommate",
+      "reason": null,
+      "age": 24,
+      "bio": "24-year-old physical therapist working in an outpatient orthopedic clinic, active and social; enjoys squash, long walks, movies, and exploring the city. Keeps shared spaces clean and prefers a tidy, considerate roommate who works outside the home several days a week.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2970418519991079",
+      "posted_at": "Thursday 10 December 2026 at 09:54",
+      "first_scraped_at": "2026-12-10T19:09:22.044560+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "1 Female Roommate January 1st Move-In Hi everyone! I'm looking for one female roommate to apartment hunt with for a",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2306176536613807",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Midtown",
+        "SoHo",
+        "Chelsea",
+        "Lower East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Clean, respectful, easygoing individual seeking a ~4-week sublet in Manhattan between February and early March.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2306176536613807",
+      "posted_at": "Thursday 10 December 2026 at 11:00",
+      "first_scraped_at": "2026-12-10T19:09:22.044560+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Feb\u2013March (Flexible Dates) ~$2,500 Budget Hi everyone! I\u2019m looking for a sublet in NYC for about 4 weeks between February",
       "group_id": "149460102285472"
     }
   ]
