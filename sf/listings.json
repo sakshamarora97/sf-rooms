@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T12:08:24.975311",
-  "count": 4666,
+  "updated_at": "2026-12-10T13:07:27.076216",
+  "count": 4668,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -156155,6 +156155,68 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "sunny 1BR in the Richmond, Dec 23 Jan 5 My bright, light-filled one-bedroom in the Inner Richmond is available over",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2830678853994585",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": null,
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "rooming_house",
+        "no_additional_fees",
+        "near_university"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2830678853994585",
+      "posted_at": "Thursday 10 December 2026 at 12:31",
+      "first_scraped_at": "2026-12-10T21:00:06.848107+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "private rooms available for Spring 2027 in friendly rooming house. Prime Southside location! Just 3 short blocks to UCB. No",
+      "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1441986001034976",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1496,
+      "neighborhood": null,
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "coin_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "male_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants male roommate; no drinking/smoking",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1441986001034976",
+      "posted_at": "Thursday 10 December 2026 at 12:49",
+      "first_scraped_at": "2026-12-10T21:00:06.848107+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "SUBLET single in a 3 bed 1 bath $1496.66 utilities/wifi looking for a male roommate who is clean/quiet NO drinking/smoking",
+      "group_id": "558742412692677"
     }
   ]
 }
