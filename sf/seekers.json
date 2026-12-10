@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T13:07:27.076216",
-  "count": 4215,
+  "updated_at": "2026-12-10T14:10:40.682447",
+  "count": 4217,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -134197,6 +134197,64 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "looking for private studio in San Francisco Move in: April 2027 Lease: 12 months Budget: $2,000-$2,500/month (max $2,500) Fully furnished",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4823565524545116",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 22,
+      "bio": "Recent Berkeley graduate seeking a sublet or roommates; enjoys city life, wine bars, speakeasies, park days, crafting, board games and hosting dinners.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4823565524545116",
+      "posted_at": "Thursday 10 December 2026 at 13:22",
+      "first_scraped_at": "2026-12-10T22:00:04.779584+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "2027 Sublet Feb 2027 Room sublet A bit about me: Hi I\u2019m Dani! I\u2019m 22 and just graduated from Berkeley.",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1440061331227443",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-05-15",
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "UC Berkeley civil engineering student on campus for spring semester; seeking a private room near campus, clean and quiet.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1440061331227443",
+      "posted_at": "Thursday 10 December 2026 at 13:36",
+      "first_scraped_at": "2026-12-10T22:00:04.779584+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "helping me find a room for spring 2027 hi everyone! im turki, a uc berkeley civil engineering student here for",
+      "group_id": "558742412692677"
     }
   ]
 }
