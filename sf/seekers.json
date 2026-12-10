@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T16:07:54.309947",
-  "count": 4204,
+  "updated_at": "2026-12-09T17:08:16.158378",
+  "count": 4207,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -133861,6 +133861,100 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "JAN 1 Hi everyone, I'm Mia!! I'm moving to San Francisco in early January for a new full-time role that",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4822343251334010",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Richmond"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Guy; no pets; allergic to cats",
+      "reason": "student",
+      "age": null,
+      "bio": "Accepted to USF nursing program for Spring 2027; part-time restaurant worker and incoming full-time student who is reserved, enjoys music, photography, reading, hiking, and keeps a clean space.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4822343251334010",
+      "posted_at": "Wednesday 9 December 2026 at 16:14",
+      "first_scraped_at": "2026-12-10T01:00:06.162243+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Private Room in San Francisco Budget Under $1,500/month Hi there I'm Julian. I just got accepted to the USF nursing",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2089798931711678",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Sunset District",
+        "Mission District",
+        "Nob Hill",
+        "Richmond District",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a primarily femme household; mostly young adults.",
+      "reason": "new_job",
+      "age": 22,
+      "bio": "Recent UC Davis Civil Engineering graduate starting a Financial District job mid-February; tidy, communicative, enjoys hiking, dancing, and learning hobbies.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2089798931711678",
+      "posted_at": "Wednesday 9 December 2026 at 16:56",
+      "first_scraped_at": "2026-12-10T01:00:06.162243+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "is Aaliyah, I\u2019m 22 and looking for a private room in SF starting early February to end of March. (Maybe",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1441091371124439",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-08-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Incoming grad student; wants pet-friendly housing; will bring family cat.",
+      "reason": "student",
+      "age": 23,
+      "bio": "Incoming Fall 2027 UC Berkeley journalism graduate student relocating from Los Angeles, currently a reporter. Enjoys crafting, cooking, outdoors, tennis, pickleball, dancing, and movies; has five years living with roommates and is clean and respectful.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1441091371124439",
+      "posted_at": "Wednesday 9 December 2026 at 16:34",
+      "first_scraped_at": "2026-12-10T01:00:06.162243+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "incoming Fall 2027 journalism grad student at UC Berkeley looking to join a housing situation or find one with roommates,",
+      "group_id": "558742412692677"
     }
   ]
 }
