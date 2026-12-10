@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T09:14:35.394052",
-  "count": 1693,
+  "updated_at": "2026-12-10T10:17:54.688814",
+  "count": 1694,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -52785,6 +52785,40 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "for a stay Dec 28th-1st Jan(4 nights) for a couple, in Manhattan.",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2306065329958261",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-08-31",
+      "budget_min": 2000,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "2BR",
+        "3BR"
+      ],
+      "preferred_neighborhoods": [
+        "Flatiron",
+        "Chelsea",
+        "NoMad",
+        "Gramercy"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "22-year-old moving to Manhattan in January for a new job and planning to start law school in the fall. Extroverted; enjoys nights out, working out, shopping, eating, and relaxing at home.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2306065329958261",
+      "posted_at": "Thursday 10 December 2026 at 09:00",
+      "first_scraped_at": "2026-12-10T18:09:15.142068+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "name is Hannah; I'm moving to Manhattan in January for my job and looking for a semi-temporary living situation ideally",
+      "group_id": "149460102285472"
     }
   ]
 }
