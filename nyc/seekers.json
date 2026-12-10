@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T12:17:25.174261",
-  "count": 1697,
+  "updated_at": "2026-12-10T13:17:33.865394",
+  "count": 1698,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -52913,6 +52913,35 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "flex room in Newport budget is 800-900 max non vegetarian from Jan or Feb can stay and do long term",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2306239273274200",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-09",
+      "move_out_date": "2027-02-17",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 26,
+      "bio": "Bay Area\u2013based portrait and music photographer traveling to NYC for Fashion Week; seeking a short-term sublet Feb 9\u201317, 2027.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2306239273274200",
+      "posted_at": "Thursday 10 December 2026 at 12:30",
+      "first_scraped_at": "2026-12-10T21:07:32.529956+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Hi everyone! My name is Zac, I\u2019m 26 and I\u2019m planning a solo trip to New York between Feb 9",
+      "group_id": "149460102285472"
     }
   ]
 }
