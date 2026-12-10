@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T19:07:58.140680",
-  "count": 4207,
+  "updated_at": "2026-12-09T20:09:45.086612",
+  "count": 4208,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -133955,6 +133955,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "incoming Fall 2027 journalism grad student at UC Berkeley looking to join a housing situation or find one with roommates,",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4822483151320020",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-04-30",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment",
+        "room",
+        "living space"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Travel nurse; pets OK (has a cat)",
+      "reason": "new_job",
+      "age": null,
+      "bio": "Travel nurse starting a UCSF contract, relocating across the country with a cat; seeking month-to-month furnished housing Jan\u2013Apr.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4822483151320020",
+      "posted_at": "Wednesday 9 December 2026 at 19:02",
+      "first_scraped_at": "2026-12-10T04:00:05.593896+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in need of an (ideally furnished) apartment/room/living space with month-to-month rent from Jan to Apr. I am a travel nurse",
+      "group_id": "2176716625896699"
     }
   ]
 }
