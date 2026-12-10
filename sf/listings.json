@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T11:09:16.578016",
-  "count": 4664,
+  "updated_at": "2026-12-10T12:08:24.975311",
+  "count": 4666,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -156091,6 +156091,70 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "(FEMALE) Lease Transfer 1 Block from Campus Hi everyone! I will be away from Berkeley next semester and am looking",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4823422724559396",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-01-15",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "shared_kitchen",
+        "shared_living_room",
+        "shared_bathroom"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 women and 1 guy",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4823422724559396",
+      "posted_at": "Thursday 10 December 2026 at 10:44",
+      "first_scraped_at": "2026-12-10T20:00:07.771822+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "subletting my room in a really nice apartment in the Mission from January 1 to January 15. Private bedroom Shared",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2090657784959126",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Inner Richmond",
+      "area": "San Francisco",
+      "available_from": "2026-12-23",
+      "available_until": "2027-01-05",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "wifi",
+        "full_kitchen",
+        "furnished"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2090657784959126",
+      "posted_at": "Thursday 10 December 2026 at 10:57",
+      "first_scraped_at": "2026-12-10T20:00:07.771822+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "sunny 1BR in the Richmond, Dec 23 Jan 5 My bright, light-filled one-bedroom in the Inner Richmond is available over",
+      "group_id": "242765489748374"
     }
   ]
 }
