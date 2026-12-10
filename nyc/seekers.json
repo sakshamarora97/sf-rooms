@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T13:17:33.865394",
-  "count": 1698,
+  "updated_at": "2026-12-10T14:20:58.822477",
+  "count": 1699,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -52942,6 +52942,35 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Hi everyone! My name is Zac, I\u2019m 26 and I\u2019m planning a solo trip to New York between Feb 9",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1040776711726338",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3200,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": null,
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Seeking a long-term sublet or lease takeover beginning March or April 2027; prefers a studio or 1B1B, budget up to $3,200.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1040776711726338",
+      "posted_at": "Thursday 10 December 2026 at 13:56",
+      "first_scraped_at": "2026-12-10T22:10:46.124029+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "know this is somewhat early but I'm looking for a long term sublet or lease takeover starting in March or",
+      "group_id": "312692887868061"
     }
   ]
 }
