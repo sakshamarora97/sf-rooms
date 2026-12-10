@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T06:10:14.420696",
-  "count": 4211,
+  "updated_at": "2026-12-10T07:07:40.636487",
+  "count": 4212,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -134079,6 +134079,36 @@
       "first_scraped_at": "2026-12-10T14:00:07.036329+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "San Francisco Surrounding Areas Hey everyone! I\u2019m moving to the Bay Area for work and currently searching for a place",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4822840981284237",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Night-shift worker; seeks quiet furnished room; has a medium dog.",
+      "reason": "relocation",
+      "age": null,
+      "bio": "Night-shift worker relocating for work in January, seeking a quiet furnished room in Mission Bay. Mostly stays in San Francisco between shifts and returns to the Central Valley on days off; brings a medium house-trained dog occasionally.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4822840981284237",
+      "posted_at": "Thursday 10 December 2026 at 02:06",
+      "first_scraped_at": "2026-12-10T15:00:04.110302+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Ellen, will be relocating for work this January.Im a night-shifter looking for a quiet, preferably furnished room in Mission Bay",
       "group_id": "2176716625896699"
     }
   ]
