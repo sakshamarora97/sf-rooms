@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T08:07:09.088671",
-  "count": 4212,
+  "updated_at": "2026-12-10T09:06:32.025229",
+  "count": 4213,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -134110,6 +134110,34 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Ellen, will be relocating for work this January.Im a night-shifter looking for a quiet, preferably furnished room in Mission Bay",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2090488684976036",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 29,
+      "bio": "29-year-old full-time nurse from San Jose. Works Monday\u2013Friday day shifts and is out most of the day; social and likes going out on weekends.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2090488684976036",
+      "posted_at": "Thursday 10 December 2026 at 07:53",
+      "first_scraped_at": "2026-12-10T17:00:07.472923+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for a room to rent in January for 6 months or 12 months. I\u2019m a 29 y/o full time nurse",
+      "group_id": "242765489748374"
     }
   ]
 }
