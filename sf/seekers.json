@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T20:09:45.086612",
-  "count": 4208,
+  "updated_at": "2026-12-09T21:10:38.257083",
+  "count": 4210,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -133985,6 +133985,68 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "in need of an (ideally furnished) apartment/room/living space with month-to-month rent from Jan to Apr. I am a travel nurse",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1441273464439563",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Looking for roommates and inviting interested people to get in touch.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1441273464439563",
+      "posted_at": "Wednesday 9 December 2026 at 20:59",
+      "first_scraped_at": "2026-12-10T05:00:03.658307+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "roommates. if u're looking for it too, tap in w me",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4456786614632089",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-16",
+      "move_out_date": null,
+      "budget_min": 1600,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "2BR",
+        "3BR",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Santa Clara",
+        "Sunnyvale",
+        "North San Jose"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 24,
+      "bio": "Recent physics and computer science graduate relocating for a new job. Active (gym, running, hiking), clean, considerate, introverted but open to socializing.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4456786614632089",
+      "posted_at": "Wednesday 9 December 2026 at 20:16",
+      "first_scraped_at": "2026-12-10T05:00:03.658307+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "in Santa Clara Sunnyvale January 2027 Hey everyone! I'm moving to the Bay Area in January for a new job",
+      "group_id": "1511607562483357"
     }
   ]
 }
