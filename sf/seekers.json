@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-09T22:09:21.301107",
-  "count": 4210,
+  "updated_at": "2026-12-10T06:10:14.420696",
+  "count": 4211,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -134047,6 +134047,39 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "in Santa Clara Sunnyvale January 2027 Hey everyone! I'm moving to the Bay Area in January for a new job",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4822704067964595",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2026-12-25",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room",
+        "shared room",
+        "2-bedroom apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Daly City",
+        "San Bruno"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Is a working professional who is easygoing, clean, organized, and respectful of personal space.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4822704067964595",
+      "posted_at": "Wednesday 9 December 2026 at 23:21",
+      "first_scraped_at": "2026-12-10T14:00:07.036329+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "San Francisco Surrounding Areas Hey everyone! I\u2019m moving to the Bay Area for work and currently searching for a place",
+      "group_id": "2176716625896699"
     }
   ]
 }
