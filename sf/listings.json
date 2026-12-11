@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T15:07:36.045844",
-  "count": 4678,
+  "updated_at": "2026-12-10T16:09:36.798720",
+  "count": 4679,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -156552,6 +156552,38 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "Bath for Rent, Waterfront View of Bay Bridge, South Beach Marina, Oracle Park. Available now Hi everyone I am moving",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4823653911202944",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2190,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "wifi",
+        "weekly_cleaning",
+        "furnished"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Foundry",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4823653911202944",
+      "posted_at": "Thursday 10 December 2026 at 15:11",
+      "first_scraped_at": "2026-12-11T00:00:06.845568+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Available Immediately Mission Dolores $2,190/month, utilities included Looking for someone to take my spot at Foundry. I\u2019ve lived here for",
+      "group_id": "2176716625896699"
     }
   ]
 }
