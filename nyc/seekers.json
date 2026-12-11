@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T19:18:13.852531",
-  "count": 1707,
+  "updated_at": "2026-12-10T20:19:57.495414",
+  "count": 1709,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -53227,6 +53227,63 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Miles, 24, moving to NYC from LA in January Feb. I was class of 2025 at Michigan and am a",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29287496767586464",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": null,
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "rotation",
+      "age": null,
+      "bio": "Recent graduate seeking one-month accommodation in January for an observership near Hudson Street or within 30 minutes by public transit.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29287496767586464",
+      "posted_at": "Thursday 10 December 2026 at 19:08",
+      "first_scraped_at": "2026-12-11T04:09:10.574295+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "a was graduate and looking for a accommodation for one month in January I'm coming for observership Looking near hudsan",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29287473050922169",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Astoria"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "31F; wants 1-2 roommates or lease takeover; pet-friendly, plans to foster and dogsit",
+      "reason": null,
+      "age": 31,
+      "bio": "31-year-old performer and yoga teacher who babysits and dogsits; tidy, respectful, non-smoker who values both social time and privacy.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29287473050922169",
+      "posted_at": "Thursday 10 December 2026 at 19:05",
+      "first_scraped_at": "2026-12-11T04:09:10.574295+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "name is Natalie and I\u2019m 31F looking for 1-2 people to apartment hunt with! I\u2019m also open to a lease",
+      "group_id": "765841576845364"
     }
   ]
 }
