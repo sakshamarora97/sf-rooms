@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-11T06:10:44.370112",
-  "count": 4706,
+  "updated_at": "2026-12-11T07:08:48.376419",
+  "count": 4707,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -157487,6 +157487,42 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "negotiable 50 for water and electricity Amenities: trash, bike room, mail, laundry all on the first floor. Rooftop has a",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2091057378252500",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Excelsior",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B1.5B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dryer",
+        "wifi_included",
+        "shared_bathroom",
+        "shared_kitchen",
+        "newly_renovated",
+        "natural_light"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 roommates; wants quiet, respectful roommate; no pets.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2091057378252500",
+      "posted_at": "Thursday 10 December 2026 at 20:59",
+      "first_scraped_at": "2026-12-11T15:00:03.478971+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in 3B1.5B Apartment Excelsior Area of SF Location: Athens St, San Francisco, CA 94112 (Less than 10 min bus ride,",
+      "group_id": "242765489748374"
     }
   ]
 }
