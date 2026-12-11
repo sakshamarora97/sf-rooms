@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T21:24:00.288522",
-  "count": 5266,
+  "updated_at": "2026-12-10T22:20:48.241544",
+  "count": 5267,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -176411,6 +176411,44 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "MASPETH, QUEENS 60-89 54th Street, 1st Floor, Maspeth, NY 11378 Monthly Rent: $3,800 Beautiful, modern three-bedroom apartment featuring updated interiors",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2970973409935590",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2000,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-01",
+      "available_until": "2027-04-30",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "gym",
+        "pool",
+        "rooftop",
+        "resident_lounge",
+        "gaming_lounge",
+        "theater_room",
+        "karaoke_room"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Journal Squared Tower 1",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a working professional couple.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2970973409935590",
+      "posted_at": "Thursday 10 December 2026 at 21:49",
+      "first_scraped_at": "2026-12-11T06:09:59.045293+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "AVAILABLE JOURNAL SQUARED TOWER 1 JERSEY CITY, NJ A spacious private bedroom with a private bathroom in a beautiful, fully",
+      "group_id": "1138638939835722"
     }
   ]
 }
