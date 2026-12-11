@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-10T18:09:04.825980",
-  "count": 4686,
+  "updated_at": "2026-12-10T19:07:57.466570",
+  "count": 4688,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -156820,6 +156820,72 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "utilities My son is going abroad for the Spring semester and we are looking for someone to take over his",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2090933404931564",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2500,
+      "neighborhood": "Castro",
+      "area": "San Francisco",
+      "available_from": "2026-12-11",
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "private_entrance",
+        "furnished_common_areas"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2090933404931564",
+      "posted_at": "Thursday 10 December 2026 at 18:03",
+      "first_scraped_at": "2026-12-11T03:00:02.987985+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "own bathroom in Castro Twin Peaks $2,500/month utilities Hi everyone! I\u2019m Sai. I\u2019m looking for one roommate to share my",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2090894871602084",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1875,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": "2026-12-13",
+      "available_until": "2027-02-15",
+      "unit_config": "4B1.5B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "back_garden",
+        "natural_light",
+        "large_closet",
+        "near_public_transit"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 1 girl and 2 guys; wants clean respectful roommate",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2090894871602084",
+      "posted_at": "Thursday 10 December 2026 at 17:05",
+      "first_scraped_at": "2026-12-11T03:00:02.987985+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Mid-December Mid February Sharing again as friend had to drop out! If you messaged previously but r still looking feel",
+      "group_id": "242765489748374"
     }
   ]
 }
