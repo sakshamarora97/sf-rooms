@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-10T18:21:10.901318",
-  "count": 1704,
+  "updated_at": "2026-12-10T19:18:13.852531",
+  "count": 1707,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -53126,6 +53126,106 @@
       "first_scraped_at": "2026-12-11T02:09:10.617025+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Room/Roommates NYC Hello! I'm 30, and I'm moving to NYC this Jan/Feb from Seattle, where I've spent the past 7.5",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2306478759916918",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2600,
+      "unit_type_wanted": [
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Clinton Hill",
+        "Bed-Stuy",
+        "Bushwick",
+        "Prospect Heights",
+        "Williamsburg",
+        "Astoria"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Sole occupant; no pets",
+      "reason": null,
+      "age": null,
+      "bio": "Works remotely in healthcare IT seeking a one-bedroom in Brooklyn. No pets; would be the sole occupant.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2306478759916918",
+      "posted_at": "Thursday 10 December 2026 at 18:34",
+      "first_scraped_at": "2026-12-11T03:08:02.561278+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "seeking 1bd under $2600 in Brooklyn I\u2019m looking for a 1bd apartment under $2,600/month in Brooklyn, preferably Clinton Hill, BedStuy,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2306473329917461",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1800,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "lease_takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Open to any genders; LGBTQ+ friendly",
+      "reason": "new_job",
+      "age": 21,
+      "bio": "Recent Lehigh University graduate starting a client services job in Midtown; social and active, enjoys working out, baking, restaurants, bars, and chill nights.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2306473329917461",
+      "posted_at": "Thursday 10 December 2026 at 18:27",
+      "first_scraped_at": "2026-12-11T03:08:02.561278+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "is Michael, I'm 21 and I'm looking for roommates to apartment hunt with or a lease takeover starting either January",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2306462259918568",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Financial District",
+        "Chelsea",
+        "Midtown East",
+        "Gramercy",
+        "Lower East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 24,
+      "bio": "24-year-old startup founder relocating from LA; social, enjoys weekends out, movies, gaming, respectful of shared spaces.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2306462259918568",
+      "posted_at": "Thursday 10 December 2026 at 18:12",
+      "first_scraped_at": "2026-12-11T03:08:02.561278+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Miles, 24, moving to NYC from LA in January Feb. I was class of 2025 at Michigan and am a",
       "group_id": "149460102285472"
     }
   ]
