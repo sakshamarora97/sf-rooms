@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T10:06:11.506521",
-  "count": 4285,
+  "updated_at": "2026-12-13T11:07:32.791518",
+  "count": 4287,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -136423,6 +136423,77 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "furnished apartment for a couple We are looking for a place from now till end of March, flexible on dates",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4827516824149986",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3200,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Marina",
+        "Cow Hollow",
+        "Pacific Heights",
+        "Russian Hill",
+        "Nob Hill",
+        "North Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 26,
+      "bio": "She is relocating from Chicago to San Francisco for work and describes herself as responsible, clean, and respectful, with stable employment and application materials ready.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4827516824149986",
+      "posted_at": "Sunday 13 December 2026 at 10:27",
+      "first_scraped_at": "2026-12-13T19:00:03.127610+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "1BR Rental Lease Takeover ~$3,200 Budget Hi everyone! My name is Claire, I'm 26, and relocating from Chicago to San",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4827485697486432",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-31",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "roommate",
+        "2B",
+        "3B"
+      ],
+      "preferred_neighborhoods": [
+        "NoPa",
+        "Hayes Valley",
+        "Haight-Ashbury",
+        "Lower Haight"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He is moving to San Francisco for a new role at a startup and is training for an Ironman 70.3. He enjoys outdoor activities, cooking, travel, sports, and socializing, and values clean shared spaces and a balance of friendship and personal time.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4827485697486432",
+      "posted_at": "Sunday 13 December 2026 at 09:59",
+      "first_scraped_at": "2026-12-13T19:00:03.127610+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "1-2 Roommates 2/3 BR NoPa Hayes Valley Haight-Ashbury Move-in: End of January Hey everyone! I\u2019m Bassam, I\u2019m 23 and I\u2019m",
+      "group_id": "2176716625896699"
     }
   ]
 }
