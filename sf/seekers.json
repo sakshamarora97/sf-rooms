@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T09:05:23.356622",
-  "count": 4282,
+  "updated_at": "2026-12-13T10:06:11.506521",
+  "count": 4285,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -136328,6 +136328,100 @@
       "first_scraped_at": "2026-12-13T16:00:05.684199+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "20 year old university student who recently accepted an internship in Hayward (I'd just commute) and I'm looking for a",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4827158854185783",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-16",
+      "move_out_date": "2026-12-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "shared apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Trans non-binary",
+      "reason": "other",
+      "age": null,
+      "bio": "They are an outgoing dancer, actor, filmmaker, and yoga teacher who values genuine, kind, creative connections.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4827158854185783",
+      "posted_at": "Sunday 13 December 2026 at 05:52",
+      "first_scraped_at": "2026-12-13T18:00:02.207156+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in San Francisco on December 16 and looking for a room or shared apartment through at least the end of",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2093921007966137",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1200,
+      "budget_max": 1900,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "North Beach",
+        "Nob Hill",
+        "NoPa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": "new_job",
+      "age": 22,
+      "bio": "A recent college graduate moving back to the Bay Area for a hybrid tech job. He is clean, organized, and social, and enjoys outdoor activities, music, and soccer.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2093921007966137",
+      "posted_at": "Sunday 13 December 2026 at 09:05",
+      "first_scraped_at": "2026-12-13T18:00:02.207156+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in Jan 1st Hey! Looking for a month to month sublease starting in the beginning of January! Ideal location would",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1444922527407990",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "1B1B",
+        "2B2B",
+        "guest house",
+        "ADU"
+      ],
+      "preferred_neighborhoods": [
+        "Kensington"
+      ],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1444922527407990",
+      "posted_at": "Sunday 13 December 2026 at 09:32",
+      "first_scraped_at": "2026-12-13T18:00:02.207156+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "furnished apartment for a couple We are looking for a place from now till end of March, flexible on dates",
       "group_id": "558742412692677"
     }
   ]
