@@ -215,7 +215,7 @@
   "Cornwall": {
     "lat": null,
     "lon": null,
-    "retries": 2
+    "retries": 3
   },
   "Corona, Queens": {
     "lat": 40.7449859,
@@ -329,6 +329,10 @@
     "lat": null,
     "lon": null,
     "retries": 3
+  },
+  "Elizabethport": {
+    "lat": 40.6542423,
+    "lon": -74.197388
   },
   "Elmhurst, Brooklyn": {
     "lat": 40.73940350000001,
@@ -765,7 +769,7 @@
   "Monroe": {
     "lat": null,
     "lon": null,
-    "retries": 2
+    "retries": 3
   },
   "Morningside Heights, Brooklyn": {
     "lat": 40.8105443,
@@ -790,7 +794,7 @@
   "Newark": {
     "lat": null,
     "lon": null,
-    "retries": 1
+    "retries": 2
   },
   "Newport": {
     "lat": 40.72902879999999,
@@ -855,7 +859,7 @@
   "Plainsboro": {
     "lat": null,
     "lon": null,
-    "retries": 2
+    "retries": 3
   },
   "Prospect Heights": {
     "lat": 40.6774196,
