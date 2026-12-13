@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-13T13:30:47.123331",
-  "count": 1768,
+  "updated_at": "2026-12-13T14:16:02.013715",
+  "count": 1770,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -55137,6 +55137,70 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "or Lease Takeover!! Hi! I am looking for a long-term sublet or lease takeover. I am ideally looking for a",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2309600476271413",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "East Village",
+        "West Village",
+        "Lower East Side"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants social, active roommates interested in becoming friends",
+      "reason": "relocation",
+      "age": 27,
+      "bio": "The poster works in finance and enjoys sports, traveling, and going out. They are looking for social, active roommates interested in becoming friends.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2309600476271413",
+      "posted_at": "Sunday 13 December 2026 at 13:58",
+      "first_scraped_at": "2026-12-13T22:07:09.912879+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "moving to NYC and am looking for a room in an existing apartment. A little about me: I\u2019m 27 and",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1043960731407936",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-30",
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": 1900,
+      "unit_type_wanted": [
+        "private room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Non-smoker",
+      "reason": "student",
+      "age": 25,
+      "bio": "They are attending an intensive acting program and describe themselves as responsible, tidy, open-minded, and respectful of shared spaces. They will be busy with classes and rehearsals.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1043960731407936",
+      "posted_at": "Sunday 13 December 2026 at 13:43",
+      "first_scraped_at": "2026-12-13T22:07:09.912879+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Michal, 25, coming to NYC for an intensive acting program and looking for a furnished **private room or studio in",
+      "group_id": "312692887868061"
     }
   ]
 }
