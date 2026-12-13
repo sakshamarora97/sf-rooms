@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-13T14:16:02.013715",
-  "count": 1770,
+  "updated_at": "2026-12-13T15:16:51.128742",
+  "count": 1771,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -55201,6 +55201,40 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Michal, 25, coming to NYC for an intensive acting program and looking for a furnished **private room or studio in",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2309619512936176",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "SoHo",
+        "Manhattan",
+        "Jersey City",
+        "Hoboken",
+        "West New York"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "business trip",
+      "age": null,
+      "bio": "Two people are seeking an apartment for a business trip lasting 4\u20135 days, and ask about daily rates and parking availability.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2309619512936176",
+      "posted_at": "Sunday 13 December 2026 at 14:28",
+      "first_scraped_at": "2026-12-13T23:06:46.206412+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "for 4-5 days next week. Two people for a business trip. Looking in these areas. SoHo, Manhattan, New Jersey City,",
+      "group_id": "149460102285472"
     }
   ]
 }
