@@ -208,6 +208,11 @@
     "lat": 40.5767499,
     "lon": -73.9837187
   },
+  "Cornwall": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
+  },
   "Corona, Queens": {
     "lat": 40.7449859,
     "lon": -73.8642613
@@ -693,6 +698,10 @@
     "lat": 40.715033,
     "lon": -73.9842724
   },
+  "Manhattan Valley, Manhattan": {
+    "lat": 40.7966989,
+    "lon": -73.9684247
+  },
   "Manhattanville, Manhattan": {
     "lat": 40.8169443,
     "lon": -73.9558333
@@ -708,6 +717,10 @@
   "McGinley Square, Jersey City & Hoboken": {
     "lat": 40.7241223,
     "lon": -74.06966729999999
+  },
+  "Meatpacking District, Manhattan": {
+    "lat": 40.7409865,
+    "lon": -74.0076108
   },
   "Middle Village, Queens": {
     "lat": 40.717372,
@@ -745,6 +758,11 @@
     "lat": 40.6204388,
     "lon": -73.95997779999999
   },
+  "Monroe": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
+  },
   "Morningside Heights, Brooklyn": {
     "lat": 40.8105443,
     "lon": -73.9620581
@@ -760,6 +778,10 @@
   "Murray Hill, Manhattan": {
     "lat": 40.7478792,
     "lon": -73.9756567
+  },
+  "New York City": {
+    "lat": 40.7127753,
+    "lon": -74.0059728
   },
   "Newport": {
     "lat": 40.72902879999999,
@@ -820,6 +842,11 @@
   "Pelham Parkway": {
     "lat": 40.8553279,
     "lon": -73.8639594
+  },
+  "Plainsboro": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
   },
   "Prospect Heights": {
     "lat": 40.6774196,
@@ -1009,6 +1036,10 @@
     "lat": 40.7735649,
     "lon": -73.9565551
   },
+  "Upper East Side, Queens": {
+    "lat": 40.7735649,
+    "lon": -73.9565551
+  },
   "Upper West Side, Brooklyn": {
     "lat": 40.7870106,
     "lon": -73.9753676
@@ -1018,6 +1049,10 @@
     "lon": -74.0813465
   },
   "Upper West Side, Manhattan": {
+    "lat": 40.7870106,
+    "lon": -73.9753676
+  },
+  "Upper West Side, Queens": {
     "lat": 40.7870106,
     "lon": -73.9753676
   },
