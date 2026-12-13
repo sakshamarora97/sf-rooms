@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T07:05:34.441035",
-  "count": 4281,
+  "updated_at": "2026-12-13T08:05:36.523896",
+  "count": 4282,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -136299,6 +136299,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "in the Richmond! January move in, $1.7-2.8k Hey my names Ethan and I\u2019ll be moving to SF in January for",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1444812354085674",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-09",
+      "move_out_date": "2027-05-01",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Hayward"
+      ],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": 20,
+      "bio": "They are a university student who accepted an internship in Hayward and would commute. They are looking for a furnished apartment for the internship term.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1444812354085674",
+      "posted_at": "Sunday 13 December 2026 at 07:26",
+      "first_scraped_at": "2026-12-13T16:00:05.684199+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "20 year old university student who recently accepted an internship in Hayward (I'd just commute) and I'm looking for a",
+      "group_id": "558742412692677"
     }
   ]
 }
