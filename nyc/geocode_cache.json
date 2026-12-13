@@ -35,6 +35,10 @@
     "lat": 40.6263732,
     "lon": -74.0298767
   },
+  "Bayonne": {
+    "lat": 40.6683557,
+    "lon": -74.1178151
+  },
   "Bayonne, Jersey City & Hoboken": {
     "lat": 40.6683557,
     "lon": -74.1178151
@@ -211,7 +215,7 @@
   "Cornwall": {
     "lat": null,
     "lon": null,
-    "retries": 1
+    "retries": 2
   },
   "Corona, Queens": {
     "lat": 40.7449859,
@@ -761,7 +765,7 @@
   "Monroe": {
     "lat": null,
     "lon": null,
-    "retries": 1
+    "retries": 2
   },
   "Morningside Heights, Brooklyn": {
     "lat": 40.8105443,
@@ -782,6 +786,11 @@
   "New York City": {
     "lat": 40.7127753,
     "lon": -74.0059728
+  },
+  "Newark": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
   },
   "Newport": {
     "lat": 40.72902879999999,
@@ -846,7 +855,7 @@
   "Plainsboro": {
     "lat": null,
     "lon": null,
-    "retries": 1
+    "retries": 2
   },
   "Prospect Heights": {
     "lat": 40.6774196,
