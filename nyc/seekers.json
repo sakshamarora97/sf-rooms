@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-13T12:16:32.580787",
-  "count": 1767,
+  "updated_at": "2026-12-13T13:30:47.123331",
+  "count": 1768,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -55106,6 +55106,37 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "1 Female Jersey City Nearby Areas Hi everyone! I am a female looking for accommodation in New Jersey, preferably in",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2309527909612003",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "sublet",
+        "lease takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has two cats",
+      "reason": null,
+      "age": 24,
+      "bio": "They are an actor who freelances in film production and enjoy reading, baking, museums, coffee shops, exploring the city, and Pilates.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2309527909612003",
+      "posted_at": "Sunday 13 December 2026 at 12:08",
+      "first_scraped_at": "2026-12-13T21:07:07.889912+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "or Lease Takeover!! Hi! I am looking for a long-term sublet or lease takeover. I am ideally looking for a",
+      "group_id": "149460102285472"
     }
   ]
 }
