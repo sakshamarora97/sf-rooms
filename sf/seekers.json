@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T14:07:05.250367",
-  "count": 4288,
+  "updated_at": "2026-12-13T15:06:41.273538",
+  "count": 4290,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -136523,6 +136523,68 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "apartment Hello! My name is Samantha. My boyfriend and I just recently moved to SF from Michigan for work and",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4827734767461525",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-14",
+      "move_out_date": "2026-12-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a room for a female",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4827734767461525",
+      "posted_at": "Sunday 13 December 2026 at 14:15",
+      "first_scraped_at": "2026-12-13T23:00:02.577042+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "SINGLE ROOM FOR FEMALE IN BAY AREA FROM DEC 14-31",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4827733754128293",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2B2B",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo",
+        "San Bruno",
+        "Millbrae",
+        "Burlingame"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4827733754128293",
+      "posted_at": "Sunday 13 December 2026 at 14:13",
+      "first_scraped_at": "2026-12-13T23:00:02.577042+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "are looking for a 2B2B or 2B1B apartment for a long-term lease in the Bay Area, preferably in a safe,",
+      "group_id": "2176716625896699"
     }
   ]
 }
