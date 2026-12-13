@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T13:07:03.053146",
-  "count": 4287,
+  "updated_at": "2026-12-13T14:07:05.250367",
+  "count": 4288,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -136494,6 +136494,35 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "1-2 Roommates 2/3 BR NoPa Hayes Valley Haight-Ashbury Move-in: End of January Hey everyone! I\u2019m Bassam, I\u2019m 23 and I\u2019m",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2094089661282605",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-06-30",
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "new_job",
+      "age": 26,
+      "bio": "A couple recently relocated from Michigan for work. They work afternoon to night, enjoy trying restaurants and bars, and describe themselves as chill, quiet, clean, and social.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2094089661282605",
+      "posted_at": "Sunday 13 December 2026 at 12:59",
+      "first_scraped_at": "2026-12-13T22:00:03.584662+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "apartment Hello! My name is Samantha. My boyfriend and I just recently moved to SF from Michigan for work and",
+      "group_id": "242765489748374"
     }
   ]
 }
