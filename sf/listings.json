@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T18:06:31.306258",
-  "count": 4820,
+  "updated_at": "2026-12-13T19:07:18.225613",
+  "count": 4821,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -161225,6 +161225,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "for someone to take over my apartment in Southside, as I'll be ending my lease early. This spacious studio has",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2834838200245317",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1350,
+      "neighborhood": "Richmond",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B4B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "street_parking",
+        "in_unit_laundry",
+        "patio"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a German Shepherd",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2834838200245317",
+      "posted_at": "Sunday 13 December 2026 at 18:56",
+      "first_scraped_at": "2026-12-14T03:00:02.709977+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "2027 Marina Bay, Richmond, CA $1350/mo 1 yr lease 3 Bed/ 4 Bath Shared bathroom Free street parking Laundry in-unit",
+      "group_id": "128476910881473"
     }
   ]
 }
