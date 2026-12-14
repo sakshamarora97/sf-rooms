@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-14T07:08:20.552147",
-  "count": 4306,
+  "updated_at": "2026-12-14T08:10:15.985208",
+  "count": 4307,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137093,6 +137093,40 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Meghana, 25F, currently living in Alamo Square and looking for a new place to call home in SF. Ideally, I\u2019m",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29479890045001603",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "studio",
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Sunset District",
+        "Richmond District",
+        "Lakeshore",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a dog",
+      "reason": null,
+      "age": null,
+      "bio": "The seeker is a photographer with their own photo and video business. They describe themselves as clean, responsible, quiet, and respectful.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29479890045001603",
+      "posted_at": "Monday 14 December 2026 at 07:04",
+      "first_scraped_at": "2026-12-14T16:00:05.112720+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "urgently looking for a studio or a private room in San Francisco. I\u2019m ready to move in as early as",
+      "group_id": "843764532374203"
     }
   ]
 }
