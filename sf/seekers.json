@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-13T15:06:41.273538",
-  "count": 4290,
+  "updated_at": "2026-12-13T16:23:35.701391",
+  "count": 4291,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -136584,6 +136584,37 @@
       "first_scraped_at": "2026-12-13T23:00:02.577042+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "are looking for a 2B2B or 2B1B apartment for a long-term lease in the Bay Area, preferably in a safe,",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4827757327459269",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "apartment",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Sunset District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 32,
+      "bio": "They work in tech, enjoy being outdoors, and play music.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4827757327459269",
+      "posted_at": "Sunday 13 December 2026 at 14:42",
+      "first_scraped_at": "2026-12-14T00:00:04.526448+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "an apartment in the Sunset SF area. Would be open to living with potentially 1 other person but ideally alone.",
       "group_id": "2176716625896699"
     }
   ]
