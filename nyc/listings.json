@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-13T17:45:43.234497",
-  "count": 5502,
+  "updated_at": "2026-12-13T18:16:30.408612",
+  "count": 5504,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -184069,6 +184069,70 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "apartment with an option to flex in Murray Hill! THE APARTMENT Oversized living room dining flex office space 22'9\" x",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2309752359589558",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1300,
+      "neighborhood": "Harlem",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": "2027-02-28",
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2309752359589558",
+      "posted_at": "Sunday 13 December 2026 at 17:39",
+      "first_scraped_at": "2026-12-14T02:06:36.399926+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "move in end of Feb 2027: Hi everyone, I am looking for a roommate in a Private Room in a",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "28714518724892979",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 4000,
+      "neighborhood": "Flatiron",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "sauna",
+        "gym",
+        "rooftop",
+        "elevator",
+        "laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28714518724892979",
+      "posted_at": "Sunday 13 December 2026 at 17:22",
+      "first_scraped_at": "2026-12-14T02:06:36.399926+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "Bath Apartment 50 Lexington Ave, New York, NY 10010-2900, United States studio in flatiron with 4 spacious closets, sauna, gym,",
+      "group_id": "812568135514746"
     }
   ]
 }
