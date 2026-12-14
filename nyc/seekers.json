@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-13T22:21:02.067457",
-  "count": 1779,
+  "updated_at": "2026-12-14T06:18:43.495372",
+  "count": 1782,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -55479,6 +55479,107 @@
       "first_scraped_at": "2026-12-14T04:08:33.442626+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "seeking quiet room in Queens I\u2019m a 27-year-old woman looking for a room to rent in NYC, preferably in Brooklyn",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2310286066202854",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 5500,
+      "unit_type_wanted": [
+        "2-bedroom",
+        "2-bathroom"
+      ],
+      "preferred_neighborhoods": [
+        "Clinton Hill",
+        "Fort Greene",
+        "Brooklyn Heights",
+        "Park Slope",
+        "Carroll Gardens",
+        "Cobble Hill",
+        "Boerum Hill",
+        "Prospect Heights",
+        "Windsor Terrace"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": false,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310286066202854",
+      "posted_at": "Monday 14 December 2026 at 06:04",
+      "first_scraped_at": "2026-12-14T14:10:24.908433+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "search up to $6000 Hi everyone! In search of an unfurnished 2-bedroom apartment in Brooklyn with a January move-in. We\u2019re",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2310193129545481",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2200,
+      "budget_max": 2400,
+      "unit_type_wanted": [
+        "room",
+        "split a place"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "He enjoys watching football, lifting, and going out on weekends. He describes himself as easygoing and clean.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310193129545481",
+      "posted_at": "Monday 14 December 2026 at 04:27",
+      "first_scraped_at": "2026-12-14T14:10:24.908433+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "roommates in manhattan Hey all, I'm looking for a roommate in Manhattan starting around Jan/feb. My budget is $2,200 to",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2310173022880825",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 22,
+      "bio": "She is a 22-year-old nail technician working in Midtown and is searching for a place after a breakup.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310173022880825",
+      "posted_at": "Monday 14 December 2026 at 04:06",
+      "first_scraped_at": "2026-12-14T14:10:24.908433+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "ROOM OR ROOMMATES ASAP Hello! I am Lauren. Ideally I am looking for a room to rent or roommates! My",
       "group_id": "149460102285472"
     }
   ]
