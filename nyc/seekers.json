@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-14T14:19:55.161518",
-  "count": 1798,
+  "updated_at": "2026-12-14T15:33:34.770861",
+  "count": 1800,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -56084,6 +56084,78 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "private room in Jersey City Harrison, move-in Dec 20 Hi everyone! I'm a working professional looking for a private room",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2975597596139838",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-15",
+      "move_out_date": null,
+      "budget_min": 2700,
+      "budget_max": 3300,
+      "unit_type_wanted": [
+        "1B1B",
+        "entire unit"
+      ],
+      "preferred_neighborhoods": [
+        "Newport"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "The poster is relocating to Jersey City and is seeking an independent apartment, with flexible furnishing preferences and a preference for river or skyline views.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2975597596139838",
+      "posted_at": "Monday 14 December 2026 at 14:10",
+      "first_scraped_at": "2026-12-14T23:23:23.030903+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "1BR APARTMENT NEWPORT, JERSEY CITY Hi everyone! I'm relocating to Jersey City. I'm looking for an entire, independent 1BR/1BA apartment",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2310615689503225",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-03-01",
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "room",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [
+        "Upper West Side",
+        "Upper East Side",
+        "Park Slope",
+        "Prospect Heights",
+        "Fort Greene",
+        "Clinton Hill",
+        "Cobble Hill",
+        "Brooklyn Heights",
+        "Bed-Stuy",
+        "Williamsburg",
+        "Bushwick"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a room or roommates; dogs are welcome, but no cats or indoor smoking.",
+      "reason": null,
+      "age": null,
+      "bio": "Works in tech, in the office five days a week, and enjoys cycling, hiking, and food.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310615689503225",
+      "posted_at": "Monday 14 December 2026 at 12:28",
+      "first_scraped_at": "2026-12-14T23:23:23.030903+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room or roommates for Feb 1! Hey everyone, I'm Josh! I'm looking for an open room, or a roommate or",
+      "group_id": "149460102285472"
     }
   ]
 }
