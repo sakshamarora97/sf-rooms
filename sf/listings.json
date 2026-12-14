@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-14T09:08:46.949706",
-  "count": 4846,
+  "updated_at": "2026-12-14T10:08:25.849846",
+  "count": 4847,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -162101,6 +162101,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Private room! Hi everyone! I\u2019m looking for someone to take over the lease for my fully furnished private room at",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4828775534024115",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1300,
+      "neighborhood": "Hayward",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B3.5B",
+      "room_type": "shared_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "gym",
+        "parking",
+        "solar_power"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a small dog; requires dog-friendly roommate",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4828775534024115",
+      "posted_at": "Monday 14 December 2026 at 07:20",
+      "first_scraped_at": "2026-12-14T18:00:02.766211+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking to fill 3 bedroom/shared bath in my 4bd 3.5ba townhouse NOW in Hayward! Move in NOW! The home is",
+      "group_id": "2176716625896699"
     }
   ]
 }
