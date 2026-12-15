@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-14T15:33:34.770861",
-  "count": 1800,
+  "updated_at": "2026-12-14T16:19:21.735105",
+  "count": 1802,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -56156,6 +56156,68 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "room or roommates for Feb 1! Hey everyone, I'm Josh! I'm looking for an open room, or a roommate or",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1044994674637875",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "sublet",
+        "lease"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "An NYU graduate is seeking a long-term sublet, room, or lease near a subway and is flexible about an early January move-in.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1044994674637875",
+      "posted_at": "Monday 14 December 2026 at 15:16",
+      "first_scraped_at": "2026-12-15T00:07:56.744876+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "$2k sublet near subway ISO: Long-term Sublet Room Lease Move-in: Early January 2027 (flexible) Duration: 6\u201312 months See more",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "1044993964637946",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-28",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Upper East Side",
+        "Kips Bay",
+        "Lenox Hill"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "They are moving from Michigan and describe themselves as clean and organized, and they enjoy traveling and trying new things.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1044993964637946",
+      "posted_at": "Monday 14 December 2026 at 15:15",
+      "first_scraped_at": "2026-12-15T00:07:56.744876+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "My name is Arin (23) and I\u2019m moving to NYC by the 28th. I\u2019m looking to sublease a rm in",
+      "group_id": "312692887868061"
     }
   ]
 }
