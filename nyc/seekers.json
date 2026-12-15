@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-14T22:24:11.188187",
-  "count": 1820,
+  "updated_at": "2026-12-15T06:18:21.011251",
+  "count": 1821,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -56803,6 +56803,36 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "for a one-bedroom apartment to share with female roommates in Bayonne, Jersey City or Harrison or any nearby. Thank you",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2311052139459580",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-05-01",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Prospect Park"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 30,
+      "bio": "An Italian PhD lecturer coming to NYC, she is easygoing, social, clean, and respectful. She enjoys running, working out, soccer, music, exploring new places, and sharing apartments.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2311052139459580",
+      "posted_at": "Monday 14 December 2026 at 23:25",
+      "first_scraped_at": "2026-12-15T14:09:00.716089+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room to sublet February early May Hey everyone! I\u2019m Andrea, a 30-year-old Italian PhD lecturer coming to NYC. I\u2019m looking",
+      "group_id": "149460102285472"
     }
   ]
 }
