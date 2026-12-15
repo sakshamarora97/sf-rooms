@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-14T15:23:17.422526",
-  "count": 4867,
+  "updated_at": "2026-12-14T16:07:50.671932",
+  "count": 4869,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -162763,6 +162763,71 @@
       "first_scraped_at": "2026-12-14T23:00:07.955468+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "Bedroom Near UC Berkeley $1,250/month Spring 2027 Hey everyone! I'm looking for someone to take over my lease for the",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1446170147283228",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1400,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "3B?",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "balcony",
+        "gym",
+        "study_lounge",
+        "pool"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "B28",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 male roommates",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1446170147283228",
+      "posted_at": "Monday 14 December 2026 at 16:04",
+      "first_scraped_at": "2026-12-15T00:00:05.732643+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Private Room in B28 Downtown Berkeley Location: 2028 Bancroft Way, Berkeley, CA Prime downtown spot, walking distance to campus, with",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1446154043951505",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1600,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": "3B1.5B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants female or non-binary-identifying roommate; lives with a cat, no other pets allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1446154043951505",
+      "posted_at": "Monday 14 December 2026 at 15:36",
+      "first_scraped_at": "2026-12-15T00:00:05.732643+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for South Berkeley 3bd/1.5ba duplex, Feb 1 move-in We\u2019re seeking a grad student or professional (female or non-binary-identifying) to join",
       "group_id": "558742412692677"
     }
   ]
