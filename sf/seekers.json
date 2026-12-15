@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T10:09:12.901279",
-  "count": 4330,
+  "updated_at": "2026-12-15T11:09:03.461941",
+  "count": 4331,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137845,6 +137845,34 @@
       "first_scraped_at": "2026-12-15T18:00:07.047056+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "ROOM IN SF FROM FEBRUARY I\u2019m Ailene, a recent grad from NC State University and I\u2019ll be moving to SF",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4830250950543240",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "private bedroom"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has two cats",
+      "reason": "new_job",
+      "age": 24,
+      "bio": "She works in tech and describes herself as laidback and tidy. She enjoys cooking, cafe hopping, and playing sports.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830250950543240",
+      "posted_at": "Tuesday 15 December 2026 at 09:05",
+      "first_scraped_at": "2026-12-15T19:00:04.861383+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "name is Lily (24) and I\u2019m looking for a home starting January 1st. I\u2019m moving from the Van Ness neighborhood,",
       "group_id": "2176716625896699"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T10:09:12.901279",
-  "count": 4916,
+  "updated_at": "2026-12-15T11:09:03.461941",
+  "count": 4917,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -164304,6 +164304,37 @@
       "first_scraped_at": "2026-12-15T18:00:07.047056+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "SF this month who wants a room of their own? 251 9th Street, SoMa Furnished private rooms from $1,195/month. New",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1447003670533209",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1000,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-08",
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1447003670533209",
+      "posted_at": "Tuesday 15 December 2026 at 10:29",
+      "first_scraped_at": "2026-12-15T19:00:04.861383+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "have a quiet and bright single room for rent that starts in January 8th. It is a two-story house with",
       "group_id": "558742412692677"
     }
   ]
