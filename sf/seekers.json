@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T13:08:12.753998",
-  "count": 4331,
+  "updated_at": "2026-12-15T14:07:17.883705",
+  "count": 4333,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137874,6 +137874,71 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "name is Lily (24) and I\u2019m looking for a home starting January 1st. I\u2019m moving from the Van Ness neighborhood,",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4830478453853823",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "rental unit",
+        "shared",
+        "solo",
+        "bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Bernal Heights",
+        "Noe Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "They are heading to San Francisco for a new job and have three motorcycles, bicycles, and tools.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830478453853823",
+      "posted_at": "Tuesday 15 December 2026 at 12:49",
+      "first_scraped_at": "2026-12-15T22:00:04.328122+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "1 human) seeking garage space and a bedroom in Bernal Heights or Noe Valley starting Mid January. I am heading",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2096143761077195",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-01-31",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "private bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female; pets OK",
+      "reason": null,
+      "age": 26,
+      "bio": "She is looking for a private bedroom and is okay sharing a bathroom.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096143761077195",
+      "posted_at": "Tuesday 15 December 2026 at 11:15",
+      "first_scraped_at": "2026-12-15T22:00:04.328122+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "am looking to sublet a room for the month of January in San Francisco. I am a 26 year old",
+      "group_id": "242765489748374"
     }
   ]
 }
