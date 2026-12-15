@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-14T19:09:18.715397",
-  "count": 4318,
+  "updated_at": "2026-12-14T20:10:14.716142",
+  "count": 4320,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137467,6 +137467,69 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Room Studio 1-Bedroom Apartment in SF Early January Hey everyone! I\u2019m moving to San Francisco from Mexico in early January",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4829463067288695",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "private room",
+        "shared apartment"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "Daly City"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female roommate",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4829463067288695",
+      "posted_at": "Monday 14 December 2026 at 18:56",
+      "first_scraped_at": "2026-12-15T04:00:05.241281+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for a room in San Francisco City, preferably close to public transportation, or in Daly City. A private room",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2095385134486391",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-10",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2100,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "They work hybrid and plan to use their room as a home office 2\u20133 days per week. They are looking for a clean shared home with access to public transit.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2095385134486391",
+      "posted_at": "Monday 14 December 2026 at 19:05",
+      "first_scraped_at": "2026-12-15T04:00:05.241281+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for a room in SF with combined rent/utilities less than $2100/month, kitchen/bath in unit (not a dorm/SRO), reasonably close to",
+      "group_id": "242765489748374"
     }
   ]
 }
