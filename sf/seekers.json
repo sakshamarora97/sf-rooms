@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T09:09:07.355822",
-  "count": 4329,
+  "updated_at": "2026-12-15T10:09:12.901279",
+  "count": 4330,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137818,6 +137818,34 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "Furnished Private Room in the Bay Area January Move-in Hi everyone! I\u2019m moving to the Bay Area in January and",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4830244250543910",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-07-31",
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates; no pets",
+      "reason": "new_job",
+      "age": null,
+      "bio": "A recent graduate moving to San Francisco to start work as a software engineer. She describes herself as tidy and respectful, cooks infrequently, and hopes to be friends with roommates and go hiking together.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830244250543910",
+      "posted_at": "Tuesday 15 December 2026 at 08:58",
+      "first_scraped_at": "2026-12-15T18:00:07.047056+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "ROOM IN SF FROM FEBRUARY I\u2019m Ailene, a recent grad from NC State University and I\u2019ll be moving to SF",
+      "group_id": "2176716625896699"
     }
   ]
 }
