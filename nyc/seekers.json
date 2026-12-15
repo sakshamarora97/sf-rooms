@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-14T20:24:03.611801",
-  "count": 1817,
+  "updated_at": "2026-12-14T21:22:45.302310",
+  "count": 1818,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -56704,6 +56704,41 @@
       "first_scraped_at": "2026-12-15T04:10:21.055539+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "name is Bella and I\u2019m looking to either sublease, do a lease takeover, or sign a new lease for an",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2310917629473031",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-25",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Upper West Side",
+        "Upper East Side",
+        "Midtown West",
+        "Midtown East",
+        "Hudson Yards",
+        "Chelsea"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 25,
+      "bio": "Works in tech and enjoys going to the gym, biking around the city, reading, and trying new restaurants with friends. Values communication and respect as a roommate and does not host guests.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310917629473031",
+      "posted_at": "Monday 14 December 2026 at 20:01",
+      "first_scraped_at": "2026-12-15T05:09:53.533517+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room/roommates for a late January move-in. About me: 25 years old, i work in tech, from the bay area. Outside",
       "group_id": "149460102285472"
     }
   ]
