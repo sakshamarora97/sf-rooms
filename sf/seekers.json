@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T06:08:52.701442",
-  "count": 4325,
+  "updated_at": "2026-12-15T07:09:07.605430",
+  "count": 4327,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137691,6 +137691,65 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "friend and I are looking for a private room in the Bay Area with a maximum budget of $1,800/month for",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4829863510581984",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "roommates",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "Works in the Bay Area and is looking for a place in San Francisco to avoid a long commute from the valley.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4829863510581984",
+      "posted_at": "Tuesday 15 December 2026 at 02:46",
+      "first_scraped_at": "2026-12-15T15:00:07.557193+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for a place in SF, I work in the bay and commuting from the valley is a lot, Im",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2095874824437422",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-15",
+      "move_out_date": null,
+      "budget_min": 1200,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1-bedroom"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Recently graduated and moving to San Francisco for a new job. Works in the office three days a week and from home two days; describes himself as clean, tidy, respectful, and easygoing.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2095874824437422",
+      "posted_at": "Tuesday 15 December 2026 at 06:10",
+      "first_scraped_at": "2026-12-15T15:00:07.557193+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "I recently graduated from the University of Maryland and I'm moving to San Francisco for a new job. I'm staying",
+      "group_id": "242765489748374"
     }
   ]
 }

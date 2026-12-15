@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T06:08:52.701442",
-  "count": 4903,
+  "updated_at": "2026-12-15T07:09:07.605430",
+  "count": 4905,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -163892,6 +163892,66 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Bath House for Sublease Sunnyvale January\u2013March 2027 (w/ extension option) Individual Rooms Available We're relocating to San Francisco and looking",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4829433737291628",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 7988,
+      "neighborhood": "Daly City",
+      "area": "The Peninsula",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "garage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4829433737291628",
+      "posted_at": "Monday 14 December 2026 at 18:28",
+      "first_scraped_at": "2026-12-15T15:00:07.557193+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Bathroom Furnished Home Available for rent in Daly City $7988 including furniture; 4 individual and private bedrooms, all bedrooms on",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1446462783920631",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1322,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "4B1.5B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 4,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with girls",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1446462783920631",
+      "posted_at": "Monday 14 December 2026 at 23:28",
+      "first_scraped_at": "2026-12-15T15:00:07.557193+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "ROOM Hi! Looking to sublet a private room from January to May or August (I\u2019m flexible with dates!) in a",
+      "group_id": "558742412692677"
     }
   ]
 }
