@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-14T21:09:48.347153",
-  "count": 4889,
+  "updated_at": "2026-12-14T22:09:57.626404",
+  "count": 4891,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -163460,6 +163460,67 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "SAN JOSE, CA $3,100 Month 2 Beds 2 Baths 1,024 SqFt 10th floor beautiful view of the town 1375 Lick",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4829479817287020",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "pool",
+        "jacuzzi",
+        "gym",
+        "tv_room"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Chorus SF",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4829479817287020",
+      "posted_at": "Monday 14 December 2026 at 19:16",
+      "first_scraped_at": "2026-12-15T06:00:02.498062+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Chorus SF: available now Private room in a spacious 2BR/2BA with couch, study table and attached washroom. Amenities: Pool and",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2836228160106321",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": null,
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2836228160106321",
+      "posted_at": "Monday 14 December 2026 at 21:42",
+      "first_scraped_at": "2026-12-15T06:00:02.498062+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "private rooms in friendly and CLEAN student only housing. Prime Southside location. 3 short blocks to UCB.",
+      "group_id": "128476910881473"
     }
   ]
 }
