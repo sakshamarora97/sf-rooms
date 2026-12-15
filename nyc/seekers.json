@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-14T16:19:21.735105",
-  "count": 1802,
+  "updated_at": "2026-12-14T17:19:53.520807",
+  "count": 1804,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -56218,6 +56218,66 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "My name is Arin (23) and I\u2019m moving to NYC by the 28th. I\u2019m looking to sublease a rm in",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2310783636153097",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 4500,
+      "unit_type_wanted": [
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Upper East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310783636153097",
+      "posted_at": "Monday 14 December 2026 at 16:57",
+      "first_scraped_at": "2026-12-15T01:09:02.352540+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "takeover Upper east side up to 4.5k$! Dm me if relevant",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2310763166155144",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-19",
+      "move_out_date": "2027-05-19",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Lower East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 39,
+      "bio": "He works in strategy and operations and will study at NYU as part of his MBA.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310763166155144",
+      "posted_at": "Monday 14 December 2026 at 16:23",
+      "first_scraped_at": "2026-12-15T01:09:02.352540+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "manhattan sublet Jan to May Hey!! I\u2019m Greg, 39, from Sydney Australia. I work in strategy and operations. I\u2019ll be",
+      "group_id": "149460102285472"
     }
   ]
 }
