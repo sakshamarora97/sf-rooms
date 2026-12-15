@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-14T16:07:50.671932",
-  "count": 4315,
+  "updated_at": "2026-12-14T17:08:57.587068",
+  "count": 4316,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137367,6 +137367,39 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Private Room January 1, 2027 Hi everyone! I'm a working professional looking for a private room starting January 1, 2027.",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2095229287835309",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "North Beach",
+        "SoMa",
+        "Nob Hill",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 24,
+      "bio": "They are moving to San Francisco for a new finance opportunity and enjoy fitness, climbing, exploring the city, dining out, and international travel.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2095229287835309",
+      "posted_at": "Monday 14 December 2026 at 15:25",
+      "first_scraped_at": "2026-12-15T01:00:03.489256+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for one roommate to find a 2B2B apartment in SF, ideally in North Beach, SoMa, Nob Hill, or Russian Hill",
+      "group_id": "242765489748374"
     }
   ]
 }
