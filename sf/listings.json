@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T12:09:07.818174",
-  "count": 4918,
+  "updated_at": "2026-12-15T13:08:12.753998",
+  "count": 4919,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -164366,6 +164366,36 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "in Inner Ricmond for $1,740 +utilities. What\u2019s included: You will occupy the master bedroom in our 3 bedroom apartment (pictured).",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2837007130028424",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 950,
+      "neighborhood": null,
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "onsite_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2837007130028424",
+      "posted_at": "Tuesday 15 December 2026 at 12:25",
+      "first_scraped_at": "2026-12-15T21:00:04.532941+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "apts available 5 mins walk to campus onsite laundry furnished doubles and singles 2 mins walk to restaurants, grocery/convenience stores,",
+      "group_id": "128476910881473"
     }
   ]
 }
