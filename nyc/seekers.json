@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-14T18:22:08.433303",
-  "count": 1810,
+  "updated_at": "2026-12-14T19:40:39.387499",
+  "count": 1811,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -56475,6 +56475,39 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "am relocating from North Carolina to New York. I'm looking for a private bedroom (preferrable) or shared bedroom in a",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2310829796148481",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "room",
+        "2-bedroom",
+        "3-bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "SoHo",
+        "Financial District"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a dog",
+      "reason": "relocation",
+      "age": null,
+      "bio": "They are moving to NYC for a startup job, are moderately social and very clean, and lift frequently and go out on weekends. They have furniture for shared spaces.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2310829796148481",
+      "posted_at": "Monday 14 December 2026 at 18:05",
+      "first_scraped_at": "2026-12-15T03:09:23.879016+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in Jan, $3500 budget for 1-2 roommates Hello! Moving to NYC in early Jan and looking for 1-2 roommates in",
+      "group_id": "149460102285472"
     }
   ]
 }
