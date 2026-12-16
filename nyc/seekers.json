@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-15T18:22:44.848275",
-  "count": 1835,
+  "updated_at": "2026-12-15T19:19:55.360044",
+  "count": 1837,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -57270,6 +57270,74 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "IN NYC JANUARY 2ND Hi everyone! I\u2019m looking for a private room, studio, or sublet in NYC. Finding the right",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2311901759374618",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-26",
+      "move_out_date": "2026-12-29",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "shared room",
+        "private room",
+        "couch",
+        "bed in shared apartment",
+        "hostel",
+        "sublet",
+        "affordable accommodation"
+      ],
+      "preferred_neighborhoods": [
+        "New York"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "vacation",
+      "age": null,
+      "bio": "They are visiting New York for a few days on vacation and describe themselves as respectful, clean, easygoing, and flexible.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2311901759374618",
+      "posted_at": "Tuesday 15 December 2026 at 18:23",
+      "first_scraped_at": "2026-12-16T03:07:20.270295+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "looking for an affordable place to stay in NYC from December 26th to 29th (3 nights). I\u2019m visiting New York",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2311873989377395",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "sublet",
+        "lease"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Williamsburg"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "she/her; prefers a place with no pets due to allergies",
+      "reason": null,
+      "age": null,
+      "bio": "She is a filmmaker who works in marketing for a comedy club and describes herself as kind, clean, and sociable.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2311873989377395",
+      "posted_at": "Tuesday 15 December 2026 at 17:42",
+      "first_scraped_at": "2026-12-16T03:07:20.270295+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Move in date: February 1st or later Locations: Brooklyn (Bushwick, MAYBE Williamsburg) Max Budget: $1000 Hi! I'm Aliyah (she/her). I'm",
+      "group_id": "149460102285472"
     }
   ]
 }
