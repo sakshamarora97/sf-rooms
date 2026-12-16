@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T09:07:52.529925",
-  "count": 4951,
+  "updated_at": "2026-12-16T10:06:49.256527",
+  "count": 4952,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -165424,6 +165424,45 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for Rent $1,440/month Interested? Please provide your phone number so I can share further details with you. Looking for a",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1447983370435239",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 2199,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2026-01-16",
+      "available_until": "2027-07-31",
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 4,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "heating",
+        "air_conditioning",
+        "wifi",
+        "fitness_center",
+        "rooftop",
+        "social_lounge",
+        "study_rooms",
+        "bike_storage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": "The Valiant",
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Wants female-identifying roommate; pets OK",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1447983370435239",
+      "posted_at": "Wednesday 16 December 2026 at 09:35",
+      "first_scraped_at": "2026-12-16T18:00:05.500537+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Takeover at The Valiant, 1 Block from UC Berkeley (Spring 2027) Hi everyone! I'm looking for 1 female-identifying student to",
+      "group_id": "558742412692677"
     }
   ]
 }
