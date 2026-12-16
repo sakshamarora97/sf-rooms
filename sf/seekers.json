@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T13:07:47.067801",
-  "count": 4358,
+  "updated_at": "2026-12-16T14:07:55.975046",
+  "count": 4359,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138717,6 +138717,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "private room in Berkeley Hello, everyone! My name is Yena Kwak. I'm now looking for a private room with shared",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2097260164298888",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-23",
+      "move_out_date": "2027-01-30",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Hayes Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 26,
+      "bio": "An art director and designer based in Amsterdam, visiting San Francisco.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2097260164298888",
+      "posted_at": "Wednesday 16 December 2026 at 12:56",
+      "first_scraped_at": "2026-12-16T22:00:04.405550+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Serhii, 26, an art director and designer based in Amsterdam. I\u2019m visiting San Francisco and looking for a room or",
+      "group_id": "242765489748374"
     }
   ]
 }
