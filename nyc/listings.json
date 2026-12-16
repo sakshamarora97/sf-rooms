@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-15T15:16:57.660609",
-  "count": 5679,
+  "updated_at": "2026-12-15T16:17:30.420325",
+  "count": 5681,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -189701,6 +189701,77 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "LUXURIOUS YET AFFORDABLE APARTMENT IN DOWNTOWN ALBANY? Check out 69 Trinity Place, Apt 104! Enjoy comfortable city living with modern",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2976853816014216",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2050,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "private_bathroom"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Pacific Building",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2976853816014216",
+      "posted_at": "Tuesday 15 December 2026 at 15:33",
+      "first_scraped_at": "2026-12-16T00:07:53.016511+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "for Rent Newport, Jersey City A spacious master bedroom with a private attached bathroom is available for immediate move-in in",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "29343585695310904",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 70,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-16",
+      "available_until": "2027-01-09",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "central_heating",
+        "air_conditioning",
+        "wifi",
+        "kitchen",
+        "concierge",
+        "secure_access",
+        "package_room",
+        "gym",
+        "coworking_lounge",
+        "study_lounge",
+        "sky_lounge"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Journal Squared",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants a clean, responsible, non-smoking tenant",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29343585695310904",
+      "posted_at": "Tuesday 15 December 2026 at 15:14",
+      "first_scraped_at": "2026-12-16T00:07:53.016511+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Journal Squared, Jersey City (Dec 16 Jan 9) Subletting my private furnished room at Journal Squared (615 Pavonia Ave, Jersey",
+      "group_id": "765841576845364"
     }
   ]
 }
