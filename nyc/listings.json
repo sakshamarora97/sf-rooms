@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-16T12:16:51.092899",
-  "count": 5758,
+  "updated_at": "2026-12-16T13:17:00.346564",
+  "count": 5760,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -192226,6 +192226,73 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "next to Saint John's university please call.me 5167440219",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "29354973724172101",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-06",
+      "available_until": "2027-01-25",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "doorman",
+        "concierge",
+        "resident_lounge",
+        "package_room",
+        "gym",
+        "dishwasher",
+        "waterfront_view"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Pacific",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a male roommate; single occupant only",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29354973724172101",
+      "posted_at": "Wednesday 16 December 2026 at 13:05",
+      "first_scraped_at": "2026-12-16T21:07:52.403606+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "private bath with Manhattan skyline view, Pacific at Newport Jan 6\u201325 ($1,600 total, negotiable) Subletting my furnished bedroom with its",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29354623384207135",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2.5B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "ev_chargers"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29354623384207135",
+      "posted_at": "Wednesday 16 December 2026 at 12:17",
+      "first_scraped_at": "2026-12-16T21:07:52.403606+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Freeman, Jersey City (Unit 1)! Built in 2022. Second largest room is available for rent in spacious duplex features 3",
+      "group_id": "765841576845364"
     }
   ]
 }
