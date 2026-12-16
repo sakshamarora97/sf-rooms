@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-15T20:21:26.672607",
-  "count": 5706,
+  "updated_at": "2026-12-15T21:21:12.249150",
+  "count": 5708,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -190563,6 +190563,69 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "Private Terrace on Rogers Ave! Flatbush Gross price 3.045 1 month free rent Net price 2.795 Enjoy the best of",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2976953229337608",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2400,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-01",
+      "available_until": "2028-04-30",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "natural_sunlight",
+        "storage",
+        "washer_dryer"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Southampton",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants male or female roommate",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2976953229337608",
+      "posted_at": "Tuesday 15 December 2026 at 18:00",
+      "first_scraped_at": "2026-12-16T05:09:03.354376+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "BATHROOM NEWPORT, JERSEY CITY NYC VIEWS Looking for a responsible, friendly and considerate roommate to share a spacious 2B2B apartment",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "29345433875126086",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29345433875126086",
+      "posted_at": "Tuesday 15 December 2026 at 18:57",
+      "first_scraped_at": "2026-12-16T05:09:03.354376+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Roommate Journal Square, Jersey City I\u2019m looking for a responsible, clean, and respectful roommate to share a 2-bedroom, 1-bathroom apartment",
+      "group_id": "765841576845364"
     }
   ]
 }
