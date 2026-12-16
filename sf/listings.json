@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T10:06:49.256527",
-  "count": 4952,
+  "updated_at": "2026-12-16T11:07:21.278024",
+  "count": 4954,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -165463,6 +165463,72 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Takeover at The Valiant, 1 Block from UC Berkeley (Spring 2027) Hi everyone! I'm looking for 1 female-identifying student to",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2097100334314871",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2185,
+      "neighborhood": "Dolores Heights",
+      "area": "San Francisco",
+      "available_from": "2027-02-10",
+      "available_until": "2027-06-30",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "in_unit_laundry",
+        "dishwasher",
+        "garden"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants a female roommate",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2097100334314871",
+      "posted_at": "Wednesday 16 December 2026 at 09:15",
+      "first_scraped_at": "2026-12-16T19:00:08.368231+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking to sublease my master bedroom with a private bath in a 2B2B from February 10th through June 30th/mid-July to",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2096509631040608",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1350,
+      "neighborhood": "Outer Richmond",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 3,
+      "amenities": [
+        "balcony",
+        "in_unit_laundry",
+        "dishwasher",
+        "parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Wants female roommate; lives with 3 female roommates and one male roommate; no pets",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096509631040608",
+      "posted_at": "Tuesday 15 December 2026 at 20:26",
+      "first_scraped_at": "2026-12-16T19:00:08.368231+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Semi-Furnished Private Bedroom with Balcony $1,350 Outer Richmond/Ocean Beach Available Immediately! Hi everyone! We're looking for a friendly, respectful and",
+      "group_id": "242765489748374"
     }
   ]
 }
