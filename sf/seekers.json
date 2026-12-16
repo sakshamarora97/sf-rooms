@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T06:08:45.701299",
-  "count": 4349,
+  "updated_at": "2026-12-16T07:07:20.661470",
+  "count": 4350,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138440,6 +138440,38 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "for a 1-month home in SF or the East Bay, Jan 8 Feb 7 (dates flexible). I'm in my early-30s",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "29511348425189098",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "private room",
+        "4B3B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Financial District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants girls around her age; values shared activities and personal space.",
+      "reason": "new_job",
+      "age": 24,
+      "bio": "She is moving from LA to work as an AI engineer and is graduating from USC. She is clean, considerate, and enjoys tennis, running, art, food, exploring the city, and piano.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29511348425189098",
+      "posted_at": "Wednesday 16 December 2026 at 06:52",
+      "first_scraped_at": "2026-12-16T15:00:04.676477+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "24, and moving to SF in January to work as an AI Engineer in FiDi! I'm flexible on neighborhoods as",
+      "group_id": "843764532374203"
     }
   ]
 }
