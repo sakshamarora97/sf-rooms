@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T14:07:55.975046",
-  "count": 4359,
+  "updated_at": "2026-12-16T15:07:47.337484",
+  "count": 4360,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138749,6 +138749,39 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Serhii, 26, an art director and designer based in Amsterdam. I\u2019m visiting San Francisco and looking for a room or",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1448186023748307",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Oakland",
+        "Berkeley",
+        "San Francisco"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Returning to the Bay for a new job in public media. She is clean, adaptable with different roommate personalities, and enjoys art, especially spoken word.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1448186023748307",
+      "posted_at": "Wednesday 16 December 2026 at 14:45",
+      "first_scraped_at": "2026-12-16T23:00:03.496330+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "in apartment or studio sublease or lease takeover Hi y'all, my name is Courtney. I'm originally from NC but I'm",
+      "group_id": "558742412692677"
     }
   ]
 }
