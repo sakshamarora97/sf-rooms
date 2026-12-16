@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T21:08:58.149126",
-  "count": 4938,
+  "updated_at": "2026-12-15T22:08:32.759829",
+  "count": 4939,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -165008,6 +165008,37 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "San Francisco $1,500/Month If you're interested, kindly send me your contact number. Ready for a change of scenery? This 2-bedroom",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1447438143823095",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 2480,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "on_site_laundry",
+        "street_parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1447438143823095",
+      "posted_at": "Tuesday 15 December 2026 at 21:28",
+      "first_scraped_at": "2026-12-16T06:00:07.986540+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Central Berkeley Lease Takeover Hello neighbors! My roommate and I are planning on moving out by the end of this",
+      "group_id": "558742412692677"
     }
   ]
 }
