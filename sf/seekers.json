@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T18:08:50.207586",
-  "count": 4338,
+  "updated_at": "2026-12-15T19:07:15.124790",
+  "count": 4341,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138002,6 +138002,37 @@
       "group_id": "242765489748374"
     },
     {
+      "listing_id": "4830612883840380",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-31",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2B2B",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "They are moving from Utah with their significant other and a family member, and will have a three-person income. They are seeking advice on where to live in the city.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830612883840380",
+      "posted_at": "Tuesday 15 December 2026 at 15:50",
+      "first_scraped_at": "2026-12-16T00:00:09.575134+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "from Utah to San Fran at the end of March. My S/O will be with me and a family member.",
+      "group_id": "2176716625896699"
+    },
+    {
       "listing_id": "2096303867727851",
       "post_type": "seeker",
       "duration_type": "long_term",
@@ -138091,6 +138122,70 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "looking for a place to stay for around 2 months. Will do down deposit or anything you need. I\u2019m flexible",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2096398697718368",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-06-30",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "North Beach",
+        "Pacific Heights",
+        "Marina",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "new_job",
+      "age": 26,
+      "bio": "A travel registered nurse will be working at UCSF and living with her boyfriend.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096398697718368",
+      "posted_at": "Tuesday 15 December 2026 at 17:41",
+      "first_scraped_at": "2026-12-16T03:00:05.561052+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "apartment or 1B/1B from middle of January to end of June! Hi! I\u2018m a 26 yo travel RN who will",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1447309593835950",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-08",
+      "move_out_date": "2027-03-09",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": "other",
+      "age": null,
+      "bio": "A male visiting researcher at UC Berkeley seeking a furnished private bedroom for a one-month stay.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1447309593835950",
+      "posted_at": "Tuesday 15 December 2026 at 18:45",
+      "first_scraped_at": "2026-12-16T03:00:05.561052+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a male visiting researcher at UC Berkeley looking for a furnished private bedroom (sublet) near campus from February 8 to",
+      "group_id": "558742412692677"
     }
   ]
 }
