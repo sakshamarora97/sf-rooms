@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T15:06:59.387327",
-  "count": 4334,
+  "updated_at": "2026-12-15T16:07:47.885648",
+  "count": 4336,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -137941,6 +137941,37 @@
       "group_id": "242765489748374"
     },
     {
+      "listing_id": "2096284674396437",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "They are seeking temporary housing while waiting for permanent housing at the UCSF campus.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096284674396437",
+      "posted_at": "Tuesday 15 December 2026 at 14:34",
+      "first_scraped_at": "2026-12-15T23:00:04.238755+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Mission Bay Hi everyone! I\u2019m looking for a room, preferably within a 30-minute walk from the UCSF Mission Bay campus,",
+      "group_id": "242765489748374"
+    },
+    {
       "listing_id": "2096239577734280",
       "post_type": "seeker",
       "duration_type": "long_term",
@@ -137968,6 +137999,41 @@
       "first_scraped_at": "2026-12-15T23:00:04.238755+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for temporary housing (just 1-3 nights a week) when I am up in Sausalito for work for my dog and",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2096303867727851",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2400,
+      "unit_type_wanted": [
+        "private bedroom",
+        "2B2B",
+        "3B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Cupertino",
+        "Sunnyvale",
+        "Santa Clara",
+        "San Jose"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 25,
+      "bio": "A working professional and electrical engineer relocating to the Bay Area for work. Clean, organized, and respectful of shared spaces; enjoys working out, running, and playing sports.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096303867727851",
+      "posted_at": "Tuesday 15 December 2026 at 15:07",
+      "first_scraped_at": "2026-12-16T00:00:09.575134+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Cupertino Nearby Areas January 2027 Hi everyone! I\u2019m Sri Ganesh, 25 years old, an Electrical Engineer relocating to the Bay",
       "group_id": "242765489748374"
     }
   ]

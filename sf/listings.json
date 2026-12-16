@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T15:06:59.387327",
-  "count": 4924,
+  "updated_at": "2026-12-15T16:07:47.885648",
+  "count": 4926,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -164563,6 +164563,71 @@
       "first_scraped_at": "2026-12-15T23:00:04.238755+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "[Rent: $4200 In-unit washer gym balcony furnished parking, 1172 sq. feet] Hi everyone, We're two startup founders relocating out of",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4830576183844050",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 900,
+      "neighborhood": "Outer Sunset",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 4,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830576183844050",
+      "posted_at": "Tuesday 15 December 2026 at 14:57",
+      "first_scraped_at": "2026-12-16T00:00:09.575134+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a downstairs unit available for rent. (Outer Sunset, San Francisco) Shared kitchen and bathroom downstairs (only shared with one other",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2096312631060308",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1925,
+      "neighborhood": "Union Square",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_building_laundry",
+        "public_transportation",
+        "kitchen",
+        "private_bathroom"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096312631060308",
+      "posted_at": "Tuesday 15 December 2026 at 15:22",
+      "first_scraped_at": "2026-12-16T00:00:09.575134+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Fully Furnished San Francisco Apartment Available for Sublet Charming, fully furnished apartment conveniently located in downtown San Francisco, near Union",
       "group_id": "242765489748374"
     }
   ]
