@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-16T11:16:43.277670",
-  "count": 1854,
+  "updated_at": "2026-12-16T12:16:51.092899",
+  "count": 1856,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -57888,6 +57888,70 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "UWS for rent Jan 1 Looking for an Apartment on the Upper West Side! My boyfriend and I are looking",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2312696365961824",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-28",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 28,
+      "bio": "They are moving from DC, work in research/tech, and describe themselves as fairly quiet and clean.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2312696365961824",
+      "posted_at": "Wednesday 16 December 2026 at 11:44",
+      "first_scraped_at": "2026-12-16T20:07:34.619730+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "will be moving to the White Plains in late December/early January this year from DC, and am wanting to find",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2312695395961921",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": 1450,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Prospect Heights",
+        "Brooklyn Heights",
+        "Williamsburg",
+        "Clinton Hill",
+        "Crown Heights",
+        "Park Slope"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female roommate",
+      "reason": null,
+      "age": null,
+      "bio": "They are artistic and creative, enjoy vintage, exploring NYC, coffee shops, art, fashion, and movies, and value a clean, peaceful, welcoming home.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2312695395961921",
+      "posted_at": "Wednesday 16 December 2026 at 11:43",
+      "first_scraped_at": "2026-12-16T20:07:34.619730+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Third Roommate in Brooklyn! My roommate and I are looking for a third female roommate to join us in finding",
+      "group_id": "149460102285472"
     }
   ]
 }
