@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T22:08:32.759829",
-  "count": 4347,
+  "updated_at": "2026-12-16T06:08:45.701299",
+  "count": 4349,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138374,6 +138374,71 @@
       "first_scraped_at": "2026-12-16T05:00:04.329031+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "room near Stanford Jan\u2013Jun 2027 Budget low Hi! I\u2019m an incoming visiting scholar at Stanford Medicine, looking for a furnished",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1447546633812246",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "parking spot"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1447546633812246",
+      "posted_at": "Wednesday 16 December 2026 at 00:16",
+      "first_scraped_at": "2026-12-16T14:00:06.119474+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for an enclosed parking spot to rent in the area.",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4464986813812069",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-08",
+      "move_out_date": "2027-02-07",
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "private room",
+        "studio",
+        "1BR"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Hayes Valley",
+        "Marina",
+        "Berkeley",
+        "Rockridge",
+        "Lake Merritt"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Vegan",
+      "reason": "other",
+      "age": null,
+      "bio": "They run a business helping tech companies find and evaluate acquisitions and are visiting from Vancouver to connect with communities and founders. They enjoy tea ceremonies, meditation, Tai Chi, singing, and cooking, and describe themselves as clean, quiet, and respectful.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4464986813812069",
+      "posted_at": "Wednesday 16 December 2026 at 04:23",
+      "first_scraped_at": "2026-12-16T14:00:06.119474+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "for a 1-month home in SF or the East Bay, Jan 8 Feb 7 (dates flexible). I'm in my early-30s",
       "group_id": "1511607562483357"
     }
   ]
