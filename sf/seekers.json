@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T07:07:20.661470",
-  "count": 4350,
+  "updated_at": "2026-12-16T08:07:47.501351",
+  "count": 4352,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138472,6 +138472,76 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "24, and moving to SF in January to work as an AI Engineer in FiDi! I'm flexible on neighborhoods as",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2096478584377046",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "spot"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a golden retriever",
+      "reason": "rotation",
+      "age": null,
+      "bio": "They are moving to San Francisco for a travel nurse contract at UCSF Parnassus.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2096478584377046",
+      "posted_at": "Tuesday 15 December 2026 at 19:38",
+      "first_scraped_at": "2026-12-16T16:00:03.404649+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "to SF for a travel nurse contract at UCSF Parnassus. Ideal move in date mid January. My contract starts 01/26",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4465260150451402",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room",
+        "2B2B",
+        "3B2B",
+        "shared apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Menlo Park",
+        "Redwood City",
+        "Palo Alto",
+        "Mountain View",
+        "Sunnyvale",
+        "Santa Clara",
+        "San Jose"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 28,
+      "bio": "He is an AI software engineer and healthcare entrepreneur who enjoys stand-up comedy. He works hybrid and describes himself as clean, friendly, responsible, and respectful of shared spaces.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4465260150451402",
+      "posted_at": "Wednesday 16 December 2026 at 04:19",
+      "first_scraped_at": "2026-12-16T16:00:03.404649+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "Furnished Private Room Bay Area January 2027 Hi everyone! I\u2019m looking for a furnished private room in a 2B/2B, 3B/2B,",
+      "group_id": "1511607562483357"
     }
   ]
 }
