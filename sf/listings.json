@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T12:07:29.664355",
-  "count": 4957,
+  "updated_at": "2026-12-16T13:07:47.067801",
+  "count": 4958,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -165629,6 +165629,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "for a student for the academic year January 2027- May 2027 or longer! Details: Fully furnished single-occupancy bedrooms from $1,090-$1,190",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4831745303727138",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": "2026-12-23",
+      "available_until": "2026-12-31",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "queen_bed"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": "Hanover SOMA West",
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "No pets",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4831745303727138",
+      "posted_at": "Wednesday 16 December 2026 at 12:34",
+      "first_scraped_at": "2026-12-16T21:00:04.347223+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "place at Hanover SOMA West for the last week of December Available Dec 23-31! I'm away for the holidays, so",
+      "group_id": "2176716625896699"
     }
   ]
 }

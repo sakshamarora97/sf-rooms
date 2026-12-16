@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T12:07:29.664355",
-  "count": 4355,
+  "updated_at": "2026-12-16T13:07:47.067801",
+  "count": 4358,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138627,6 +138627,96 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for a studio to rent that accept a cat or a room works too as long as I can bring",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4831706897064312",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "cooperative living environment"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Widowed; has two children",
+      "reason": "other",
+      "age": null,
+      "bio": "She is a full-time working union electrician and mother of two young children, seeking a cooperative community living environment to share the work of raising children.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4831706897064312",
+      "posted_at": "Wednesday 16 December 2026 at 11:50",
+      "first_scraped_at": "2026-12-16T21:00:04.347223+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "name is Aly and I am a widowed full time working mom of two beautiful littles. I am looking to",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2097183700973201",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Lower Haight"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Has a cat-friendly space preference",
+      "reason": "relocation",
+      "age": 28,
+      "bio": "They have worked in hospitality for a little over five years and plan to return to a job in Lower Haight.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2097183700973201",
+      "posted_at": "Wednesday 16 December 2026 at 11:05",
+      "first_scraped_at": "2026-12-16T21:00:04.347223+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "to rent a room by February I recently came back home to Sonoma to take care of family but now",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1448094760424100",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-24",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": 1400,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female-identifying roommates",
+      "reason": "student",
+      "age": 17,
+      "bio": "The seeker is looking for housing for college and has a parental co-signer outside the U.S.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1448094760424100",
+      "posted_at": "Wednesday 16 December 2026 at 12:14",
+      "first_scraped_at": "2026-12-16T21:00:04.347223+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "private room in Berkeley Hello, everyone! My name is Yena Kwak. I'm now looking for a private room with shared",
+      "group_id": "558742412692677"
     }
   ]
 }
