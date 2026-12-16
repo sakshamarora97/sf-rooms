@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-15T20:09:04.509029",
-  "count": 4344,
+  "updated_at": "2026-12-15T21:08:58.149126",
+  "count": 4347,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138283,6 +138283,97 @@
       "first_scraped_at": "2026-12-16T04:00:04.182096+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Roommate SCV Early Jan <$2,500/mo Hi! I\u2019m a 26F engineer working hybrid, looking for a working professional woman in her",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4830825583819110",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Parkmerced",
+        "Daly City"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "They are clean, respectful, and easygoing, with experience living with roommates.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830825583819110",
+      "posted_at": "Tuesday 15 December 2026 at 20:06",
+      "first_scraped_at": "2026-12-16T05:00:04.329031+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "moving to San Francisco in the first week of January and looking for a furnished private room for a 3\u20135",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4830773893824279",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Older gentleman; doesn't mind pets",
+      "reason": "internship",
+      "age": null,
+      "bio": "He is completing an unpaid internship while working part time. He describes himself as quiet and does not smoke, use drugs, or drink.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4830773893824279",
+      "posted_at": "Tuesday 15 December 2026 at 19:02",
+      "first_scraped_at": "2026-12-16T05:00:04.329031+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "is Matthew, I have been looking for a small affordable room and bathroom or half bathroom only. No Kitchen or",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4464128730564544",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-06-30",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Palo Alto",
+        "Menlo Park",
+        "East Palo Alto"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "An incoming visiting scholar at Stanford Medicine seeking a furnished private room.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4464128730564544",
+      "posted_at": "Tuesday 15 December 2026 at 21:01",
+      "first_scraped_at": "2026-12-16T05:00:04.329031+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "room near Stanford Jan\u2013Jun 2027 Budget low Hi! I\u2019m an incoming visiting scholar at Stanford Medicine, looking for a furnished",
       "group_id": "1511607562483357"
     }
   ]
