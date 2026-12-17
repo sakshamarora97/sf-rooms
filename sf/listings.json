@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T10:06:58.747489",
-  "count": 4989,
+  "updated_at": "2026-12-17T11:07:04.965383",
+  "count": 4991,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -166657,6 +166657,65 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "King Jr Way, Berkeley, Room for rent not Apartment Private one bedroom unit with private bathroom and kitchen. Pin code",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4832739516961050",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "Daly City",
+      "area": "The Peninsula",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4832739516961050",
+      "posted_at": "Thursday 17 December 2026 at 07:25",
+      "first_scraped_at": "2026-12-17T19:00:04.375296+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Housing, Re... Furnished Private Room in Daly City $1,100/month Available Now Private furnished bedroom available in a clean and peaceful",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2839166686479135",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2839166686479135",
+      "posted_at": "Thursday 17 December 2026 at 10:43",
+      "first_scraped_at": "2026-12-17T19:00:04.375296+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "shared and private rooms available for Spring semester in friendly rooming house. Prime Southside location! Just 3 blocks to UCB.",
+      "group_id": "128476910881473"
     }
   ]
 }
