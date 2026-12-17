@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T14:06:21.720740",
-  "count": 4387,
+  "updated_at": "2026-12-17T15:06:38.496183",
+  "count": 4390,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139662,6 +139662,103 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "first semester rental for 3 juniors. 3 bedroom preferred.",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2098336990857872",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-02",
+      "move_out_date": null,
+      "budget_min": 3700,
+      "budget_max": 3700,
+      "unit_type_wanted": [
+        "room",
+        "2BR"
+      ],
+      "preferred_neighborhoods": [
+        "Financial District",
+        "Embarcadero"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 25,
+      "bio": "A 25-year-old tech worker relocating from NYC who enjoys working out, exploring restaurants, making espresso, and listening to music. They work long hours and hope to find a clean, respectful, down-to-earth, chill roommate.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2098336990857872",
+      "posted_at": "Thursday 17 December 2026 at 14:45",
+      "first_scraped_at": "2026-12-17T23:00:03.769779+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Roommate 2BR at The Gateway Financial District Embarcadero Immediate or early January Move-In Hey everyone! My name is Jason, and",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2098302014194703",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "North Beach",
+        "Marina",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 24,
+      "bio": "Works in influencer marketing and enjoys going out with friends, coffee walks, and watching the Niners. Clean and respectful of shared spaces, and hopes for friendly, social roommates who also enjoy quiet nights in.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2098302014194703",
+      "posted_at": "Thursday 17 December 2026 at 13:45",
+      "first_scraped_at": "2026-12-17T23:00:03.769779+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "place by Jan 1st Hi everyone! I'm looking for a room in San Francisco starting around January 1st, ideally in",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2098178324207072",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "roommate",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": "new_job",
+      "age": null,
+      "bio": "She recently moved back to the Bay Area for work after college in San Diego. She enjoys trying coffee and matcha spots, concerts, and Lagree.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2098178324207072",
+      "posted_at": "Thursday 17 December 2026 at 10:25",
+      "first_scraped_at": "2026-12-17T23:00:03.769779+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "room/roommate in sf!! \u02da\u029a\u2661\u025e\u02da I\u2019m looking for a roommate, open room, or sublet in the city! I grew up in",
+      "group_id": "242765489748374"
     }
   ]
 }

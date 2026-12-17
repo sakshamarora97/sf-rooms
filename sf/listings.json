@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T14:06:21.720740",
-  "count": 4996,
+  "updated_at": "2026-12-17T15:06:38.496183",
+  "count": 4997,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -166888,6 +166888,38 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "AVAILABLE SPRING 2027! Hi Berkeley parents and students! Still looking for housing? Check out our available rentals! SPRING 2027 ONLY",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "4832911650277170",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Hayes Valley",
+      "area": "San Francisco",
+      "available_from": "2026-12-25",
+      "available_until": "2027-01-09",
+      "unit_config": "1.5B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "hardwood_floors"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4832911650277170",
+      "posted_at": "Thursday 17 December 2026 at 10:29",
+      "first_scraped_at": "2026-12-17T23:00:03.769779+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "bedroom 1 bathroom in Hayes Valley available from 12/25-1/9.... Washer/Dryer, Dishwasher, Hardwood floors in a great central location close to",
+      "group_id": "2176716625896699"
     }
   ]
 }
