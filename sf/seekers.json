@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T06:09:22.551632",
-  "count": 4377,
+  "updated_at": "2026-12-17T07:07:56.439631",
+  "count": 4378,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139336,6 +139336,36 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "in Sunnyvale/Mountain View/Redwood City Hi everyone! I\u2019m Rahul, a recent college graduate relocating to the Bay Area for my new",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1448800613686848",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 22,
+      "bio": "An exchange student from Norway pursuing a semester of a CS master\u2019s. They are tidy and easygoing, and enjoy both socializing with roommates and downtime.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1448800613686848",
+      "posted_at": "Thursday 17 December 2026 at 06:14",
+      "first_scraped_at": "2026-12-17T15:00:04.189974+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for a furnished private room near UC Berkeley for Spring 2027. Budget around $1,300/month. I\u2019m flexible on room size. I\u2019m",
+      "group_id": "558742412692677"
     }
   ]
 }
