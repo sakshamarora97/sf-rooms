@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T21:07:43.919968",
-  "count": 4369,
+  "updated_at": "2026-12-16T22:08:52.500848",
+  "count": 4371,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139085,6 +139085,66 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Furnished Private Room in Berkeley January Move-in Hi everyone! I\u2019m moving to the Bay Area in the first week of",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2097575064267398",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-14",
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 2100,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Oakland",
+        "Berkeley",
+        "San Francisco"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Guy; doesn\u2019t care about gender",
+      "reason": "other",
+      "age": 23,
+      "bio": "A software engineer working in downtown Oakland, he enjoys sports, restaurants, nightlife, and going to the gym. He is extroverted and social while also valuing personal space and cleanliness.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2097575064267398",
+      "posted_at": "Wednesday 16 December 2026 at 21:22",
+      "first_scraped_at": "2026-12-17T06:00:06.350326+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "roommate to rent a 2b/2b together. Around mid March 2027, Oakland/Berkeley/SF near BART, $1500-$2,100 each Hey! I'm Priyatam, 23, a",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2097567094268195",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "He works as a project engineer in an office during the week and enjoys exercising, playing guitar, and spending time with friends and exploring San Francisco.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2097567094268195",
+      "posted_at": "Wednesday 16 December 2026 at 21:11",
+      "first_scraped_at": "2026-12-17T06:00:06.350326+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name is Colton and I'm looking for a room for rent starting early next year. I'd love to joining an",
+      "group_id": "242765489748374"
     }
   ]
 }
