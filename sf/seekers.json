@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T16:09:31.336997",
-  "count": 4365,
+  "updated_at": "2026-12-16T17:08:54.889269",
+  "count": 4367,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -138952,6 +138952,73 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Apartment, ADU, Cottage or Studio for Rent Hi! We are looking for an entire private apartment, ADU, cottage, or studio",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29501734199483854",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Marina",
+        "Cow Hollow",
+        "Presidio",
+        "Russian Hill",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Wants girls to live with; has a dog",
+      "reason": "relocation",
+      "age": 26,
+      "bio": "Recently moved back to San Francisco after graduate school at UT Austin and works hybrid. Enjoys CrossFit, skiing, mountain biking, trying restaurants, and exploring the city.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29501734199483854",
+      "posted_at": "Wednesday 16 December 2026 at 06:52",
+      "first_scraped_at": "2026-12-17T01:00:04.126980+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "is Elisabeth and I recently moved back to SF after going to grad school at UT Austin. I\u2019m 26, work",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29503954702595137",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Oakland",
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": false,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Queer; has a senior cat",
+      "reason": "other",
+      "age": 33,
+      "bio": "They work full-time as a security guard and are highly social, enjoying cooking, writing poetry, and sewing clothes. They are downsizing to save money to return to school.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29503954702595137",
+      "posted_at": "Wednesday 16 December 2026 at 06:52",
+      "first_scraped_at": "2026-12-17T01:00:04.126980+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "queer seeking long-term housing. Must be walkable distance from 19th St, MacArthur, or Ashby BART. Cat and 420 friendly. A",
+      "group_id": "843764532374203"
     }
   ]
 }
