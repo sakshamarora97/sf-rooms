@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T11:07:04.965383",
-  "count": 4383,
+  "updated_at": "2026-12-17T12:07:01.228437",
+  "count": 4384,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139532,6 +139532,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "or 1 bed apartment in SF February-March move-in! Hi everyone! I\u2019m looking for an apartment in San Francisco and would",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1449053936994849",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2400,
+      "unit_type_wanted": [
+        "studio",
+        "1BR",
+        "ADU/in-law unit"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "new_job",
+      "age": null,
+      "bio": "A quiet, clean, non-smoking couple with steady income and strong credit is moving to Berkeley for a role at UC Berkeley.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1449053936994849",
+      "posted_at": "Thursday 17 December 2026 at 12:00",
+      "first_scraped_at": "2026-12-17T20:00:04.263181+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Studio 1BR (Whole Unit) January 2027 Move-In Hi everyone! My wife and I are moving to Berkeley for a role",
+      "group_id": "558742412692677"
     }
   ]
 }

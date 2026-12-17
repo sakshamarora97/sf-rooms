@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T11:07:04.965383",
-  "count": 4991,
+  "updated_at": "2026-12-17T12:07:01.228437",
+  "count": 4992,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -166716,6 +166716,42 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "shared and private rooms available for Spring semester in friendly rooming house. Prime Southside location! Just 3 blocks to UCB.",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1449030413663868",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 920,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-08",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "rooftop",
+        "bike_storage",
+        "wifi",
+        "utilities_included",
+        "security_cameras",
+        "communal_kitchen"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1449030413663868",
+      "posted_at": "Thursday 17 December 2026 at 11:22",
+      "first_scraped_at": "2026-12-17T20:00:04.263181+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Rooms starting at $1630 Shared Rooms starting at $920 GET 1 MONTH FREE ON A 5 MONTH LEASE! Valid 1/8/27\u20135/31/27.",
+      "group_id": "558742412692677"
     }
   ]
 }
