@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-16T22:21:00.143061",
-  "count": 1862,
+  "updated_at": "2026-12-17T06:18:40.111620",
+  "count": 1865,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -58135,6 +58135,100 @@
       "first_scraped_at": "2026-12-17T06:08:57.640148+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "I\u2019m urgently looking to finalize a sublet in NYC! I\u2019m flexible with move-in dates throughout January and looking to stay",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2313435119221282",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room",
+        "lease takeover",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Hell's Kitchen",
+        "Lincoln Square",
+        "Roosevelt Island"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates; prefers roommates in their mid/late 20s",
+      "reason": "new_job",
+      "age": 25,
+      "bio": "Works in corporate in a hybrid role and values long walks, pottery, food, travel, cleanliness, and open communication. She hopes for a friendly roommate relationship and is occasionally away on weekends.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2313435119221282",
+      "posted_at": "Thursday 17 December 2026 at 05:18",
+      "first_scraped_at": "2026-12-17T14:09:29.443977+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "roommates/ lease takeover/ sublet near midtown Hi everyone! I\u2019m Ting, 25, and looking to move closer to midtown for work",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29362542696748537",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-04-01",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29362542696748537",
+      "posted_at": "Thursday 17 December 2026 at 04:46",
+      "first_scraped_at": "2026-12-17T14:09:29.443977+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "to month rental in Edison NJ Hi everyone! I\u2019m looking for short-term accommodation. Location Edison, NJ Move-in January 1, 2027",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29359574957045311",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-25",
+      "move_out_date": "2027-02-28",
+      "budget_min": 1200,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Newport",
+        "Exchange Place"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates; female",
+      "reason": "new_job",
+      "age": null,
+      "bio": "Starting a new job and seeking a temporary stay while finalizing their own place. They describe themselves as neat, chill, easygoing, respectful, and clean.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29359574957045311",
+      "posted_at": "Wednesday 16 December 2026 at 23:22",
+      "first_scraped_at": "2026-12-17T14:09:29.443977+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "looking to sublet a furnished private room (preferably with a private bathroom) around Newport, Grove Street, Exchange area, from December",
       "group_id": "765841576845364"
     }
   ]
