@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-17T11:16:32.957585",
-  "count": 1872,
+  "updated_at": "2026-12-17T12:18:09.763632",
+  "count": 1874,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -58441,6 +58441,74 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "currently living in Astoria and looking for a room or apartment sublet in Astoria, nearby neighborhoods, or Manhattan starting in",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2313741055857355",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "sublet",
+        "lease",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Murray Hill",
+        "West Village",
+        "Greenwich Village",
+        "Midtown",
+        "Kips Bay",
+        "Chelsea"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 27,
+      "bio": "Works in tech at Amazon, mostly in-office. Enjoys fitness, coffee, restaurants, and a friendly but respectful home with personal space.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2313741055857355",
+      "posted_at": "Thursday 17 December 2026 at 10:51",
+      "first_scraped_at": "2026-12-17T20:07:06.301084+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "up to $2.5k Hey everyone. ISO Sublet/Team up for new lease starting Feb-2027 Looking to join an existing lease or",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29366548499681290",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "The Heights",
+        "Journal Square"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Lives with 2 women; prefers a female roommate",
+      "reason": null,
+      "age": null,
+      "bio": "They are friendly, chill, clean, and value a calm, safe home and personal space, with occasional movie or craft nights.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29366548499681290",
+      "posted_at": "Thursday 17 December 2026 at 11:16",
+      "first_scraped_at": "2026-12-17T20:07:06.301084+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "3rd, preferably female, roommate for January 1 (possibly Feb 1) in either Heights or Journal Square neighborhood. 2 women in",
+      "group_id": "765841576845364"
     }
   ]
 }
