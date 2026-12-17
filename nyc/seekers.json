@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-17T09:35:43.990289",
-  "count": 1868,
+  "updated_at": "2026-12-17T10:17:47.849732",
+  "count": 1871,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -58320,6 +58320,95 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "19 and moving to NYC at the start of january Really need to find a place ASAP, ideally for January",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2313684649196329",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1200,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "sublet",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Bed-Stuy",
+        "East Williamsburg"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "He is moving to NYC for audiovisual work in Manhattan and recently earned a Master\u2019s in Audio Production. He produces and engineers music, keeps a tidy home, enjoys being social, and also likes movies, reading, museums, and clubs.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2313684649196329",
+      "posted_at": "Thursday 17 December 2026 at 09:42",
+      "first_scraped_at": "2026-12-17T18:07:05.037294+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "I\u2019m 22 and originally from Tallahassee, Florida. I\u2019m moving from the DC area to NYC for work in early to",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2313678845863576",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-28",
+      "move_out_date": "2027-01-01",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2-bedroom"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2313678845863576",
+      "posted_at": "Thursday 17 December 2026 at 09:34",
+      "first_scraped_at": "2026-12-17T18:07:05.037294+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "looking for a two-bedroom sublet for the holidays, Dec 28 Jan 1. Please DM me if you have something available.",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29365062566496550",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "shared room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; prefers an Indian household",
+      "reason": "new_job",
+      "age": null,
+      "bio": "A working professional starting a job in Englewood Cliff seeks a shared room. They prefer an Indian household but are open to others, and describe themselves as clean, quiet, and a non-smoker.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29365062566496550",
+      "posted_at": "Thursday 17 December 2026 at 08:44",
+      "first_scraped_at": "2026-12-17T18:07:05.037294+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "shared room near Fort Lee Cliffside Park Edgewater, NJ Working professional [male starting a job in Englewood Cliff. Budget: $1,000-$1,200/month",
+      "group_id": "765841576845364"
     }
   ]
 }
