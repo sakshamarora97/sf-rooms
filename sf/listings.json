@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-16T18:10:02.867204",
-  "count": 4971,
+  "updated_at": "2026-12-16T19:09:04.389023",
+  "count": 4972,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -166105,6 +166105,38 @@
       "first_scraped_at": "2026-12-17T01:00:04.126980+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "URGENT SUBLEASE MOVE-IN NOW PRIVATE LARGE BEDROOM IN 2B1B FEMALE ONLY 7-MIN WALK TO UC BERKELEY FULLY FURNISHED MOVE-IN READY",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1448340453732864",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 9600,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-06-01",
+      "available_until": null,
+      "unit_config": "6B2B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "heat",
+        "air_conditioning"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1448340453732864",
+      "posted_at": "Wednesday 16 December 2026 at 19:04",
+      "first_scraped_at": "2026-12-17T03:00:03.864687+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "June 1, 2027 6 Bed 2 Bath Furnished Apartment near UC Berkeley Perfect for a group of 6! A renovated",
       "group_id": "558742412692677"
     }
   ]
