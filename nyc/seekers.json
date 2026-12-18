@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-17T19:22:04.197138",
-  "count": 1881,
+  "updated_at": "2026-12-17T20:44:09.677683",
+  "count": 1882,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -58728,6 +58728,38 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "for accommodation for female shared room or private room Area preference Elizabeth, Linden, Rahway or other from where possible to",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2314066395824821",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "East Village",
+        "Kips Bay",
+        "Gramercy"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "Two friends and college graduates work in tech sales. They are social, enjoy exploring the city, fitness, outdoor activities, and keeping their shared space clean.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2314066395824821",
+      "posted_at": "Thursday 17 December 2026 at 19:13",
+      "first_scraped_at": "2026-12-18T04:09:43.214505+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "apartment 2-2.5k each Hey everyone my roomate matteo and I are looking for an apartment in the east village/kips bay,",
+      "group_id": "149460102285472"
     }
   ]
 }
