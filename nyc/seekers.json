@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-18T11:34:51.343348",
-  "count": 1896,
+  "updated_at": "2026-12-18T12:16:48.513986",
+  "count": 1897,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -59188,6 +59188,44 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "AT LEAST MARCH! Hi! Looking for a sublease or lease takeover until at least March but flexible with longer term.",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2314776485753812",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2800,
+      "unit_type_wanted": [
+        "room",
+        "2BR",
+        "3BR"
+      ],
+      "preferred_neighborhoods": [
+        "Midtown",
+        "Chelsea",
+        "East Village",
+        "Lower East Side",
+        "Williamsburg",
+        "Greenpoint",
+        "Downtown Brooklyn"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; wants to live with social young professionals who appreciate their own space",
+      "reason": "relocation",
+      "age": 26,
+      "bio": "He works in business development, is office-based several days weekly, and travels monthly. He describes himself as easygoing, clean, and respectful, and enjoys sports, live music, movies, and socializing.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2314776485753812",
+      "posted_at": "Friday 18 December 2026 at 10:46",
+      "first_scraped_at": "2026-12-18T20:08:04.424643+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "move-in 3\u201312 months ~$2,800 budget] I'm moving from SF to NYC and looking for a place ASAP. Open to sublet",
+      "group_id": "149460102285472"
     }
   ]
 }
