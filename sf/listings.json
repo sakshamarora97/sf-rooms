@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T13:07:14.076176",
-  "count": 5036,
+  "updated_at": "2026-12-18T14:06:01.235482",
+  "count": 5037,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168135,6 +168135,39 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Rooms starting at $1,480 Shared Rooms starting at $1,070 GET 1 MONTH FREE ON A 5 MONTH LEASE! Valid 1/8/27\u20135/31/27.",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2840409213021549",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1600,
+      "neighborhood": "West Oakland",
+      "area": "East Bay",
+      "available_from": "2027-01-08",
+      "available_until": null,
+      "unit_config": "3B3.5B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "private_bathroom",
+        "in_unit_laundry",
+        "parking",
+        "gated_community"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants female-identifying housemate; lives with 2 females",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2840409213021549",
+      "posted_at": "Friday 18 December 2026 at 13:38",
+      "first_scraped_at": "2026-12-18T22:00:06.299457+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "looking for 1 female-identifying housemate for a private bedroom with its own bathroom in our 3 bed 3.5 bath gated",
+      "group_id": "128476910881473"
     }
   ]
 }

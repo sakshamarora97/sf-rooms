@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T13:07:14.076176",
-  "count": 4409,
+  "updated_at": "2026-12-18T14:06:01.235482",
+  "count": 4410,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -140356,6 +140356,46 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "room starting Jan 1st. I\u2019m a cal grad and work in healthcare. Message me, thanks!",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2099274057430832",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-31",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "SoMa",
+        "Mission Bay",
+        "Rincon Hill",
+        "South Beach",
+        "Dogpatch",
+        "Potrero Hill",
+        "Mission District",
+        "Hayes Valley",
+        "NoPa",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "They work in R&D and describe themselves as easygoing, clean, and respectful of shared space. They play guitar, enjoy cooking at home, and like going out on weekends.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2099274057430832",
+      "posted_at": "Friday 18 December 2026 at 12:15",
+      "first_scraped_at": "2026-12-18T22:00:06.299457+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "or room in SF, $2500, Jan 2027 Hi all! I'm relocating to San Francisco at the end of January 2027",
+      "group_id": "242765489748374"
     }
   ]
 }
