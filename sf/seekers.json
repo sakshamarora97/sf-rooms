@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T18:07:32.705407",
-  "count": 4391,
+  "updated_at": "2026-12-17T19:08:38.309105",
+  "count": 4392,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139787,6 +139787,41 @@
       "first_scraped_at": "2026-12-18T01:00:04.442386+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for January Move-In!** Hey! My name's Justin (25M) and I'm moving to SF in January for a tech job at",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2098480190843552",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "2B",
+        "3B",
+        "4B"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Hayes Valley",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 25,
+      "bio": "He works as a mostly remote tech consultant with an office in the city. He keeps shared spaces clean, enjoys cooking, and is active outdoors and socially.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2098480190843552",
+      "posted_at": "Thursday 17 December 2026 at 18:29",
+      "first_scraped_at": "2026-12-18T03:00:06.000754+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Neal (25M) looking for a room in SF starting in January or even late December. Budget: around 2,000 to 2,300",
       "group_id": "242765489748374"
     }
   ]
