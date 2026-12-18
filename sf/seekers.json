@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T20:09:37.884283",
-  "count": 4394,
+  "updated_at": "2026-12-17T21:08:39.940500",
+  "count": 4396,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139886,6 +139886,70 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "seeking January housing near BART/Caltrain Hello! My name is Disha and I\u2019m a Bay Area native returning home after some",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4833375920230743",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a dog",
+      "reason": "other",
+      "age": 53,
+      "bio": "An artist and writer who does not drink or smoke, and enjoys dancing while working on art and writing projects. They are going to Sundance with an experimental film project.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4833375920230743",
+      "posted_at": "Thursday 17 December 2026 at 20:24",
+      "first_scraped_at": "2026-12-18T05:00:05.766346+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Sir Wilburforce and I are looking to rent a spot with a few others to make a nice home here",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2098505047507733",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2200,
+      "budget_max": 2400,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "North Beach",
+        "Nob Hill",
+        "Russian Hill",
+        "Marina",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants anyone, preferably around their age",
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He recently started a new accounting job and describes himself as clean, respectful, and easygoing. He enjoys fitness, socializing, exploring, movies, cooking, and games.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2098505047507733",
+      "posted_at": "Thursday 17 December 2026 at 19:06",
+      "first_scraped_at": "2026-12-18T05:00:05.766346+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for early January! Hello! My name is Camilo, and I just got a new job in SF, and I'm hoping",
+      "group_id": "242765489748374"
     }
   ]
 }
