@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T06:09:02.927434",
-  "count": 5025,
+  "updated_at": "2026-12-18T07:09:28.413369",
+  "count": 5027,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -167788,6 +167788,68 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "in West Berkeley Private Front Yard Parking Water Included Near BART UCB Bus Monthly Rent: $3,595/month (Water, Trash Dedicated Driveway",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4833549406880061",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 3900,
+      "neighborhood": "Potrero Hill",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-02-28",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4833549406880061",
+      "posted_at": "Friday 18 December 2026 at 00:05",
+      "first_scraped_at": "2026-12-18T15:00:05.421525+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Design District/Potrero Hill $3,900/mo utilities Jan 1, 2027 Feb 28, 2027 (end date flexible).",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29534356346221639",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 850,
+      "neighborhood": "East Cut",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "wifi",
+        "air_conditioning",
+        "refrigerator",
+        "parking",
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Wants a single person; straight, gay, female or male all welcome; pets OK",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29534356346221639",
+      "posted_at": "Friday 18 December 2026 at 06:57",
+      "first_scraped_at": "2026-12-18T15:00:05.421525+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "one bedroom in my TWO bedroom apartment THE SPACE: The room is for a single person It has a computer",
+      "group_id": "843764532374203"
     }
   ]
 }
