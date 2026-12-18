@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T08:08:42.889046",
-  "count": 5027,
+  "updated_at": "2026-12-18T09:08:32.079625",
+  "count": 5029,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -167850,6 +167850,76 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "one bedroom in my TWO bedroom apartment THE SPACE: The room is for a single person It has a computer",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "1449845543582355",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1400,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4-bedroom",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "air_conditioning",
+        "heating",
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1449845543582355",
+      "posted_at": "Friday 18 December 2026 at 08:11",
+      "first_scraped_at": "2026-12-18T17:00:06.721263+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "ROOMS NEAR UC BERKELEY FROM $1,400/MO STEPS FROM CAMPUS TELEGRAPH Hi! We have two private bedrooms available in a fully",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1448222263744683",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2000,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-31",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "yoga_room",
+        "work_lounges",
+        "office_rooms",
+        "coffee",
+        "pool_table",
+        "ping_pong",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1448222263744683",
+      "posted_at": "Thursday 17 December 2026 at 21:25",
+      "first_scraped_at": "2026-12-18T17:00:06.721263+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "from Jan July Furnished 2 bed 2 bath, 1,172 sq ft 30 min commute to SF (J bus to Salesforce",
+      "group_id": "558742412692677"
     }
   ]
 }
