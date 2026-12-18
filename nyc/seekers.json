@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-18T09:42:58.234602",
-  "count": 1890,
+  "updated_at": "2026-12-18T10:16:04.570049",
+  "count": 1893,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -59001,6 +59001,97 @@
       "first_scraped_at": "2026-12-18T17:08:38.196957+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "roommate in Queens or Brooklyn Hi everyone! I'm Charlie, a fun, easygoing 27-year-old guy who works in IT. I'm looking",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2980218815677716",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "sublease"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They are vegetarian and are fine with non-vegetarian spaces.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2980218815677716",
+      "posted_at": "Friday 18 December 2026 at 09:17",
+      "first_scraped_at": "2026-12-18T18:07:09.311873+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "sublease until at least March. Comment if you have anything! I am vegetarian if it makes a difference but am",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2980180015681596",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": "2027-02-18",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Newport",
+        "Journal Square",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": true,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Posting on behalf of a friend who is looking for a furnished studio or one-bedroom for two months.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2980180015681596",
+      "posted_at": "Friday 18 December 2026 at 08:35",
+      "first_scraped_at": "2026-12-18T18:07:09.311873+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "friend: We are looking for a furnished studio /1bed for 2 months in Newport, Grove Street, Hoboken, Journal Square area.",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2314708079093986",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "1-bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "relocation",
+      "age": null,
+      "bio": "They both work full-time from home, pay rent on time, and like to keep their home clean.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2314708079093986",
+      "posted_at": "Friday 18 December 2026 at 09:19",
+      "first_scraped_at": "2026-12-18T18:07:09.311873+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "boyfriend and I are planning to move to Brooklyn in February 2027 and we're on the hunt for a 1-bedroom.",
       "group_id": "149460102285472"
     }
   ]
