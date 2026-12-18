@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T10:07:02.287442",
-  "count": 5029,
+  "updated_at": "2026-12-18T11:08:02.564770",
+  "count": 5031,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -167920,6 +167920,66 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "from Jan July Furnished 2 bed 2 bath, 1,172 sq ft 30 min commute to SF (J bus to Salesforce",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29539727212351219",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1600,
+      "neighborhood": "Chinatown",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29539727212351219",
+      "posted_at": "Friday 18 December 2026 at 10:52",
+      "first_scraped_at": "2026-12-18T19:00:03.471352+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "bedroom with vaulted ceilings In Oakland Chinatown bedroom available in a brand newly renovated 3 bedroom, 2 bath home on",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29540110588979548",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 4000,
+      "neighborhood": "South Beach",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-09-10",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29540110588979548",
+      "posted_at": "Friday 18 December 2026 at 10:51",
+      "first_scraped_at": "2026-12-18T19:00:03.471352+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "looking for someone to takeover my lease for my 1b1b apartment near the metreon. Details: Type: 1 bed 1 bath,",
+      "group_id": "843764532374203"
     }
   ]
 }
