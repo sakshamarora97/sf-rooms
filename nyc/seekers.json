@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-18T06:19:15.796125",
-  "count": 1885,
+  "updated_at": "2026-12-18T07:18:11.865875",
+  "count": 1886,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -58848,6 +58848,37 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "roommate for lease renewal. All female household. Share the bathroom with 1, long term is preferred. 850 a month.",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2314567912441336",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan",
+        "Brooklyn"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 24,
+      "bio": "He works in law and describes himself as easygoing, friendly, clean, tidy, organized, and respectful of shared spaces. He enjoys socializing and is moving to New York from Ireland.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2314567912441336",
+      "posted_at": "Friday 18 December 2026 at 06:34",
+      "first_scraped_at": "2026-12-18T15:09:33.447806+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "a 24-year-old Irish lad moving to New York and currently looking for a room in Manhattan or Brooklyn. I work",
+      "group_id": "149460102285472"
     }
   ]
 }
