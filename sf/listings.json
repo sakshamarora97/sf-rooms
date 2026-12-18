@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T12:07:59.437818",
-  "count": 5034,
+  "updated_at": "2026-12-18T13:07:14.076176",
+  "count": 5036,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168070,6 +168070,70 @@
       "first_scraped_at": "2026-12-18T20:00:06.317985+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "for someone (preferably female) to move into a private bedroom (spacious w closet) ASAP available January 1st. It\u2019s a 3",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1450044106895832",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1275,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-06-01",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 25,
+      "amenities": [
+        "in_unit_laundry",
+        "wifi",
+        "cleaning"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Haste House",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Open to all genders",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450044106895832",
+      "posted_at": "Friday 18 December 2026 at 13:01",
+      "first_scraped_at": "2026-12-18T21:00:06.507652+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "\ud835\udddb\ud835\uddfc\ud835\ude02\ud835\ude00\ud835\uddf6\ud835\uddfb\ud835\uddf4 \ud835\udde6\ud835\ude02\ud835\uddef\ud835\uddf9\ud835\uddf2\ud835\uddee\ud835\ude00\ud835\uddf2 \ud835\uddd4\ud835\ude03\ud835\uddee\ud835\uddf6\ud835\uddf9\ud835\uddee\ud835\uddef\ud835\uddf9\ud835\uddf2 \ud835\udddd\ud835\uddee\ud835\uddfb\ud835\ude02\ud835\uddee\ud835\uddff\ud835\ude06 \ud835\udfed \ud835\udddd\ud835\ude02\ud835\uddfb\ud835\uddf2 \ud835\udfed, \ud835\udfee\ud835\udfec\ud835\udfee\ud835\udff3 I'm leaving because I'm graduating and moving to SF. Open to all",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1450027916897451",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1070,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "on_site_laundry",
+        "keyless_entry",
+        "controlled_access"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450027916897451",
+      "posted_at": "Friday 18 December 2026 at 12:32",
+      "first_scraped_at": "2026-12-18T21:00:06.507652+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Rooms starting at $1,480 Shared Rooms starting at $1,070 GET 1 MONTH FREE ON A 5 MONTH LEASE! Valid 1/8/27\u20135/31/27.",
       "group_id": "558742412692677"
     }
   ]

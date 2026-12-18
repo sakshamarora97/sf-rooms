@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T12:07:59.437818",
-  "count": 4406,
+  "updated_at": "2026-12-18T13:07:14.076176",
+  "count": 4409,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -140266,6 +140266,96 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Room Sublease January 2027 Hey everyone! I\u2019m Yashica, I work in tech in SF, and I\u2019m looking for a private",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4833909663510702",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 25,
+      "bio": "She is originally from France and is moving to San Francisco to join an AI startup.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4833909663510702",
+      "posted_at": "Friday 18 December 2026 at 06:29",
+      "first_scraped_at": "2026-12-18T21:00:06.507652+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "PRIVATE ROOM IN SF JANUARY 2027 Hi everyone! I'm Elsa, 25, originally from France. After spending the past few months",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2099265754098329",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2600,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Bernal Heights",
+        "Mission District",
+        "Noe Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "She recently graduated with a master's degree and is moving for a new job. She keeps her space clean and enjoys restaurants, coffee, and hosting dinner or movie nights.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2099265754098329",
+      "posted_at": "Friday 18 December 2026 at 12:01",
+      "first_scraped_at": "2026-12-18T21:00:06.507652+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in January Looking for Housing Roommate(s) Hi! I'm Riya, moving to SF in january for a new job after recently",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1450029986897244",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They are a Cal graduate who works in healthcare.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450029986897244",
+      "posted_at": "Friday 18 December 2026 at 12:35",
+      "first_scraped_at": "2026-12-18T21:00:06.507652+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "room starting Jan 1st. I\u2019m a cal grad and work in healthcare. Message me, thanks!",
+      "group_id": "558742412692677"
     }
   ]
 }
