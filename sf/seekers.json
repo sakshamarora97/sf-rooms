@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-17T19:08:38.309105",
-  "count": 4392,
+  "updated_at": "2026-12-17T20:09:37.884283",
+  "count": 4394,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -139823,6 +139823,69 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Neal (25M) looking for a room in SF starting in January or even late December. Budget: around 2,000 to 2,300",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4833302276904774",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Daly City"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4833302276904774",
+      "posted_at": "Thursday 17 December 2026 at 18:55",
+      "first_scraped_at": "2026-12-18T04:00:03.743934+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "IN DALY CITY (FOR 2 PEOPLE) If you have a room available or know someone who is, please DM me",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4466936530283764",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "1B1B",
+        "ADU"
+      ],
+      "preferred_neighborhoods": [
+        "Fremont",
+        "San Jose"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 32,
+      "bio": "A Bay Area native returning after time away, she is starting a new job based in San Francisco and is open to different housing arrangements.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4466936530283764",
+      "posted_at": "Thursday 17 December 2026 at 20:05",
+      "first_scraped_at": "2026-12-18T04:00:03.743934+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "seeking January housing near BART/Caltrain Hello! My name is Disha and I\u2019m a Bay Area native returning home after some",
+      "group_id": "1511607562483357"
     }
   ]
 }
