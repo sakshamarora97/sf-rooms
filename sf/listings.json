@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T11:08:02.564770",
-  "count": 5031,
+  "updated_at": "2026-12-18T12:07:59.437818",
+  "count": 5034,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -167980,6 +167980,97 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "looking for someone to takeover my lease for my 1b1b apartment near the metreon. Details: Type: 1 bed 1 bath,",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2840340286361775",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 2190,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2840340286361775",
+      "posted_at": "Friday 18 December 2026 at 11:57",
+      "first_scraped_at": "2026-12-18T20:00:06.317985+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "Bedroom Apartment (1 bedroom 1 living room 1 bathroom) Prime UC Berkeley, Downtown Berkeley, Gourmet Ghetto Location (Northside) **Room Apartment",
+      "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1450007816899461",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1200,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "house",
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": 5,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants female roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450007816899461",
+      "posted_at": "Friday 18 December 2026 at 11:58",
+      "first_scraped_at": "2026-12-18T20:00:06.317985+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "ROOMY DOUBLE PARKING SPOT AT HOUSE for spring semester in an adorable house on 2618 Hillegass Avenue! Looking for a",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1449989446901298",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1150,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Prefers a female roommate; lives with one female and one male roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1449989446901298",
+      "posted_at": "Friday 18 December 2026 at 11:33",
+      "first_scraped_at": "2026-12-18T20:00:06.317985+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for someone (preferably female) to move into a private bedroom (spacious w closet) ASAP available January 1st. It\u2019s a 3",
+      "group_id": "558742412692677"
     }
   ]
 }
