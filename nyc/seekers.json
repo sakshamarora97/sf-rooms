@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-17T17:19:16.900443",
-  "count": 1877,
+  "updated_at": "2026-12-17T18:26:30.857497",
+  "count": 1879,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -58604,6 +58604,67 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "lease takeover new lease for Feb 1 Hi! I'm looking for a 2 bed lease starting February 1, 2027 open",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29369631129373027",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-31",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "room",
+        "2-bedroom",
+        "3-bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 25,
+      "bio": "They are a working professional who enjoys traveling, trying new restaurants, and exploring new places. They describe themselves as clean and respectful and hope to become friends with roommates.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29369631129373027",
+      "posted_at": "Thursday 17 December 2026 at 17:27",
+      "first_scraped_at": "2026-12-18T02:07:37.668166+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "planning on relocating to Jersey City around the end of January or beginning of February and am looking for a",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1048099024327440",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-05-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 4000,
+      "unit_type_wanted": [
+        "1B1B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a pet-friendly place",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1048099024327440",
+      "posted_at": "Thursday 17 December 2026 at 17:55",
+      "first_scraped_at": "2026-12-18T02:07:37.668166+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "bedroom for May or June 2027** Hi everyone! I\u2019m looking for a pet-friendly 1\u20132 bedroom starting in May or June",
+      "group_id": "312692887868061"
     }
   ]
 }
