@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-18T14:15:44.212938",
-  "count": 1899,
+  "updated_at": "2026-12-18T15:15:30.464187",
+  "count": 1901,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -59285,6 +59285,71 @@
       "first_scraped_at": "2026-12-18T22:06:06.440337+00:00",
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Private Room in Queens, NY I\u2019m looking for a private room in Briarwood, Kew Gardens, or Forest Hills, preferably within",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2314880502410077",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Ridgewood",
+        "Bed-Stuy",
+        "East Williamsburg"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Female; has a cat",
+      "reason": null,
+      "age": 24,
+      "bio": "She works in marketing, with a hybrid in-office and work-from-home schedule. She enjoys yoga, walks, movies, and thrifting, and is social but does not tend to host much.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2314880502410077",
+      "posted_at": "Friday 18 December 2026 at 13:20",
+      "first_scraped_at": "2026-12-18T23:05:22.399810+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Feb! Hi! I\u2019m looking for 1\u20132 people to apartment hunt with for a February 1st move-in! I\u2019ve been living in",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1048933687577307",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 8500,
+      "unit_type_wanted": [
+        "3B2B",
+        "loft"
+      ],
+      "preferred_neighborhoods": [
+        "SoHo",
+        "NoHo"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female",
+      "reason": null,
+      "age": 49,
+      "bio": "She is a 49-year-old female corporate worker who loves life.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1048933687577307",
+      "posted_at": "Friday 18 December 2026 at 14:10",
+      "first_scraped_at": "2026-12-18T23:05:22.399810+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "for 2 likeminded mature individuals to find and share a fabulous 3 bed 2-3 bed loft in Soho Noho area",
       "group_id": "312692887868061"
     }
   ]
