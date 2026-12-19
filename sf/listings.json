@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T11:05:58.366397",
-  "count": 5060,
+  "updated_at": "2026-12-19T12:05:29.747105",
+  "count": 5062,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168916,6 +168916,67 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "looking for a person for a single room in an apartment, near to Unit 2 dorm (Next to CrossRoads). Available",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1450965850136991",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1425,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "backyard"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants a girl; lives with 2 girls",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450965850136991",
+      "posted_at": "Saturday 19 December 2026 at 11:58",
+      "first_scraped_at": "2026-12-19T20:00:04.965458+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "girl to take over my bedroom starting in JANUARY 2027 in a super spacious 3 bed 1 bath house at",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1450862306814012",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 900,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "wifi"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants a male roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450862306814012",
+      "posted_at": "Saturday 19 December 2026 at 09:18",
+      "first_scraped_at": "2026-12-19T20:00:04.965458+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "DOUBLE ROOM space for 1 male $900 all utilities wifi included Fully furnished and renovated unit Call or text Lisa",
+      "group_id": "558742412692677"
     }
   ]
 }
