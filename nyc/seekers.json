@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-18T22:18:10.979765",
-  "count": 1906,
+  "updated_at": "2026-12-19T06:14:05.539066",
+  "count": 1908,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -59517,6 +59517,65 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "wanted Hi everyone! I\u2019m looking for a studio or 1-bedroom apartment starting sometime after January. I\u2019m also open to a",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2315257589039035",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-27",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "sublet",
+        "lease takeover"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": "relocation",
+      "age": 25,
+      "bio": "Recently relocated from San Diego and works full time in the energy sector and part time as a yoga instructor. She describes herself as clean and courteous and enjoys art, activity, friends, and spending time outdoors.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2315257589039035",
+      "posted_at": "Friday 18 December 2026 at 22:29",
+      "first_scraped_at": "2026-12-19T14:06:25.355055+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "LEASE TAKEOVER Hey, my name\u2019s Ava. I recently relocated to NYC from San Diego! Looking for: Longterm or short term",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1049427947527881",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-03",
+      "move_out_date": "2027-01-22",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "space"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1049427947527881",
+      "posted_at": "Saturday 19 December 2026 at 03:13",
+      "first_scraped_at": "2026-12-19T14:06:25.355055+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "looking for a short term sublet in NYC from January 3rd through January 22nd (about 3 weeks). I\u2019m pretty flexible",
+      "group_id": "312692887868061"
     }
   ]
 }
