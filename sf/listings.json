@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T14:07:00.486112",
-  "count": 5069,
+  "updated_at": "2026-12-19T15:05:48.072540",
+  "count": 5070,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -169198,6 +169198,34 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "2027 Lease Takeover The Kittredge 718 sq ft 1B1B I'm moving and looking for someone to takeover my spacious, private",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2100307790660792",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": "2026-12-21",
+      "available_until": "2026-12-27",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "20Mish community house",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100307790660792",
+      "posted_at": "Saturday 19 December 2026 at 13:07",
+      "first_scraped_at": "2026-12-19T23:00:07.343327+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "leaving town from December 21 to December 27 and I'm looking for someone to sublet my place during that time.",
+      "group_id": "242765489748374"
     }
   ]
 }
