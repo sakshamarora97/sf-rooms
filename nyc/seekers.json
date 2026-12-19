@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T06:14:05.539066",
-  "count": 1908,
+  "updated_at": "2026-12-19T07:14:17.926968",
+  "count": 1909,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -59576,6 +59576,38 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "looking for a short term sublet in NYC from January 3rd through January 22nd (about 3 weeks). I\u2019m pretty flexible",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2315638172334310",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-30",
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Union Square"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 25,
+      "bio": "They are moving to NYC to study acting and describe themselves as clean, organized, and respectful. They enjoy movies, theater, vegetarian food, and good vibes.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2315638172334310",
+      "posted_at": "Saturday 19 December 2026 at 07:00",
+      "first_scraped_at": "2026-12-19T15:06:35.536987+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "arriving in NYC in two weeks and I\u2019m *still* looking for a cozy, comfortable place to call home! A bit",
+      "group_id": "149460102285472"
     }
   ]
 }

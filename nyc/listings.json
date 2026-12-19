@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T06:14:05.539066",
-  "count": 5981,
+  "updated_at": "2026-12-19T07:14:17.926968",
+  "count": 5983,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -199392,6 +199392,65 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "Turtle Bay Separate Kitchen, Elevator Laundry, No Fee South-facing two-bedroom in Turtle Bay. Spacious living room, a separate kitchen with",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2315620925669368",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 800,
+      "neighborhood": "Prospect Lefferts Gardens",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher"
+      ],
+      "utilities_included": true,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Prefers female; lives with a dog; must love dogs",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2315620925669368",
+      "posted_at": "Saturday 19 December 2026 at 06:41",
+      "first_scraped_at": "2026-12-19T15:06:35.536987+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Prospect Park South, Brooklyn, Female preffered Looking for a charming, sunny, and convenient spot in Brooklyn? We have two short-term",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1049568320847177",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 1600,
+      "neighborhood": null,
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1049568320847177",
+      "posted_at": "Saturday 19 December 2026 at 06:14",
+      "first_scraped_at": "2026-12-19T15:06:35.536987+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Bedroom Apartments 912 S 17th St, Newark NJ Featured plan: A1 2 Bedroom 1 Bathroom Base income $1,600/month Contact Us",
+      "group_id": "312692887868061"
     }
   ]
 }
