@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T13:06:28.792669",
-  "count": 5067,
+  "updated_at": "2026-12-19T14:07:00.486112",
+  "count": 5069,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -169136,6 +169136,67 @@
       "first_scraped_at": "2026-12-19T21:00:04.707089+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "SUBLET $1350/Mo CLOSE TO CAMPUS WITH PARKING Single Bedroom, 1350 rent, walking distance to campus!! (dishwasher, storage shed, free in-unit",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2100298323995072",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1200,
+      "neighborhood": "Daly City",
+      "area": "The Peninsula",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 1 roommate; wants female roommate; no pets allowed",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100298323995072",
+      "posted_at": "Saturday 19 December 2026 at 12:50",
+      "first_scraped_at": "2026-12-19T22:00:07.593506+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Available in Daly City January 2027 Move-In! Hi everyone!! My name is Fatima, and I\u2019m looking for one female roommate",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1451006030132973",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3445,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-07",
+      "available_until": "2027-08-14",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "balcony"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "The Kittredge",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451006030132973",
+      "posted_at": "Saturday 19 December 2026 at 13:10",
+      "first_scraped_at": "2026-12-19T22:00:07.593506+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "2027 Lease Takeover The Kittredge 718 sq ft 1B1B I'm moving and looking for someone to takeover my spacious, private",
       "group_id": "558742412692677"
     }
   ]
