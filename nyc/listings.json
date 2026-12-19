@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-18T21:43:38.097443",
-  "count": 5970,
+  "updated_at": "2026-12-18T22:18:10.979765",
+  "count": 5971,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -199043,6 +199043,43 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Available Jersey City Heights Prime Location on Franklin Street Ideal for Male Tenants furnished private bedroom isavailable in a spacious",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1049168820887127",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2255,
+      "neighborhood": "Hell's Kitchen",
+      "area": "Manhattan",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "indoor_basketball_court",
+        "gym",
+        "rooftop",
+        "resident_lounges",
+        "screening_room",
+        "doorman",
+        "building_laundry",
+        "shuttle"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "The Max",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Prefers true bedroom",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1049168820887127",
+      "posted_at": "Friday 18 December 2026 at 20:26",
+      "first_scraped_at": "2026-12-19T06:07:24.366568+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "roommate, Jan 1 move-in! Applying for an apartment at The Max in Hells Kitchen (606 W 57th St)! Looking for",
+      "group_id": "312692887868061"
     }
   ]
 }
