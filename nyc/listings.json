@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T08:14:54.368640",
-  "count": 5988,
+  "updated_at": "2026-12-19T09:14:05.545157",
+  "count": 5990,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -199630,6 +199630,71 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "in the East Village No Fee Sun-filled south-facing 1-bedroom in the East Village, between Avenue C and Avenue D near",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2981390512227213",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 800,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-21",
+      "available_until": "2027-12-31",
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2981390512227213",
+      "posted_at": "Saturday 19 December 2026 at 08:29",
+      "first_scraped_at": "2026-12-19T17:06:37.496395+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "Roommates in Newport I am looking for 2 people to occupy the flex bedroom and the den room in a",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "29389243760745097",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 2100,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "private_bathroom",
+        "walk_in_closet",
+        "balcony",
+        "in_unit_laundry",
+        "gym",
+        "pool"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 girls",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29389243760745097",
+      "posted_at": "Saturday 19 December 2026 at 08:37",
+      "first_scraped_at": "2026-12-19T17:06:37.496395+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "takeover! I'm looking for someone to take over my portion of the lease for a 12-month lease starting in January!",
+      "group_id": "765841576845364"
     }
   ]
 }
