@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T18:07:32.502525",
-  "count": 5043,
+  "updated_at": "2026-12-18T19:07:41.234764",
+  "count": 5045,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168371,6 +168371,66 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "for female from January 15 2027. Females Only apartment and looking for a female to fill the spot. Location: 101",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2099476940743877",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 3500,
+      "neighborhood": "NoPa",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2099476940743877",
+      "posted_at": "Friday 18 December 2026 at 17:38",
+      "first_scraped_at": "2026-12-19T03:00:05.613717+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "a spacious Victorian mansion in NoPa, San Francisco. This is probably the most beautiful place I have ever lived in!",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1450228390210737",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Elmwood",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with one housemate; no pets",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450228390210737",
+      "posted_at": "Friday 18 December 2026 at 18:05",
+      "first_scraped_at": "2026-12-19T03:00:05.613717+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Shared Room in Elmwood, 10 min walk to Cal $1,250/per person ALL utilities Wi-Fi included We have one furnished shared",
+      "group_id": "558742412692677"
     }
   ]
 }
