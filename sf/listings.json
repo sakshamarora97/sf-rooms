@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T07:06:30.790805",
-  "count": 5057,
+  "updated_at": "2026-12-19T08:06:03.353410",
+  "count": 5058,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168824,6 +168824,37 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Bathroom Available in 3-Bedroom Apartment A spacious private master bedroom with an attached bathroom is available for rent in a",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2100002510691320",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2807,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "air_conditioning"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "The George",
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Lives with one roommate; wants a girl; clean and friendly",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100002510691320",
+      "posted_at": "Saturday 19 December 2026 at 06:06",
+      "first_scraped_at": "2026-12-19T16:00:04.443385+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in SF] Hi everyone! I'm Esha! Sadly, my roommate is moving out, so I'm looking for someone to join my",
+      "group_id": "242765489748374"
     }
   ]
 }

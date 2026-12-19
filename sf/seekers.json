@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T07:06:30.790805",
-  "count": 4418,
+  "updated_at": "2026-12-19T08:06:03.353410",
+  "count": 4420,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -140649,6 +140649,73 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Private Room in the Bay Area January 2027 Hey everyone! I'm relocating to the Bay Area to start a new",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2100072367351001",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-08",
+      "move_out_date": "2027-05-07",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo",
+        "Redwood City",
+        "San Carlos",
+        "Belmont",
+        "Burlingame",
+        "Foster City"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "A young professional working full-time in the area, described as clean, respectful, easygoing, and mostly focused on work during the week.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100072367351001",
+      "posted_at": "Saturday 19 December 2026 at 07:28",
+      "first_scraped_at": "2026-12-19T16:00:04.443385+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking for a sublease or private room with an easy commute to San Mateo (San Mateo, Redwood City, San Carlos,",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2099552584069646",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2250,
+      "budget_max": 2250,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Marina"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 24,
+      "bio": "The seeker owns an event venue and works and travels frequently. They enjoy workouts, coffee walks, rugby, restaurants, and hosting dinner parties, and are sober and social.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2099552584069646",
+      "posted_at": "Friday 18 December 2026 at 19:25",
+      "first_scraped_at": "2026-12-19T16:00:04.443385+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "roommate in the Marina January $2,250/month each Hi everyone!! I\u2019m Nikita, I\u2019m 24, and I\u2019m looking for someone to share",
+      "group_id": "242765489748374"
     }
   ]
 }
