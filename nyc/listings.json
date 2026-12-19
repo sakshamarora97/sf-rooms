@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T11:13:47.825047",
-  "count": 5999,
+  "updated_at": "2026-12-19T12:13:17.833485",
+  "count": 6000,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -199983,6 +199983,36 @@
       "first_scraped_at": "2026-12-19T19:06:03.414564+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "Jersey City, NJ Looking for someone starting january or immediate move in available. Location: Jersey City, NJ Rent: 600 each",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29390353140634159",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-19",
+      "available_until": "2027-01-15",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29390353140634159",
+      "posted_at": "Saturday 19 December 2026 at 10:46",
+      "first_scraped_at": "2026-12-19T20:05:34.734843+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "19,Dec 2026 to 15th January 2027 Utility Details: Water and Heating covered Area: walking journal square and near Indian square",
       "group_id": "765841576845364"
     }
   ]
