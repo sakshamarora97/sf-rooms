@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T09:06:32.422942",
-  "count": 5058,
+  "updated_at": "2026-12-19T10:06:11.111525",
+  "count": 5060,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168855,6 +168855,67 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "in SF] Hi everyone! I'm Esha! Sadly, my roommate is moving out, so I'm looking for someone to join my",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4835395226695479",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2500,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "private_bathroom",
+        "coin_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 roommates; no pets",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4835395226695479",
+      "posted_at": "Saturday 19 December 2026 at 09:28",
+      "first_scraped_at": "2026-12-19T18:00:05.470034+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "posting for a friend! Master bedroom available Jan 1 in Mission Dolores $2,500/mo My roommate and I just signed a",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2841335686262235",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_building_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2841335686262235",
+      "posted_at": "Saturday 19 December 2026 at 09:09",
+      "first_scraped_at": "2026-12-19T18:00:05.470034+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "looking for a person for a single room in an apartment, near to Unit 2 dorm (Next to CrossRoads). Available",
+      "group_id": "128476910881473"
     }
   ]
 }
