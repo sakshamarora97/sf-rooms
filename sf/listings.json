@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-18T15:05:17.325461",
-  "count": 5037,
+  "updated_at": "2026-12-18T16:06:33.970389",
+  "count": 5039,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -168168,6 +168168,66 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "looking for 1 female-identifying housemate for a private bedroom with its own bathroom in our 3 bed 3.5 bath gated",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1450148643552045",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1200,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 9,
+      "amenities": [
+        "in_unit_laundry",
+        "bike_rack",
+        "dishwasher"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "ArcHouse",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450148643552045",
+      "posted_at": "Friday 18 December 2026 at 15:48",
+      "first_scraped_at": "2026-12-19T00:00:07.399963+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "have rooms available in our North Berkeley community and are looking for a new housemate to move in around January",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1450140436886199",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2100,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": "The Addison",
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Wants a female roommate; no pets allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1450140436886199",
+      "posted_at": "Friday 18 December 2026 at 15:33",
+      "first_scraped_at": "2026-12-19T00:00:07.399963+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a private room available for the spring semester and am looking for a female roommate who is clean, quiet, and",
+      "group_id": "558742412692677"
     }
   ]
 }
