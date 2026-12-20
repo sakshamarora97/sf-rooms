@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-20T07:13:31.303732",
-  "count": 1935,
+  "updated_at": "2026-12-20T08:14:02.065054",
+  "count": 1937,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -60455,6 +60455,69 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "name is Joshua ,27, horticulturalist. I am looking to sublet an apartment from Jan-April with my cat Titos. Looking for",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2316675298897264",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1400,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "Greenpoint"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Queer male; prefers laundry in unit or building; loves dogs",
+      "reason": null,
+      "age": 26,
+      "bio": "A queer 26-year-old male looking for a room and is comfortable with two or three roommates. Prefers laundry in unit or in the building.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2316675298897264",
+      "posted_at": "Sunday 20 December 2026 at 07:16",
+      "first_scraped_at": "2026-12-20T16:07:37.518707+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "a queer 26-year-old male looking to fill a room in Williamsburg near Bedford Ave or Lorimer St by Jan 1st.",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29399685109700962",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-30",
+      "move_out_date": "2027-01-02",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Newport",
+        "Brooklyn"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 5,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "A group of five is looking for a clean, respectful short-term apartment stay.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29399685109700962",
+      "posted_at": "Sunday 20 December 2026 at 07:37",
+      "first_scraped_at": "2026-12-20T16:07:37.518707+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "a 2 bed 2 bath apartment from Dec 30 to Jan 2. Jersey City (Grove Street, Newport), NYC, or Brooklyn",
+      "group_id": "765841576845364"
     }
   ]
 }
