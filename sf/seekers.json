@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T06:06:01.792636",
-  "count": 4429,
+  "updated_at": "2026-12-20T07:07:16.138360",
+  "count": 4431,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141013,6 +141013,63 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "25. I work in supply chain in Palo Alto and recently moved from Seattle. I'm looking for a female roommate",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29554347807555826",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": null,
+      "age": null,
+      "bio": "They are a quiet, clean couple, and one enjoys cooking; they need a real kitchen.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29554347807555826",
+      "posted_at": "Sunday 20 December 2026 at 06:07",
+      "first_scraped_at": "2026-12-20T15:00:07.201194+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "bella and i are looking for a room or apartment in sf, move in jan/feb. budget up to $3k/month all",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29552583391065601",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; prefers roommates of any gender",
+      "reason": "internship",
+      "age": 21,
+      "bio": "Moving to San Francisco for an internship. Is open to roommates of any gender.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29552583391065601",
+      "posted_at": "Sunday 20 December 2026 at 06:07",
+      "first_scraped_at": "2026-12-20T15:00:07.201194+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "21M moving to SF for a few months due to an internship offer I accepted. Timeline I would stay is",
+      "group_id": "843764532374203"
     }
   ]
 }
