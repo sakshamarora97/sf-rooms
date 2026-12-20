@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T16:31:51.904516",
-  "count": 6017,
+  "updated_at": "2026-12-19T17:14:33.578832",
+  "count": 6018,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -200560,6 +200560,38 @@
       "first_scraped_at": "2026-12-20T00:22:29.548704+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "Iselin, New Jersey Accommodation available for 1 or 2 people in a 2-bedroom apartment in Iselin, NJ. Location: Iselin, New",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29393077163695090",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": 1000,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-02-01",
+      "available_until": "2027-04-30",
+      "unit_config": "1B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "rooftop"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Peachtree Suites",
+      "gender_restriction": "male_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants a Gujarati male",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29393077163695090",
+      "posted_at": "Saturday 19 December 2026 at 17:01",
+      "first_scraped_at": "2026-12-20T01:06:07.105191+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "FOR RENT** 2 Min Walk From Journal Square Path Station Looking for a gujarati male Address Peachtree Suites, 76 Cottage",
       "group_id": "765841576845364"
     }
   ]
