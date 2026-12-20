@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T21:15:31.793699",
-  "count": 6022,
+  "updated_at": "2026-12-19T22:16:34.037285",
+  "count": 6023,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -200733,6 +200733,40 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "1st Move in* Permanent accommodation is available- 3 Bedroom, 1.5 bath, minimum 6 months lease, private backyard, free car parking,",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2982039268829004",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 800,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-27",
+      "available_until": "2027-01-24",
+      "unit_config": "4B1.5B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "wifi",
+        "walk_in_closet",
+        "backyard",
+        "central_heating"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2982039268829004",
+      "posted_at": "Saturday 19 December 2026 at 21:12",
+      "first_scraped_at": "2026-12-20T06:06:48.195650+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "Room! 1 Private Room available in a 4-bed, 1.5-bath apartment located on Hopkins Ave, Jersey City, NJ. Sublease Period: December",
+      "group_id": "1138638939835722"
     }
   ]
 }
