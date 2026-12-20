@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T10:07:39.217027",
-  "count": 4433,
+  "updated_at": "2026-12-20T11:07:07.607222",
+  "count": 4434,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141132,6 +141132,43 @@
       "first_scraped_at": "2026-12-20T16:00:06.891119+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Ray, and I\u2019m looking for a room in San Francisco or a roommate who\u2019d be down to find a great",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2101068417251396",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-31",
+      "budget_min": 2500,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "2B",
+        "3B"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Hayes Valley",
+        "Noe Valley",
+        "Castro",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": 24,
+      "bio": "A PhD student and visiting researcher in San Francisco from January to May. He is clean, respectful, social, and easygoing, and enjoys running, traveling, and exploring new places.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2101068417251396",
+      "posted_at": "Sunday 20 December 2026 at 07:36",
+      "first_scraped_at": "2026-12-20T19:00:04.448632+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Adhi (24M), a PhD student at the University of Oxford (originally also from the UK!) and I\u2019ll be a visiting",
       "group_id": "242765489748374"
     }
   ]

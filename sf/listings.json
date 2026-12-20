@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T10:07:39.217027",
-  "count": 5095,
+  "updated_at": "2026-12-20T11:07:07.607222",
+  "count": 5096,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -170030,6 +170030,37 @@
       "first_scraped_at": "2026-12-20T18:00:03.513174+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "in a 4B3B House in 92129 (near Poway) Available today, flexible lease but minimum 6 months; smoke and pet free.",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1451375120096064",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 4270,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "security_guards",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Standard Berkeley",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451375120096064",
+      "posted_at": "Saturday 19 December 2026 at 23:36",
+      "first_scraped_at": "2026-12-20T19:00:04.448632+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "December January ($4,270) for Lease Takeover at Standard Berkeley (right next to the campus). Available Now. Fully Furnished Rent (1Bd",
       "group_id": "558742412692677"
     }
   ]
