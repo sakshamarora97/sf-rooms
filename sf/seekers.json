@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T19:06:00.289203",
-  "count": 4426,
+  "updated_at": "2026-12-19T20:06:40.694748",
+  "count": 4427,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -140917,6 +140917,35 @@
       "first_scraped_at": "2026-12-20T03:00:04.669982+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "of a friend. She's moving to Berkeley and needs a place to stay from the 22nd of Dec to the",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1451216786778564",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451216786778564",
+      "posted_at": "Saturday 19 December 2026 at 19:22",
+      "first_scraped_at": "2026-12-20T04:00:04.974619+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "private studio 1 bedroom Looking for a fully furnished studio or 1 bedroom (no roommates), preferably with an in unit",
       "group_id": "558742412692677"
     }
   ]
