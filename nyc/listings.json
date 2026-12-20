@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T22:16:34.037285",
-  "count": 6023,
+  "updated_at": "2026-12-20T06:12:41.699466",
+  "count": 6025,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -200767,6 +200767,69 @@
       "source_group": "Newport Jersey City 07310",
       "search_snippet": "Room! 1 Private Room available in a 4-bed, 1.5-bath apartment located on Hopkins Ave, Jersey City, NJ. Sublease Period: December",
       "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2316259312272196",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1575,
+      "neighborhood": "Woodside",
+      "area": "Queens",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "hardwood_floors",
+        "live_in_super"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2316259312272196",
+      "posted_at": "Saturday 19 December 2026 at 22:11",
+      "first_scraped_at": "2026-12-20T14:06:07.639082+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "is Mike! I\u2019m looking to split a brand new 2-bedroom apartment located in Woodside, Queens! (link at the bottom) The",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2316253972272730",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Hamilton Heights",
+      "area": "Manhattan",
+      "available_from": "2026-12-21",
+      "available_until": "2027-01-08",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "air_conditioning",
+        "projector",
+        "wifi"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2316253972272730",
+      "posted_at": "Saturday 19 December 2026 at 22:04",
+      "first_scraped_at": "2026-12-20T14:06:07.639082+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Hamilton Heights, Manhattan December 21 January 8 I\u2019m subletting my entire furnished studio apartment in Hamilton Heights, Manhattan. 3 blocks",
+      "group_id": "149460102285472"
     }
   ]
 }
