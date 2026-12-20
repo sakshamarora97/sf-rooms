@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T17:06:02.311101",
-  "count": 5074,
+  "updated_at": "2026-12-19T18:06:47.382283",
+  "count": 5075,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -169357,6 +169357,36 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Primary bedroom w/ en-suite bathroom in Buena Vista Duboce Lower Haight, available Jan 4 I'm looking for a roommate for",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1451140756786167",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Elmwood",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451140756786167",
+      "posted_at": "Saturday 19 December 2026 at 17:23",
+      "first_scraped_at": "2026-12-20T02:00:05.112834+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "rent. furnished shared room in Elmwood, 10 min walk to Cal $1,250/person, ALL utilities Wi-Fi included Hey everyone! I live",
+      "group_id": "558742412692677"
     }
   ]
 }
