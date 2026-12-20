@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T20:06:40.694748",
-  "count": 4427,
+  "updated_at": "2026-12-19T21:06:36.392098",
+  "count": 4428,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -140947,6 +140947,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "private studio 1 bedroom Looking for a fully furnished studio or 1 bedroom (no roommates), preferably with an in unit",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4835918503309818",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 30,
+      "bio": "They work in tax consulting and describe themselves as responsible, clean, respectful, and easygoing. They enjoy going to the gym, playing padel, hiking, and maintaining a healthy lifestyle.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4835918503309818",
+      "posted_at": "Saturday 19 December 2026 at 19:35",
+      "first_scraped_at": "2026-12-20T05:00:05.604061+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Room Studio 1-Bedroom in San Francisco Hi everyone! I\u2019m moving from Mexico to San Francisco in early January and I\u2019m",
+      "group_id": "2176716625896699"
     }
   ]
 }
