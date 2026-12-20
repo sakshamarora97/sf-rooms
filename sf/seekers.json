@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T07:07:16.138360",
-  "count": 4431,
+  "updated_at": "2026-12-20T08:07:32.651583",
+  "count": 4433,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141070,6 +141070,69 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "21M moving to SF for a few months due to an internship offer I accepted. Timeline I would stay is",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2100465157311722",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-06-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": "student",
+      "age": null,
+      "bio": "She is graduating from college this spring and describes herself as clean, responsible, respectful, and sociable. She hopes to build friendships with roommates while respecting personal space.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100465157311722",
+      "posted_at": "Saturday 19 December 2026 at 22:19",
+      "first_scraped_at": "2026-12-20T16:00:06.891119+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking to rent a room in San Francisco starting in June 2027, with a budget of $1,300 a month, including",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2100603933964511",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1600,
+      "budget_max": 2100,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Duboce Triangle",
+        "Lower Haight",
+        "Castro",
+        "Nob Hill",
+        "Cole Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "LGBT friendly",
+      "reason": null,
+      "age": 30,
+      "bio": "They are outgoing, respectful, easygoing, and particularly clean, with an interest in architecture, photography, exploring food spots, reading, going to the gym, friends, and nature. They work in architecture.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100603933964511",
+      "posted_at": "Saturday 19 December 2026 at 21:02",
+      "first_scraped_at": "2026-12-20T16:00:06.891119+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Ray, and I\u2019m looking for a room in San Francisco or a roommate who\u2019d be down to find a great",
+      "group_id": "242765489748374"
     }
   ]
 }
