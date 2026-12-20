@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T11:07:07.607222",
-  "count": 4434,
+  "updated_at": "2026-12-20T12:07:11.543318",
+  "count": 4435,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141170,6 +141170,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Adhi (24M), a PhD student at the University of Oxford (originally also from the UK!) and I\u2019ll be a visiting",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1451793503387559",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-12",
+      "move_out_date": "2027-05-01",
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "lease takeover",
+        "studio",
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "South Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": "internship",
+      "age": 21,
+      "bio": "He is a math major who describes himself as very clean and quiet. He is completing a research internship.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451793503387559",
+      "posted_at": "Sunday 20 December 2026 at 09:09",
+      "first_scraped_at": "2026-12-20T20:00:06.616382+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "this if anyone wants to reach out: My name is Neil (male, 21, from San Jose, CA). I'm looking for",
+      "group_id": "558742412692677"
     }
   ]
 }
