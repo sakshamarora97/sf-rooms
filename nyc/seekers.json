@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-20T06:12:41.699466",
-  "count": 1934,
+  "updated_at": "2026-12-20T07:13:31.303732",
+  "count": 1935,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -60427,6 +60427,34 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "currently looking for a room to rent in Jersey City, specifically in the Newport/Downtown area, for the beginning of March",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2316617268903067",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-04-30",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": null,
+      "age": 27,
+      "bio": "A horticulturalist looking for an apartment sublet.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2316617268903067",
+      "posted_at": "Sunday 20 December 2026 at 06:21",
+      "first_scraped_at": "2026-12-20T15:07:21.107179+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "name is Joshua ,27, horticulturalist. I am looking to sublet an apartment from Jan-April with my cat Titos. Looking for",
+      "group_id": "149460102285472"
     }
   ]
 }
