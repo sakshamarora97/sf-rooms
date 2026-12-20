@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T14:08:34.941358",
-  "count": 4441,
+  "updated_at": "2026-12-20T15:07:37.584105",
+  "count": 4442,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141406,6 +141406,39 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "short-term sublet in San Francisco! Hi everyone! I'm looking for a furnished studio or short-term sublet in San Francisco from",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1451988950034681",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-08-01",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "apartment",
+        "house",
+        "shared bedroom",
+        "2 single bedrooms"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Couple; has a dog",
+      "reason": "student",
+      "age": null,
+      "bio": "They are a third-year UC Berkeley student looking for housing with their boyfriend.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451988950034681",
+      "posted_at": "Sunday 20 December 2026 at 14:38",
+      "first_scraped_at": "2026-12-20T23:00:06.577963+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "is Trinity and I am a third-year at UC Berkeley looking for housing for Fall 2027! My boyfriend and I",
+      "group_id": "558742412692677"
     }
   ]
 }
