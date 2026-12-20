@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-19T18:15:56.751048",
-  "count": 1928,
+  "updated_at": "2026-12-19T19:16:07.058525",
+  "count": 1929,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -60234,6 +60234,37 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "down for winter move in 12 month lease Looking for a roommate for immediate- February move in. About me: Hey",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29393728260296647",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 2480,
+      "budget_max": 2675,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Newport"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They work remotely, often from cafes or coworking spaces, and enjoy sports, board games, travel, and a social roommate relationship. They have lived in New York for about two years and are originally from Canada.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29393728260296647",
+      "posted_at": "Saturday 19 December 2026 at 18:36",
+      "first_scraped_at": "2026-12-20T03:06:05.617063+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "looking for a roommate to sign a new lease with me on a 2 bed 2 bath at BLVD Collection",
+      "group_id": "765841576845364"
     }
   ]
 }
