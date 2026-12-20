@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T18:06:47.382283",
-  "count": 5075,
+  "updated_at": "2026-12-19T19:06:00.289203",
+  "count": 5077,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -169387,6 +169387,73 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "rent. furnished shared room in Elmwood, 10 min walk to Cal $1,250/person, ALL utilities Wi-Fi included Hey everyone! I live",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4835868066648195",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2285,
+      "neighborhood": "Mission District",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "backyard"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Lives with 2 women; wants a female or femme-identifying roommate; no pets allowed",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4835868066648195",
+      "posted_at": "Saturday 19 December 2026 at 18:32",
+      "first_scraped_at": "2026-12-20T03:00:04.669982+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "roommate for our 3bd/2ba apartment in Mission Dolores! This would be a furnished sublet for about 9 months with a",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2100509117307326",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 3000,
+      "neighborhood": "Dogpatch",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-09-30",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "balcony",
+        "rooftop",
+        "gym",
+        "theater_room",
+        "coworking_space"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "The Landing",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100509117307326",
+      "posted_at": "Saturday 19 December 2026 at 18:46",
+      "first_scraped_at": "2026-12-20T03:00:04.669982+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Dogpatch Potrero Hill, ~$3k/mo all-in, mid-Jan or Feb 1 through Sept 2027 One of us is moving to NYC, so",
+      "group_id": "242765489748374"
     }
   ]
 }

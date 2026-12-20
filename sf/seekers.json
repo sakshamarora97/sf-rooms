@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-19T18:06:47.382283",
-  "count": 4424,
+  "updated_at": "2026-12-19T19:06:00.289203",
+  "count": 4426,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -140857,6 +140857,67 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Apartment or Roommates in SF January Move-in $2,000\u2013$2,500/month** Hey everyone! I'm Manan (22M), a recent ASU graduate moving to San",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2100397607318477",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "North Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "He is moving to San Francisco for an engineering job and recently graduated. He enjoys cooking, trying new restaurants, socializing, walks, the gym, and live music.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2100397607318477",
+      "posted_at": "Saturday 19 December 2026 at 15:49",
+      "first_scraped_at": "2026-12-20T03:00:04.669982+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "place for late December or Jan 1 move in What\u2019s up, I\u2019m Noah (22M) moving to SF very soon for",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1451201053446804",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-22",
+      "move_out_date": "2027-01-08",
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room",
+        "shared_room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "She is moving to Berkeley and is looking for a place to stay for about two weeks.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451201053446804",
+      "posted_at": "Saturday 19 December 2026 at 18:57",
+      "first_scraped_at": "2026-12-20T03:00:04.669982+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "of a friend. She's moving to Berkeley and needs a place to stay from the 22nd of Dec to the",
+      "group_id": "558742412692677"
     }
   ]
 }
