@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T12:07:11.543318",
-  "count": 5099,
+  "updated_at": "2026-12-20T13:08:15.157227",
+  "count": 5100,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -170154,6 +170154,43 @@
       "first_scraped_at": "2026-12-20T20:00:06.616382+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "spring sublease, 5 min walk to campus and Downtown Berkeley BART Subletting my room in a newly built 2BD/1BA ADU,",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1451907770042799",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-08",
+      "available_until": "2027-07-31",
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "furnished_outdoor_lounge",
+        "bike_storage",
+        "on_site_laundry",
+        "free_print_station",
+        "cleaning_supplies",
+        "coffee_and_tea",
+        "keyless_entry",
+        "security_cameras"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "1770 La Loma",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1451907770042799",
+      "posted_at": "Sunday 20 December 2026 at 12:06",
+      "first_scraped_at": "2026-12-20T21:00:04.109120+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "1 Block from the UC Berkeley campus Private Rooms starting at $1545 Shared Rooms starting at $1100 GET 1 MONTH",
       "group_id": "558742412692677"
     }
   ]

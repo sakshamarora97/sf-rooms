@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T12:07:11.543318",
-  "count": 4435,
+  "updated_at": "2026-12-20T13:08:15.157227",
+  "count": 4436,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141202,6 +141202,45 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "this if anyone wants to reach out: My name is Neil (male, 21, from San Jose, CA). I'm looking for",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2101253223899582",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "roommate",
+        "2-bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset",
+        "Outer Sunset",
+        "Cole Valley",
+        "West Portal",
+        "Forest Hills",
+        "Inner Richmond",
+        "Laurel Heights",
+        "NoPa",
+        "Haight-Ashbury"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": null,
+      "age": null,
+      "bio": "Works daytime hours at a hospital and enjoys cooking, hosting dinner parties, being outdoors, exploring the city, quiet nights in, and happy hour with friends.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2101253223899582",
+      "posted_at": "Sunday 20 December 2026 at 11:36",
+      "first_scraped_at": "2026-12-20T21:00:04.109120+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "lease for 2-bedroom in SF near UCSF Parnassus Looking to join an existing lease or find a roommate interested in",
+      "group_id": "242765489748374"
     }
   ]
 }
