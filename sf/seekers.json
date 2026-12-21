@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T10:09:04.270958",
-  "count": 4464,
+  "updated_at": "2026-12-21T11:09:14.229296",
+  "count": 4465,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142196,6 +142196,42 @@
       "first_scraped_at": "2026-12-21T18:00:02.964909+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "family is looking for a 3-bedroom, 2-bathroom apartment or house with an in-unit washer and dryer and parking. Our preferred",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2102226033802301",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-14",
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Union Square",
+        "SoMa",
+        "Mission District",
+        "Richmond District",
+        "Daly City",
+        "Oakland"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102226033802301",
+      "posted_at": "Monday 21 December 2026 at 10:38",
+      "first_scraped_at": "2026-12-21T19:00:02.570337+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "private room in San Francisco starting January 14-15, long-term (~12 months). Budget $1,000-$1,500/month, utilities included if possible. Private bathroom and",
       "group_id": "242765489748374"
     }
   ]
