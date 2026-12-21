@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T14:09:54.478102",
-  "count": 4467,
+  "updated_at": "2026-12-21T15:07:56.290520",
+  "count": 4468,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142299,6 +142299,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "1B1B or a roommate for a 2B2B in San Mateo Hey I'm Mervyn, and I'm looking for a place in",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2102411250450446",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102411250450446",
+      "posted_at": "Monday 21 December 2026 at 14:32",
+      "first_scraped_at": "2026-12-21T23:00:03.287173+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "room! Hi everyone! I'm looking for a room for rent near the UC Berkeley campus. Budget: $1,000/month If you have",
+      "group_id": "242765489748374"
     }
   ]
 }
