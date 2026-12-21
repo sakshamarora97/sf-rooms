@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-20T19:18:04.415678",
-  "count": 1953,
+  "updated_at": "2026-12-20T20:19:46.728368",
+  "count": 1955,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -61055,6 +61055,73 @@
       "first_scraped_at": "2026-12-21T03:07:47.181296+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "a 2-bedroom sublet for my son and his friend (two males, 20-21 years old), available from Jan 10th to April",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2317182758846518",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "2 bedroom",
+        "3 bedroom",
+        "4 bedroom",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a guy as a roommate",
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He is relocating from Florida to NYC for work and describes himself as clean, respectful, and easygoing. He enjoys soccer, working out, and traveling.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2317182758846518",
+      "posted_at": "Sunday 20 December 2026 at 19:37",
+      "first_scraped_at": "2026-12-21T04:09:47.950093+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Moving to NYC in Feb/March Hey everyone! My name is Kevin, I'm 23 and relocating from Florida to NYC for",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2317127345518726",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 1900,
+      "unit_type_wanted": [
+        "private room",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Harlem",
+        "Long Island City",
+        "Astoria"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; open to roommates of any gender; POC-friendly",
+      "reason": "new_job",
+      "age": 31,
+      "bio": "Works full-time as a hybrid Program Manager and co-owns a consulting and events business. Describes himself as clean, respectful, organized, adventurous, and easygoing; enjoys cooking, music, travel, exploring, and meeting people.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2317127345518726",
+      "posted_at": "Sunday 20 December 2026 at 18:12",
+      "first_scraped_at": "2026-12-21T04:09:47.950093+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Jan 2027 in Brooklyn Looking for a Furnished Sublease January 2027 $1,500\u2013$1,900 Hey everyone! I\u2019m Austin, a 31-year-old male originally",
       "group_id": "149460102285472"
     }
   ]
