@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T07:07:43.192473",
-  "count": 5135,
+  "updated_at": "2026-12-21T08:08:39.651038",
+  "count": 5137,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -171305,6 +171305,69 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "male roommate (Private 1B1B) We are looking for a male to occupy the other room in a spacious 2B2B apartment.",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1452323226667920",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1300,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "shared_courtyard"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1452323226667920",
+      "posted_at": "Monday 21 December 2026 at 00:19",
+      "first_scraped_at": "2026-12-21T16:00:03.018993+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Private Room $1,300/mo Sublease starting January 1 1700 Le Roy Ave Hey! I\u2019m moving out and looking for someone to",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1452037856696457",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1400,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-06-30",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "balcony",
+        "rooftop"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1452037856696457",
+      "posted_at": "Sunday 20 December 2026 at 16:14",
+      "first_scraped_at": "2026-12-21T16:00:03.018993+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "to sublease my single room in a shared apartment near UC Berkeley this spring! The apartment is on College Ave,",
+      "group_id": "558742412692677"
     }
   ]
 }
