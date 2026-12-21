@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T18:06:54.098271",
-  "count": 5111,
+  "updated_at": "2026-12-20T19:07:41.216839",
+  "count": 5112,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -170541,6 +170541,40 @@
       "first_scraped_at": "2026-12-21T02:00:05.227023+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "on Haight St January 1st $1550 $1600 cat friendly! we have 2 really sweet social kitties pictured below water and",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2101475007210737",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": "Emeryville",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "club_room",
+        "pool",
+        "jacuzzi",
+        "gated_parking",
+        "security"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Avenue 64",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2101475007210737",
+      "posted_at": "Sunday 20 December 2026 at 18:07",
+      "first_scraped_at": "2026-12-21T03:00:06.339802+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for one person to join me on my lease at Avenue 64 starting January or Feburary 1st(flexible) You'd have a",
       "group_id": "242765489748374"
     }
   ]
