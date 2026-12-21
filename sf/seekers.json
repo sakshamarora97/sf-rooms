@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T16:07:16.507235",
-  "count": 4443,
+  "updated_at": "2026-12-20T17:22:11.856204",
+  "count": 4444,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141469,6 +141469,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "2027 LEASE JANUARY\u2013MAY Hi everyone! I'm looking for a furnished private room in a pet-free apartment or house for Spring",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2101426343882270",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-12",
+      "move_out_date": null,
+      "budget_min": 1490,
+      "budget_max": 1490,
+      "unit_type_wanted": [
+        "private bedroom",
+        "private bathroom",
+        "3B3B"
+      ],
+      "preferred_neighborhoods": [
+        "Dublin"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two working professionals",
+      "reason": null,
+      "age": null,
+      "bio": "They are two working professionals looking for a third roommate.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2101426343882270",
+      "posted_at": "Sunday 20 December 2026 at 16:44",
+      "first_scraped_at": "2026-12-21T01:00:04.423036+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "working professionals looking for a third roommate to lease a 3B3B apartment near Dublin Bart Station Rent: Around $1,490/person/month utilities",
+      "group_id": "242765489748374"
     }
   ]
 }
