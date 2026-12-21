@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T08:08:39.651038",
-  "count": 4461,
+  "updated_at": "2026-12-21T09:08:35.212457",
+  "count": 4462,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142097,6 +142097,34 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Private Bedroom Attached Bathroom in a 2B2B Apartment San Francisco Bay Area January 2027 Hello everyone! Posting on behalf of",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1452225990010977",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "The poster is seeking an apartment for a friend for next semester.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1452225990010977",
+      "posted_at": "Monday 21 December 2026 at 08:50",
+      "first_scraped_at": "2026-12-21T17:00:02.829727+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Take over My friend is looking to sublease or fully takeover an apartment for next semester (January 2027 May/July 2027)",
+      "group_id": "558742412692677"
     }
   ]
 }
