@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-21T07:31:55.608923",
-  "count": 1959,
+  "updated_at": "2026-12-21T08:16:39.975085",
+  "count": 1961,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -61253,6 +61253,67 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "a sublet starting January Long term preferred but short term is fine too BUDGET 1500 ish LMK if u know",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29410426345293505",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "private room",
+        "shared apartment"
+      ],
+      "preferred_neighborhoods": [
+        "The Heights"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants an all-female household.",
+      "reason": null,
+      "age": null,
+      "bio": "A working professional looking for a private room and open to finding an apartment and signing a lease with someone else.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29410426345293505",
+      "posted_at": "Monday 21 December 2026 at 08:04",
+      "first_scraped_at": "2026-12-21T16:08:47.294303+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "in Jersey City Heights February 1 Move-in Hi everyone! I'm a working professional looking for a private room in an",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1051476747323001",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-10",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Hell's Kitchen"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Wants girls; has a cat",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1051476747323001",
+      "posted_at": "Monday 21 December 2026 at 06:56",
+      "first_scraped_at": "2026-12-21T16:08:47.294303+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "a sublet room near Columbus Circle starting Jan 10, for around 6-8 months or possibly longer. I have a very",
+      "group_id": "312692887868061"
     }
   ]
 }
