@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T11:09:14.229296",
-  "count": 5146,
+  "updated_at": "2026-12-21T12:07:57.318242",
+  "count": 5148,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -171656,6 +171656,69 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "someone to take over my spring lease $1,000/month at Identity Logan Park (January move-in) Hi everyone! I'm a junior at",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2102309180460653",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2100,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-05-31",
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "rooftop",
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants single professionals; non-smoker and keeps to themselves",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102309180460653",
+      "posted_at": "Monday 21 December 2026 at 11:34",
+      "first_scraped_at": "2026-12-21T20:00:06.617794+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "cap at 75, washer n dryer in unit, amenities like gym rooftop, and fully furnished. Free parking on street. Open",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2102238697134368",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": "2026-12-30",
+      "available_until": "2027-02-03",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "walkable"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102238697134368",
+      "posted_at": "Monday 21 December 2026 at 10:56",
+      "first_scraped_at": "2026-12-21T20:00:06.617794+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "studio in Nob Hill Charming studio near Fairmont Hotel and Intercontinental Hotels. A lot of restaurants around, very walkable and",
+      "group_id": "242765489748374"
     }
   ]
 }
