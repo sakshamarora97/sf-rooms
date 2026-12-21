@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-20T18:17:07.151000",
-  "count": 6065,
+  "updated_at": "2026-12-20T19:18:04.415678",
+  "count": 6066,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -202111,6 +202111,41 @@
       "first_scraped_at": "2026-12-21T02:06:59.174036+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "DISCOUNTED AND NEGOTIABLE START DATE FOR IMMEDIATE TAKER* LEASE TAKEOVER: $1,950/mo (originally $2,050) flex room in a doorman building in",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2317153518849442",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 4490,
+      "neighborhood": "East Village",
+      "area": "Manhattan",
+      "available_from": "2027-01-10",
+      "available_until": "2027-02-07",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "private_balcony",
+        "high_speed_wifi",
+        "dishwasher",
+        "microwave",
+        "air_conditioning",
+        "building_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2317153518849442",
+      "posted_at": "Sunday 20 December 2026 at 18:52",
+      "first_scraped_at": "2026-12-21T03:07:47.181296+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Studio with Private Balcony Jan/Feb 2027 $4,490/month January 10 February 7, 2027 A sun-filled, generously proportioned East Village studio featuring",
       "group_id": "149460102285472"
     }
   ]
