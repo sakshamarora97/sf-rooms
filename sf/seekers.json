@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T09:08:35.212457",
-  "count": 4462,
+  "updated_at": "2026-12-21T10:09:04.270958",
+  "count": 4464,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142125,6 +142125,78 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Take over My friend is looking to sublease or fully takeover an apartment for next semester (January 2027 May/July 2027)",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4837840053117663",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Noe Valley",
+        "Bernal Heights",
+        "Glen Park",
+        "Castro",
+        "Duboce Triangle",
+        "Lower Haight",
+        "Hayes Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Recently graduated from UCLA and is moving from Los Angeles for a full-time tech job. Describes himself as clean and chill, and is open to socializing while respecting weekday quiet.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4837840053117663",
+      "posted_at": "Monday 21 December 2026 at 07:23",
+      "first_scraped_at": "2026-12-21T18:00:02.964909+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Sri. Just graduated from UCLA and moving up from LA for a full time tech job in FIDi starting Jan",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2102044697153768",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "3-bedroom",
+        "2-bathroom",
+        "apartment",
+        "house"
+      ],
+      "preferred_neighborhoods": [
+        "Chinatown"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "A family is looking for an apartment or house and would appreciate recommendations or leads.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102044697153768",
+      "posted_at": "Monday 21 December 2026 at 07:00",
+      "first_scraped_at": "2026-12-21T18:00:02.964909+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "family is looking for a 3-bedroom, 2-bathroom apartment or house with an in-unit washer and dryer and parking. Our preferred",
+      "group_id": "242765489748374"
     }
   ]
 }
