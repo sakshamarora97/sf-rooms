@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-20T15:07:37.584105",
-  "count": 4442,
+  "updated_at": "2026-12-20T16:07:16.507235",
+  "count": 4443,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -141438,6 +141438,36 @@
       "first_scraped_at": "2026-12-20T23:00:06.577963+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "is Trinity and I am a third-year at UC Berkeley looking for housing for Fall 2027! My boyfriend and I",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1452017176698525",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a pet-free home",
+      "reason": "student",
+      "age": null,
+      "bio": "They are clean, considerate, easygoing, and respectful of shared spaces. They would like to live with graduate students or young professionals.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1452017176698525",
+      "posted_at": "Sunday 20 December 2026 at 15:31",
+      "first_scraped_at": "2026-12-21T00:00:04.545625+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "2027 LEASE JANUARY\u2013MAY Hi everyone! I'm looking for a furnished private room in a pet-free apartment or house for Spring",
       "group_id": "558742412692677"
     }
   ]
