@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-22T10:18:37.475491",
-  "count": 1986,
+  "updated_at": "2026-12-22T11:17:18.397071",
+  "count": 1987,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -62128,6 +62128,36 @@
       "first_scraped_at": "2026-12-22T18:08:03.612156+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "or roommates Hi! My name is Barrett and I\u2019m looking to move to manhattan in the spring (March/april/may). I\u2019ve been",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2318954765335984",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-02-14",
+      "budget_min": 3500,
+      "budget_max": 4000,
+      "unit_type_wanted": [
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Long Island City"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "The seeker is clean and says they will take good care of the space.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2318954765335984",
+      "posted_at": "Tuesday 22 December 2026 at 10:10",
+      "first_scraped_at": "2026-12-22T19:07:44.542643+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Jan 15 for 30 days ISO: LIC sublease from ~Jan 15 (about 30 days), open to a lease takeover Hi",
       "group_id": "149460102285472"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-22T10:18:37.475491",
-  "count": 6196,
+  "updated_at": "2026-12-22T11:17:18.397071",
+  "count": 6198,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -206336,6 +206336,73 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Jersey City, NJ Private room in a newly renovated 3 bed 1 bath apartment Address: 47 Duncan Avenue, Jersey City,",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2318927085338752",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1200,
+      "neighborhood": "Ridgewood",
+      "area": "Queens",
+      "available_from": "2027-01-15",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "central_ac",
+        "dishwasher",
+        "laundry_in_building",
+        "rooftop"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 2 females and 1 male; no pets; no couples.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2318927085338752",
+      "posted_at": "Tuesday 22 December 2026 at 09:36",
+      "first_scraped_at": "2026-12-22T19:07:44.542643+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "$1200 Available Move-In: January 15, 2027 The building is on a lovely tree-lined block in Ridgewood. Three other roomies... 2F,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2318908965340564",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 2450,
+      "neighborhood": "Forest Hills",
+      "area": "Queens",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "hardwood_floors",
+        "natural_light",
+        "elevator",
+        "laundry_in_building",
+        "live_in_superintendent"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2318908965340564",
+      "posted_at": "Tuesday 22 December 2026 at 09:14",
+      "first_scraped_at": "2026-12-22T19:07:44.542643+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "1 BEDROOM $2,450/MONTH Top-floor living with no upstairs neighbors! Beautiful hardwood floors, plenty of natural light and a spacious layout.",
+      "group_id": "149460102285472"
     }
   ]
 }
