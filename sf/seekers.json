@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T22:08:44.905332",
-  "count": 4482,
+  "updated_at": "2026-12-22T06:10:36.911058",
+  "count": 4483,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142789,6 +142789,36 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "moving to San Francisco in Jan/Feb and currently looking for a room in an existing apartment or roommates to search",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4472387489738668",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a dog",
+      "reason": null,
+      "age": 26,
+      "bio": "He is a software engineer currently living and working in San Mateo and is looking for a roommate or two. He has a 3-year-old Samoyed dog and is flexible about the move-in date.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4472387489738668",
+      "posted_at": "Tuesday 22 December 2026 at 04:19",
+      "first_scraped_at": "2026-12-22T14:00:02.839503+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "join an existing pet friendly lease or go rental hunting Hey, im a software engineer currently living and working in",
+      "group_id": "1511607562483357"
     }
   ]
 }
