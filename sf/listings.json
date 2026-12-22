@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T20:09:46.404149",
-  "count": 5174,
+  "updated_at": "2026-12-21T21:09:59.650333",
+  "count": 5176,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -172548,6 +172548,76 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "until Dec 30 Furnished room in a 2 bedroom available in San Leandro for $50 a night until Dec 30th",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2102617540429817",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2350,
+      "neighborhood": "Lower Pacific Heights",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 3,
+      "amenities": [
+        "private_bathroom",
+        "balcony",
+        "in_unit_laundry",
+        "dishwasher",
+        "outdoor_storage",
+        "backyard",
+        "street_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 3 females; pets not allowed",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102617540429817",
+      "posted_at": "Monday 21 December 2026 at 19:59",
+      "first_scraped_at": "2026-12-22T05:00:06.437299+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in Lower Pac Heights 2,350/month in 4Bd 2Ba house Looking for a move in as soon as January 1st Please",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1453150599918516",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "Elmwood",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "3B2B",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "in_unit_laundry",
+        "pool",
+        "parking",
+        "deck"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453150599918516",
+      "posted_at": "Monday 21 December 2026 at 20:54",
+      "first_scraped_at": "2026-12-22T05:00:06.437299+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "JANUARY 1 MOVE-IN! Looking for ONE person to take over the full-size bed area in our beautiful, fully furnished, newly",
+      "group_id": "558742412692677"
     }
   ]
 }
