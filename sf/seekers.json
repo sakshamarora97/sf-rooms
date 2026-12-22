@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-21T21:09:59.650333",
-  "count": 4480,
+  "updated_at": "2026-12-21T22:08:44.905332",
+  "count": 4482,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142720,6 +142720,74 @@
       "first_scraped_at": "2026-12-22T05:00:06.437299+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "for roommates/place Hey everyone, we are young professionals that love anything sports, the outdoors, going out, lifting, and the occasional",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2102685257089712",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-08",
+      "move_out_date": "2027-04-04",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "place"
+      ],
+      "preferred_neighborhoods": [
+        "Potrero Hill",
+        "Dogpatch",
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "Currently an Engineering Physics student at UBC in Vancouver, Canada.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102685257089712",
+      "posted_at": "Monday 21 December 2026 at 21:35",
+      "first_scraped_at": "2026-12-22T06:00:05.257124+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "am a current Engineering Physics student over at UBC in Vancouver Canada. I am currently looking for a place in",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2102664390425132",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Russian Hill",
+        "North Beach",
+        "Marina",
+        "Cow Hollow",
+        "Pacific Heights",
+        "Hayes Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "Works in Big 4 accounting and enjoys exploring restaurants and bars, the gym, and spending time outdoors. Describes themselves as clean, organized, and easygoing, and hopes to live with social roommates.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2102664390425132",
+      "posted_at": "Monday 21 December 2026 at 21:05",
+      "first_scraped_at": "2026-12-22T06:00:05.257124+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "moving to San Francisco in Jan/Feb and currently looking for a room in an existing apartment or roommates to search",
       "group_id": "242765489748374"
     }
   ]
