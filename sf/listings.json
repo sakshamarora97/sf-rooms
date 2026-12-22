@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T14:06:51.533757",
-  "count": 5201,
+  "updated_at": "2026-12-22T15:06:44.761696",
+  "count": 5203,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173433,6 +173433,67 @@
       "first_scraped_at": "2026-12-22T22:00:02.676685+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "HOUSING AT PIQUE BERKELEY $1,100/MO 7 MIN WALK TO UC BERKELEY Hi! I\u2019ll be studying abroad during Spring 2027, so",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1453900973176812",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 800,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "3B1B",
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "communal_kitchen"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants female roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453900973176812",
+      "posted_at": "Tuesday 22 December 2026 at 14:53",
+      "first_scraped_at": "2026-12-22T23:00:03.664797+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "am subleasing my apartment from January 1 to May 31, 2027 for only $800 a month (female only). It is",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1453892663177643",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1350,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-08-31",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 8,
+      "amenities": [
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453892663177643",
+      "posted_at": "Tuesday 22 December 2026 at 14:39",
+      "first_scraped_at": "2026-12-22T23:00:03.664797+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Fully Furnished Room Semi-Private Bathroom $1,350/month! Looking for someone to sublease my bedroom in a house in Southside Berkeley, just",
       "group_id": "558742412692677"
     }
   ]
