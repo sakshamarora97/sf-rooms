@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T07:08:01.347099",
-  "count": 4483,
+  "updated_at": "2026-12-22T08:07:41.180715",
+  "count": 4484,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142819,6 +142819,40 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "join an existing pet friendly lease or go rental hunting Hey, im a software engineer currently living and working in",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1453586949874881",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Oakland",
+        "Berkeley",
+        "San Leandro",
+        "Hayward",
+        "Castro Valley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453586949874881",
+      "posted_at": "Tuesday 22 December 2026 at 07:17",
+      "first_scraped_at": "2026-12-22T16:00:06.952630+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "TERM Hello Me and my cat are lookin for a room ideally somewhere either in Oakland, Berkeley, San Leandro, Hayward,",
+      "group_id": "558742412692677"
     }
   ]
 }
