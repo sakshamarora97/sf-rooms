@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T10:07:57.993627",
-  "count": 5192,
+  "updated_at": "2026-12-22T11:07:39.226134",
+  "count": 5194,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173141,6 +173141,75 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "subleasing my apartment at 388 Beale St in Rincon Hill starting immediately! \u200bAt $2,000/month, this is an unbeatable rate\u2014especially with",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2103289660362605",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 3290,
+      "neighborhood": "Rincon Hill",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-09",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "pool",
+        "sauna",
+        "concierge",
+        "sun_deck",
+        "package_lockers",
+        "parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "388 Beale",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2103289660362605",
+      "posted_at": "Tuesday 22 December 2026 at 10:43",
+      "first_scraped_at": "2026-12-22T19:00:03.007926+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "1 in a 2 bed 2 bath at 388 Beale (Rincon Hill) Private bedroom with your own bathroom in a",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2103218763703028",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": "2026-12-25",
+      "available_until": "2027-01-12",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "shared_kitchen",
+        "shared_living_area"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Bayside Village",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2103218763703028",
+      "posted_at": "Tuesday 22 December 2026 at 09:06",
+      "first_scraped_at": "2026-12-22T19:00:03.007926+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Downtown Location (Bayside Village)** A spacious master bedroom with attached bathroom available in a 2BHK at **Bayside Village** from **25th",
+      "group_id": "242765489748374"
     }
   ]
 }
