@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T13:22:32.467819",
-  "count": 5200,
+  "updated_at": "2026-12-22T14:06:51.533757",
+  "count": 5201,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173397,6 +173397,43 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "MLK Downtown Berkeley**** Flexible term. Short term long term, individual rooms group lease available. Hi Our 3bed-2.5bath townhome is available.",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "1453864663180443",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-31",
+      "unit_config": "6B6B",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "balcony",
+        "in_unit_laundry",
+        "fitness_center",
+        "sauna",
+        "rooftop",
+        "study_spaces",
+        "bike_storage",
+        "secure_entry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Pique Berkeley",
+      "gender_restriction": "male_only",
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 male roommates",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453864663180443",
+      "posted_at": "Tuesday 22 December 2026 at 13:52",
+      "first_scraped_at": "2026-12-22T22:00:02.676685+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "HOUSING AT PIQUE BERKELEY $1,100/MO 7 MIN WALK TO UC BERKELEY Hi! I\u2019ll be studying abroad during Spring 2027, so",
+      "group_id": "558742412692677"
     }
   ]
 }

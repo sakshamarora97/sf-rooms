@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T13:22:32.467819",
-  "count": 4487,
+  "updated_at": "2026-12-22T14:06:51.533757",
+  "count": 4488,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142948,6 +142948,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Private Room Move-in February 1st Hey everyone! I'm looking for a private room starting February 1st in the Bay Area,",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1453867079846868",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-05",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "The client is a Chinese international student at UC Berkeley seeking a room.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453867079846868",
+      "posted_at": "Tuesday 22 December 2026 at 13:57",
+      "first_scraped_at": "2026-12-22T22:00:02.676685+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "for help my client to find a room can accept cat and near UCB She is Chinese international student in",
+      "group_id": "558742412692677"
     }
   ]
 }
