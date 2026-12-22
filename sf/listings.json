@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T09:08:31.155132",
-  "count": 5191,
+  "updated_at": "2026-12-22T10:07:57.993627",
+  "count": 5192,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173103,6 +173103,44 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "FOR RENT PINOLE, CA! Available Feb 1st Breathtaking Panoramic Views Private Bathroom Fully Furnished Common Areas Looking for a clean,",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29573897548934185",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2000,
+      "neighborhood": "Rincon Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2028-02-29",
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "pool",
+        "sauna",
+        "rooftop",
+        "parking",
+        "concierge",
+        "bike_storage",
+        "dog_run"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29573897548934185",
+      "posted_at": "Tuesday 22 December 2026 at 08:09",
+      "first_scraped_at": "2026-12-22T18:00:07.237661+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "subleasing my apartment at 388 Beale St in Rincon Hill starting immediately! \u200bAt $2,000/month, this is an unbeatable rate\u2014especially with",
+      "group_id": "843764532374203"
     }
   ]
 }

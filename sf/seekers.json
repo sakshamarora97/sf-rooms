@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T09:08:31.155132",
-  "count": 4484,
+  "updated_at": "2026-12-22T10:07:57.993627",
+  "count": 4486,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -142853,6 +142853,68 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "TERM Hello Me and my cat are lookin for a room ideally somewhere either in Oakland, Berkeley, San Leandro, Hayward,",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4839254406309561",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "place"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Recently moved to San Francisco to work as a flight attendant and is looking for housing with friends. Prefers a place close to public transportation to the airport.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4839254406309561",
+      "posted_at": "Tuesday 22 December 2026 at 09:18",
+      "first_scraped_at": "2026-12-22T18:00:07.237661+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "to this group. I recently joined because I recently moved to SF to be a flight attendant. And needing to",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2103144397043798",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset",
+        "Outer Sunset",
+        "Inner Richmond",
+        "Outer Richmond",
+        "Haight-Ashbury"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Couple; 27F and 30M",
+      "reason": null,
+      "age": null,
+      "bio": "They are a couple; one works remotely in tech, and the other commutes downtown. They have lived in Australia, are accustomed to shared spaces, and enjoy camping and skiing.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2103144397043798",
+      "posted_at": "Tuesday 22 December 2026 at 07:38",
+      "first_scraped_at": "2026-12-22T18:00:07.237661+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "room in a house for a couple starting between January 1st- February 1st! No pets. Posting again since we have",
+      "group_id": "242765489748374"
     }
   ]
 }
