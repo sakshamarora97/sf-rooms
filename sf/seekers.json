@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T22:07:59.578210",
-  "count": 4497,
+  "updated_at": "2026-12-23T06:06:46.034771",
+  "count": 4499,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143264,6 +143264,76 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "looking to rent one private bedroom with a private, or shared bathroom in a shared apartment (long term lease). Location:",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4839907276244274",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Redwood City",
+        "San Mateo",
+        "Sunnyvale",
+        "Mountain View",
+        "Burlingame"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "She is moving from the Central Valley to start full-time work at a non-profit organization. She enjoys exploring the city, music, sewing, photography, and thrifting.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4839907276244274",
+      "posted_at": "Tuesday 22 December 2026 at 22:08",
+      "first_scraped_at": "2026-12-23T14:00:02.484108+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Bay Area in January Looking for a private room to rent Moving to the Bay Area in January Looking for",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2103874856970752",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Bernal Heights",
+        "Noe Valley",
+        "Potrero Hill",
+        "Dogpatch",
+        "Glen Park",
+        "Hayes Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has 2 cats",
+      "reason": null,
+      "age": null,
+      "bio": "They are from New Zealand and have lived in the Bay Area for nine years. They work as a software engineer, enjoy the outdoors, adventure, and travel, and describe themselves as an ambivert who is respectful, organized, and clean.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2103874856970752",
+      "posted_at": "Wednesday 23 December 2026 at 01:18",
+      "first_scraped_at": "2026-12-23T14:00:02.484108+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "housing with 2 cute cats! $1700 budget Kia ora! Looking for a room that meets: $1700 budget (+utilities on top)",
+      "group_id": "242765489748374"
     }
   ]
 }
