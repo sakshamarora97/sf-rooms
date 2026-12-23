@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-23T14:18:14.992344",
-  "count": 6319,
+  "updated_at": "2026-12-23T15:18:07.696500",
+  "count": 6322,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -210256,6 +210256,96 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "IN BED-STUY NO BROKER FEE!** $3,100/month Throop Ave, Brooklyn Pet Friendly! If you've been looking for a genuinely spacious one-bedroom",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "2320357888529005",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "East Village",
+      "area": "Manhattan",
+      "available_from": "2026-12-29",
+      "available_until": "2027-01-15",
+      "unit_config": "3B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320357888529005",
+      "posted_at": "Wednesday 23 December 2026 at 14:28",
+      "first_scraped_at": "2026-12-23T23:06:23.687892+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "my apartment in the east village from december 29 the first half of january. my room is very big and",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2320353741862753",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Bronx",
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 female tenants",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320353741862753",
+      "posted_at": "Wednesday 23 December 2026 at 14:21",
+      "first_scraped_at": "2026-12-23T23:06:23.687892+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Rent Melrose, Bronx $175/week Available Now! Private furnished room on E. 154th St between Courtlandt Ave and Melrose Ave, Bronx,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29435173416152131",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-03",
+      "available_until": "2027-01-27",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "South Hampton",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29435173416152131",
+      "posted_at": "Wednesday 23 December 2026 at 14:32",
+      "first_scraped_at": "2026-12-23T23:06:23.687892+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "with Manhattan skyline view Entire Furnished 1BR/1BA Apartment for Sublease Newport, Jersey City Stunning Manhattan Skyline Views Address: South Hampton,",
+      "group_id": "765841576845364"
     }
   ]
 }
