@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T16:06:45.743055",
-  "count": 5209,
+  "updated_at": "2026-12-22T17:07:42.949480",
+  "count": 5210,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173670,6 +173670,38 @@
       "first_scraped_at": "2026-12-23T00:00:03.199322+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "Block from the UC Berkeley campus Private Rooms starting at $1900 Shared Rooms starting at $1120 Immediate access to UC",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1453977266502516",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1200,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-30",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "rooftop",
+        "elevator",
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Studying abroad next semester; wants male-identifying roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453977266502516",
+      "posted_at": "Tuesday 22 December 2026 at 16:51",
+      "first_scraped_at": "2026-12-23T01:00:04.140846+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Furnished Single in Downtown Berkeley Hi everyone! I\u2019m studying abroad next semester and am looking for a male-identifying subleaser to",
       "group_id": "558742412692677"
     }
   ]
