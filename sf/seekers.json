@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T06:06:46.034771",
-  "count": 4499,
+  "updated_at": "2026-12-23T07:08:08.854168",
+  "count": 4501,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143334,6 +143334,68 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "housing with 2 cute cats! $1700 budget Kia ora! Looking for a room that meets: $1700 budget (+utilities on top)",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29586983640958909",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-05-01",
+      "budget_min": null,
+      "budget_max": 800,
+      "unit_type_wanted": [
+        "room",
+        "shared housing"
+      ],
+      "preferred_neighborhoods": [
+        "Richmond District",
+        "Sunset District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": null,
+      "age": null,
+      "bio": "She enjoys friendly connection balanced with peaceful solitude, meaningful conversations, music, dancing, and creative outlets. She is currently dancing and hopes to build connections and explore opportunities in San Francisco.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29586983640958909",
+      "posted_at": "Wednesday 23 December 2026 at 06:49",
+      "first_scraped_at": "2026-12-23T15:00:05.940935+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "Roommate Shared Housing in the Richmond or Sunset District Hey My name is Josie, and I\u2019m currently living in the",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29584108021246471",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Union City"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a male housemate",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29584108021246471",
+      "posted_at": "Wednesday 23 December 2026 at 06:49",
+      "first_scraped_at": "2026-12-23T15:00:05.940935+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "male housemate 2br/2ba February/March move-in. 34 Union Square, Union City, CA 94587 The preference: Avalon Union City Looking for a",
+      "group_id": "843764532374203"
     }
   ]
 }
