@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-23T07:17:29.752058",
-  "count": 2001,
+  "updated_at": "2026-12-23T08:16:44.918666",
+  "count": 2002,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -62602,6 +62602,34 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "name is Joe, and thats my buddy roofus. I am looking for pet-friendly roommates. I work in investment banking in",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29431929943143145",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a dog",
+      "reason": "new_job",
+      "age": null,
+      "bio": "They enjoy concerts, reality TV, nights out, and traveling. They work near the World Trade Center on a hybrid schedule and prefer transit access within walking distance.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29431929943143145",
+      "posted_at": "Wednesday 23 December 2026 at 07:17",
+      "first_scraped_at": "2026-12-23T16:06:59.821603+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "for a room for january max budget -$1200 interest include going concerts reality tv big brother traitors, survivor etc), nights",
+      "group_id": "765841576845364"
     }
   ]
 }
