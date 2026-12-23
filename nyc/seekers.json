@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-22T22:23:08.984657",
-  "count": 1998,
+  "updated_at": "2026-12-23T06:17:31.967737",
+  "count": 1999,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -62510,6 +62510,36 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "private room for Female I\u2019m looking for a private room in Jersey City, preferably within a 10-15 minute walking distance",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1053190467151629",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-01-06",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Jamaica"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Looking for a room for a friend for one week.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1053190467151629",
+      "posted_at": "Wednesday 23 December 2026 at 02:37",
+      "first_scraped_at": "2026-12-23T14:06:52.023148+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "JAMAICA, QUEENS, NY I am looking for a room for a friend in the Jamaica, Queens area for one week,",
+      "group_id": "312692887868061"
     }
   ]
 }
