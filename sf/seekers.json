@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T17:07:42.949480",
-  "count": 4489,
+  "updated_at": "2026-12-22T18:07:58.291585",
+  "count": 4492,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143010,6 +143010,102 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Place to Rent in San Francisco! Hey everyone! I\u2019m 25, working in medical sales, and currently looking for a place",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4839653589602976",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "2B2B",
+        "3B2B",
+        "2B1B",
+        "3B1B",
+        "3B3B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": null,
+      "age": null,
+      "bio": "They are tidy, respectful of shared spaces, and seeking a calm home.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4839653589602976",
+      "posted_at": "Tuesday 22 December 2026 at 16:59",
+      "first_scraped_at": "2026-12-23T02:00:03.822033+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "room in SF in a 2b2b or 3b2b (flexible) apartment with female roommate(s) my share ~$1500-2000 (negotiable) Open to most",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1453994069834169",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-24",
+      "move_out_date": "2027-01-02",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "South Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a furnished place for a female friend",
+      "reason": null,
+      "age": null,
+      "bio": "The post is seeking a furnished private room or studio for a female friend visiting Berkeley for nine nights.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1453994069834169",
+      "posted_at": "Tuesday 22 December 2026 at 17:20",
+      "first_scraped_at": "2026-12-23T02:00:03.822033+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "looking for a furnished private room or studio for a female friend visiting Berkeley from the evening of December 24",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4472084646435619",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "shared lease"
+      ],
+      "preferred_neighborhoods": [
+        "Mountain View",
+        "San Jose"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "Recently graduated electrical engineer moving from Texas for work in Sunnyvale. Enjoys single-player games, reading, and exploring the city.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4472084646435619",
+      "posted_at": "Tuesday 22 December 2026 at 04:19",
+      "first_scraped_at": "2026-12-23T02:00:03.822033+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "South Bay Area mountain view San Jose) Hi! I will be moving to the bay on January 2027 for work",
+      "group_id": "1511607562483357"
     }
   ]
 }

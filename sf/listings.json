@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T17:07:42.949480",
-  "count": 5210,
+  "updated_at": "2026-12-22T18:07:58.291585",
+  "count": 5212,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173703,6 +173703,66 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Furnished Single in Downtown Berkeley Hi everyone! I\u2019m studying abroad next semester and am looking for a male-identifying subleaser to",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4839668619601473",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Financial District",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-03-31",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "balcony"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a female friend",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4839668619601473",
+      "posted_at": "Tuesday 22 December 2026 at 17:17",
+      "first_scraped_at": "2026-12-23T02:00:03.822033+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "of a friend) Hi everyone! I\u2019m subleasing my fully furnished private bedroom in FiDi from Jan to Mar 2027 (dates",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4839663529601982",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Potrero Hill",
+      "area": "San Francisco",
+      "available_from": "2026-12-22",
+      "available_until": "2027-01-31",
+      "unit_config": "2B2B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "garden"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4839663529601982",
+      "posted_at": "Tuesday 22 December 2026 at 17:10",
+      "first_scraped_at": "2026-12-23T02:00:03.822033+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "my place from December 22 to January 31. It\u2019s a 2-bedroom house with 2 bathrooms and a garden, located in",
+      "group_id": "2176716625896699"
     }
   ]
 }
