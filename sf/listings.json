@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T12:07:39.387690",
-  "count": 5235,
+  "updated_at": "2026-12-23T13:06:22.285716",
+  "count": 5236,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174515,6 +174515,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "1 spot in a double, remodeled penthouse on College Ave, Berkeley My 4 roommates and I are studying abroad this",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2104389860252585",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 2995,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": "2027-09-02",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "in_building_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2104389860252585",
+      "posted_at": "Wednesday 23 December 2026 at 12:21",
+      "first_scraped_at": "2026-12-23T21:00:03.924284+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Nob Hill (Feb to September) I\u2019m looking for someone to take over my lease in Nob hill. Lease runs from",
+      "group_id": "242765489748374"
     }
   ]
 }
