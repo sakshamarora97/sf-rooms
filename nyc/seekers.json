@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-23T13:18:29.464692",
-  "count": 2013,
+  "updated_at": "2026-12-23T14:18:14.992344",
+  "count": 2014,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -62976,6 +62976,40 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "moving to the US to pursue my master\u2019s at Pace University, NYC, and looking for accommodation starting February 1, 2027.",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2320338251864302",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-18",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2600,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Lower East Side",
+        "Chinatown",
+        "SoHo",
+        "Tribeca",
+        "Financial District"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 22,
+      "bio": "They are moving to NYC for a new job and have experience as a server. They enjoy lifting weights, basketball, bouldering, chess, and making Roblox games.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320338251864302",
+      "posted_at": "Wednesday 23 December 2026 at 13:52",
+      "first_scraped_at": "2026-12-23T22:06:21.579026+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Jan-Feb 1st I\u2019m moving to NYC for a new job in Lower Manhattan, so I\u2019m looking for a place in",
+      "group_id": "149460102285472"
     }
   ]
 }
