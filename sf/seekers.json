@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T21:10:51.811627",
-  "count": 4496,
+  "updated_at": "2026-12-22T22:07:59.578210",
+  "count": 4497,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143229,6 +143229,40 @@
       "first_scraped_at": "2026-12-23T05:00:06.710881+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "for a one-bedroom apartment as close to campus as possible. I\u2019m hoping to move in sometime between June 15 and",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4473405359636881",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-24",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Sunnyvale",
+        "Mountain View",
+        "Cupertino",
+        "North San Jose",
+        "Santa Clara"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4473405359636881",
+      "posted_at": "Tuesday 22 December 2026 at 20:31",
+      "first_scraped_at": "2026-12-23T06:00:06.515995+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "looking to rent one private bedroom with a private, or shared bathroom in a shared apartment (long term lease). Location:",
       "group_id": "1511607562483357"
     }
   ]

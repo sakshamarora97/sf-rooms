@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-22T21:10:51.811627",
-  "count": 5216,
+  "updated_at": "2026-12-22T22:07:59.578210",
+  "count": 5218,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -173902,6 +173902,71 @@
       "first_scraped_at": "2026-12-23T05:00:06.710881+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Takeover Milpitas, CA Available ASAP Looking for someone to take over my apartment at The Crossing at Montague in Milpitas.",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4473384036305680",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1332,
+      "neighborhood": "Mountain View",
+      "area": "South Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "parking",
+        "backyard",
+        "dishwasher",
+        "in_unit_laundry",
+        "garage"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with male housemates",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4473384036305680",
+      "posted_at": "Tuesday 22 December 2026 at 20:31",
+      "first_scraped_at": "2026-12-23T06:00:06.515995+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "to take over my room in Mountain View (near Rengstorff Wyandotte St) in a shared 4 person house. The rent",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4473405749636842",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1975,
+      "neighborhood": "Foster City",
+      "area": "The Peninsula",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "pool",
+        "full_kitchen"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "male_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants male roommates",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4473405749636842",
+      "posted_at": "Tuesday 22 December 2026 at 20:31",
+      "first_scraped_at": "2026-12-23T06:00:06.515995+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "male roommates in their 20s for a 4 bed 2 bath furnished house in Foster City starting in January. Two",
       "group_id": "1511607562483357"
     }
   ]
