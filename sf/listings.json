@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T13:06:22.285716",
-  "count": 5236,
+  "updated_at": "2026-12-23T14:06:16.261954",
+  "count": 5237,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174544,6 +174544,41 @@
       "first_scraped_at": "2026-12-23T21:00:03.924284+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Nob Hill (Feb to September) I\u2019m looking for someone to take over my lease in Nob hill. Lease runs from",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2104433026914935",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1300,
+      "neighborhood": "Daly City",
+      "area": "The Peninsula",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "shared_bathroom",
+        "private_garage",
+        "weekly_cleaning",
+        "equipped_kitchen",
+        "utilities_included",
+        "internet"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 1 woman; pets not allowed",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2104433026914935",
+      "posted_at": "Wednesday 23 December 2026 at 13:42",
+      "first_scraped_at": "2026-12-23T22:00:04.705462+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "RENT IN DALY CITY Private and furnished room, with shared bathroom with only 1 woman. $1,300/month Deposit: $500 Not even",
       "group_id": "242765489748374"
     }
   ]
