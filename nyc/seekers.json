@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-23T09:17:06.369937",
-  "count": 2003,
+  "updated_at": "2026-12-23T10:17:52.799763",
+  "count": 2004,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -62660,6 +62660,37 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "for Feb 1st Roommate Search February 1st Brooklyn Hey girlies! I\u2019m Zacharina (Zach), 29, currently living in Bushwick and looking",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "28824194683925382",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "roommate",
+        "private bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "New York"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a dog",
+      "reason": "new_job",
+      "age": 26,
+      "bio": "Works in finance, sometimes works from home, and enjoys spending time with friends and family, exploring the city, golf, the gym, walking the dog, and trying new hobbies. Prefers a roommate who could become a friend.",
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28824194683925382",
+      "posted_at": "Wednesday 23 December 2026 at 09:11",
+      "first_scraped_at": "2026-12-23T18:07:13.433100+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "or Private Bedroom to sign Jan 2027 Hi All, Looking for a roommate(s) or someone with a bedroom trying to",
+      "group_id": "812568135514746"
     }
   ]
 }
