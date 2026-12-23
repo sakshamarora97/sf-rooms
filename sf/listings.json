@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T14:06:16.261954",
-  "count": 5237,
+  "updated_at": "2026-12-23T15:06:18.623892",
+  "count": 5238,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174580,6 +174580,34 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "RENT IN DALY CITY Private and furnished room, with shared bathroom with only 1 woman. $1,300/month Deposit: $500 Not even",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4840782436156758",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3200,
+      "neighborhood": "Chinatown",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4840782436156758",
+      "posted_at": "Wednesday 23 December 2026 at 14:31",
+      "first_scraped_at": "2026-12-23T23:00:02.451964+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "bath in Chinatown (both rooms available) Hi neighbors! My roommate and I are looking for someone to take over our",
+      "group_id": "2176716625896699"
     }
   ]
 }
