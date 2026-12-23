@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T09:07:17.262072",
-  "count": 5228,
+  "updated_at": "2026-12-23T10:07:06.320023",
+  "count": 5230,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174292,6 +174292,71 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "ROOM AVAILABLE FEBRUARY 1 Beautiful West Oakland Victorian $1100 for both rooms, utilities included! Cozy bedroom with hardwood floors, a",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4840368142864854",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 5000,
+      "neighborhood": "East Cut",
+      "area": "San Francisco",
+      "available_from": "2027-01-10",
+      "available_until": "2027-02-21",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "gym",
+        "indoor_pool",
+        "rooftop",
+        "game_room",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4840368142864854",
+      "posted_at": "Wednesday 23 December 2026 at 06:43",
+      "first_scraped_at": "2026-12-23T18:00:04.465205+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Cut 1 Bd /1 BA 860 sq ft, furnished Available Jan 10th Feb 21st $5,000 for 1 month duration. Willing",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1454716786428564",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1250,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-30",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "ensuite_bathroom",
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with a female roommate; female roommates only; no pets",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1454716786428564",
+      "posted_at": "Wednesday 23 December 2026 at 09:06",
+      "first_scraped_at": "2026-12-23T18:00:04.465205+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "looking for the right person, clarifying some details this time. Please reach out with a little information about you like",
+      "group_id": "558742412692677"
     }
   ]
 }

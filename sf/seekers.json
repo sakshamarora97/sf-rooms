@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T09:07:17.262072",
-  "count": 4501,
+  "updated_at": "2026-12-23T10:07:06.320023",
+  "count": 4502,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143396,6 +143396,39 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "male housemate 2br/2ba February/March move-in. 34 Union Square, Union City, CA 94587 The preference: Avalon Union City Looking for a",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4840529502848718",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room",
+        "ADU"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "SoMa",
+        "Castro"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They work remotely as a data analyst for a wildlife conservation company and are a wildlife biologist, musician, and avid traveler. They are clean, quiet, respectful, introverted, and enjoy concerts and bars.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4840529502848718",
+      "posted_at": "Wednesday 23 December 2026 at 09:15",
+      "first_scraped_at": "2026-12-23T18:00:04.465205+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "name's Read. I'm a wildlife biologist, musician, and avid traveller. I've been pet-sitting in SF since June but am looking",
+      "group_id": "2176716625896699"
     }
   ]
 }
