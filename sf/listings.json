@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T10:07:06.320023",
-  "count": 5230,
+  "updated_at": "2026-12-23T11:09:19.359404",
+  "count": 5231,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174357,6 +174357,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking for the right person, clarifying some details this time. Please reach out with a little information about you like",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2846483952414075",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 950,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": "2026-12-28",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "Haste House",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a male; pets not mentioned",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2846483952414075",
+      "posted_at": "Wednesday 23 December 2026 at 10:14",
+      "first_scraped_at": "2026-12-23T19:00:03.983106+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "bed in a shared double near Cal $950/month One bed opens up in late December at Haste House, 2728 Haste",
+      "group_id": "128476910881473"
     }
   ]
 }
