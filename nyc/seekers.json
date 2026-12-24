@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-23T22:20:24.961254",
-  "count": 2027,
+  "updated_at": "2026-12-24T06:14:25.621192",
+  "count": 2029,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -63429,6 +63429,73 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "a working professional looking for a private room in New York or New Jersey. Location: New York New Jersey Budget:",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2320759308488863",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-04-30",
+      "budget_min": null,
+      "budget_max": 1100,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Ridgewood"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Happy to live with people of any gender; good with pets",
+      "reason": "relocation",
+      "age": 22,
+      "bio": "Currently works in business administration and is moving to the city to pursue editorial and academic work. Describes themself as clean, easygoing, communicative, respectful, and social.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320759308488863",
+      "posted_at": "Thursday 24 December 2026 at 00:48",
+      "first_scraped_at": "2026-12-24T14:06:30.399723+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "sublet in Bushwick/Ridgewood, starting Feb 1 Hi hi! I'm Kyson and I'm looking for a furnished room to sublet in",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2320649841833143",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "room",
+        "lease takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "Kips Bay",
+        "Lower East Side",
+        "Financial District",
+        "West Village",
+        "DUMBO"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a cat",
+      "reason": "new_job",
+      "age": 25,
+      "bio": "She is moving to New York City from Charlotte for a new job in health insurance sales. She describes herself as easygoing, clean, and respectful of shared spaces, and enjoys food, coffee, workouts, travel, shopping, and music.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320649841833143",
+      "posted_at": "Wednesday 23 December 2026 at 22:08",
+      "first_scraped_at": "2026-12-24T14:06:30.399723+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "lease takeover or longer sublease turned lease takeover ASAP! Jan 1 Jan 8 move-in Hi everyone! Reposting my interest as",
+      "group_id": "149460102285472"
     }
   ]
 }
