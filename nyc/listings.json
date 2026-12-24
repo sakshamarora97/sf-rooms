@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-24T13:12:14.235691",
-  "count": 6385,
+  "updated_at": "2026-12-24T14:12:18.216751",
+  "count": 6387,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -212338,6 +212338,66 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "from Feb 1: $3,300/month, no broker fee! Hello! I'm breaking my lease because I'm relocating for work, so there's no",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2321372251760902",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Bed-Stuy",
+      "area": "Brooklyn",
+      "available_from": "2027-01-02",
+      "available_until": "2027-01-17",
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_building_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2321372251760902",
+      "posted_at": "Thursday 24 December 2026 at 13:23",
+      "first_scraped_at": "2026-12-24T22:05:29.779472+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room in Bed-Stuy January 2nd-17th Room in 3BR/2 BTH with spacious common area 2nd floor walk-up Located in Bed-Stuy between",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "28834054786272705",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 3500,
+      "neighborhood": "Flatbush",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B?",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "garage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28834054786272705",
+      "posted_at": "Thursday 24 December 2026 at 08:34",
+      "first_scraped_at": "2026-12-24T22:05:29.779472+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "Bedroom apartment Price: $3,500 350 East 31st Street Brooklyn, NY 11226 Amazing location for all. Walking distance to 2 and",
+      "group_id": "812568135514746"
     }
   ]
 }
