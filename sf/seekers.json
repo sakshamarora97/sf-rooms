@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T16:08:37.411431",
-  "count": 4504,
+  "updated_at": "2026-12-23T17:07:56.501198",
+  "count": 4505,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143493,6 +143493,40 @@
       "first_scraped_at": "2026-12-24T00:00:03.629889+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "friend and I are putting together a chill co-ed group of 5+ founders and tech builders to co-sign a 3-4BR",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4840839662817702",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-08-01",
+      "budget_min": null,
+      "budget_max": 2250,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Potrero Hill",
+        "Lower Haight",
+        "Dogpatch",
+        "Noe Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "A graduate student at UCSD interning in the San Francisco area this winter and spring.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4840839662817702",
+      "posted_at": "Wednesday 23 December 2026 at 15:50",
+      "first_scraped_at": "2026-12-24T01:00:03.360801+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "is Conor, and I am a graduate student at UCSD, but I am interning in the San Francisco area this",
       "group_id": "2176716625896699"
     }
   ]
