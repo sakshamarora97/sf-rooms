@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T19:06:46.607740",
-  "count": 5242,
+  "updated_at": "2026-12-23T20:06:29.607736",
+  "count": 5243,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174733,6 +174733,39 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "TAKEOVER NORTHSIDE BERKELEY 7 MIN WALK TO CAMPUS Hi everyone! I'm a recent UC Berkeley grad looking for a female",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4840882196146782",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2000,
+      "neighborhood": "Palo Alto",
+      "area": "The Peninsula",
+      "available_from": null,
+      "available_until": "2027-03-31",
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "parking",
+        "yard",
+        "air_conditioning"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Male roommate preferred",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4840882196146782",
+      "posted_at": "Wednesday 23 December 2026 at 16:43",
+      "first_scraped_at": "2026-12-24T04:00:02.761762+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in Palo Alto Near Tesla, Rivian Stanford $2,000/mo Available ASAP Looking for someone to sublet my spacious, fully furnished master",
+      "group_id": "2176716625896699"
     }
   ]
 }
