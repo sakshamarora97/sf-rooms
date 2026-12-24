@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-24T13:05:07.480444",
-  "count": 5263,
+  "updated_at": "2026-12-24T14:05:25.159881",
+  "count": 5265,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -175414,6 +175414,69 @@
       "first_scraped_at": "2026-12-24T21:00:03.307352+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "Sublease Room Available My roommate will be moving out, so I\u2019m looking for someone to take over their room for",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2105474790144092",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1600,
+      "neighborhood": "Potrero Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-01-15",
+      "unit_config": "3 bedroom",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 roommates",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2105474790144092",
+      "posted_at": "Thursday 24 December 2026 at 14:00",
+      "first_scraped_at": "2026-12-24T22:00:02.118717+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "subletting my room in the heart of Potrero Hill, 18th and Missouri, from now until Jan 15. $1600 monthly utilities,",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1455909272975982",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-04-30",
+      "unit_config": "7B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 6,
+      "amenities": [
+        "backyard",
+        "in_unit_laundry",
+        "parking",
+        "renovated"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with male housemates",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1455909272975982",
+      "posted_at": "Thursday 24 December 2026 at 14:02",
+      "first_scraped_at": "2026-12-24T22:00:02.118717+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "IN BERKELEY Subletting my fully furnished (and pretty nice) bedroom in Berkeley for Spring 2027. The house features 7 bedrooms,",
       "group_id": "558742412692677"
     }
   ]
