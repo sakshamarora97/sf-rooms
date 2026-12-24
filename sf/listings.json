@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-24T07:06:20.328230",
-  "count": 5258,
+  "updated_at": "2026-12-24T08:05:50.339661",
+  "count": 5259,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -175251,6 +175251,41 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "looking for a Vegetarian Male Roommate(Prefer if you are a Gujarati) to share a 2 Bed/2Bath Apartment in Sunnyvale, CA.",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4841583649409970",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 1199,
+      "neighborhood": "San Leandro",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "storage_loft",
+        "private_bathroom",
+        "kitchenette",
+        "laundry",
+        "street_parking",
+        "wifi"
+      ],
+      "utilities_included": true,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4841583649409970",
+      "posted_at": "Thursday 24 December 2026 at 06:13",
+      "first_scraped_at": "2026-12-24T16:00:02.730912+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "STAY** **SAN LEANDRO, CALIFORNIA PETS WELCOME $1,199/MONTH RECENTLY RENOVATED!** Furnished studio with a storage loft in San Leandro, California, available",
+      "group_id": "2176716625896699"
     }
   ]
 }

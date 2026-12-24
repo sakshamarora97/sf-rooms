@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-24T07:06:20.328230",
-  "count": 4515,
+  "updated_at": "2026-12-24T08:05:50.339661",
+  "count": 4516,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143852,6 +143852,43 @@
       "first_scraped_at": "2026-12-24T15:00:03.130393+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "PRIVATE ROOM (Near Golden Gate Park Sunset) Mid-Jan 2027 Hey everyone! I'm Diego (27), relocating from Mexico around Jan 14\u201315,",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2105204330171138",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [
+        "Cow Hollow",
+        "Marina",
+        "Pacific Heights",
+        "Presidio",
+        "Nob Hill",
+        "Russian Hill",
+        "North Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 25,
+      "bio": "They work in tech investment banking and enjoy fitness, cooking, running, soccer, hiking, and exploring restaurants and bars. They describe themselves as easygoing, responsible, and respectful of others\u2019 space, and prefer social roommates.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2105204330171138",
+      "posted_at": "Thursday 24 December 2026 at 07:38",
+      "first_scraped_at": "2026-12-24T16:00:02.730912+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Jan/Feb Hi everyone, I\u2019m Raf, just turned 25, and excited to move to San Francisco in January/February! I\u2019m looking to",
       "group_id": "242765489748374"
     }
   ]
