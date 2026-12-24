@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-24T07:13:40.395355",
-  "count": 2029,
+  "updated_at": "2026-12-24T08:13:40.371062",
+  "count": 2031,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -63496,6 +63496,73 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "lease takeover or longer sublease turned lease takeover ASAP! Jan 1 Jan 8 move-in Hi everyone! Reposting my interest as",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2320687008496093",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "shared apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Upper East Side",
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He enjoys languages, cultures, travel, restaurants, and exploring neighborhoods. He will be working at the Italian consulate.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320687008496093",
+      "posted_at": "Wednesday 23 December 2026 at 23:04",
+      "first_scraped_at": "2026-12-24T16:05:56.439710+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "name is Rohin (23M) and I\u2019m looking for a roommate who would like to share an apartment with me! I",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1054274663709876",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2026-12-31",
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Greenpoint",
+        "Hunters Point",
+        "DUMBO",
+        "Cobble Hill",
+        "Clinton Hill"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They are seeking an apartment and report income, rental history, an employer letter, no good credit, and no guarantor or cosigner.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1054274663709876",
+      "posted_at": "Thursday 24 December 2026 at 05:24",
+      "first_scraped_at": "2026-12-24T16:05:56.439710+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "for an apartment to rent, starting on 12/31. 12k income, good history rental, employer letter, no good credit, I don\u2019t",
+      "group_id": "312692887868061"
     }
   ]
 }
