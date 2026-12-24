@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T21:09:04.970830",
-  "count": 4508,
+  "updated_at": "2026-12-23T22:08:33.826862",
+  "count": 4510,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143613,6 +143613,78 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "looking for a room to rent starting around mid-January 2027. I'm hoping to stay around $1,500-$1,600/month max, and I'm open",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4841109456124056",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-01-31",
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Nob Hill",
+        "NoPa",
+        "Hayes Valley",
+        "SoMa",
+        "Potrero Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He is moving from Boston for a photonics engineering role at a startup and has a background in physics research. He is easygoing, clean, and respectful of shared spaces; he enjoys reading, running, the gym, and exploring coffee shops.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4841109456124056",
+      "posted_at": "Wednesday 23 December 2026 at 21:25",
+      "first_scraped_at": "2026-12-24T06:00:02.553546+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Armaan, 23, and I'm moving to San Francisco from Boston for a photonics engineering role at a startup. I'm originally",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4841059246129077",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "private bedroom",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "South San Francisco",
+        "Daly City",
+        "San Bruno",
+        "Burlingame",
+        "San Mateo",
+        "Foster City"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Woman; wants a female roommate",
+      "reason": "other",
+      "age": null,
+      "bio": "She works in biotech in South San Francisco and describes herself as quiet, clean, and responsible. She prefers a similar home environment.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4841059246129077",
+      "posted_at": "Wednesday 23 December 2026 at 20:22",
+      "first_scraped_at": "2026-12-24T06:00:02.553546+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for a private bedroom with its own bathroom, ideally in a 2 bed/2 bath apartment shared with just one",
+      "group_id": "2176716625896699"
     }
   ]
 }

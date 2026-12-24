@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T21:09:04.970830",
-  "count": 5248,
+  "updated_at": "2026-12-23T22:08:33.826862",
+  "count": 5249,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174916,6 +174916,36 @@
       "first_scraped_at": "2026-12-24T05:00:06.731805+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "SJ Berryessa area. Available starting Dec 1st 2026 (now) Monthly rent $1100. utilities split among the house Deposit $500 Requirements:",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4474432002867550",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 650,
+      "neighborhood": "Sunnyvale",
+      "area": "South Bay",
+      "available_from": "2027-01-04",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "street_parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "male_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants male roommate",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4474432002867550",
+      "posted_at": "Wednesday 23 December 2026 at 20:35",
+      "first_scraped_at": "2026-12-24T06:00:02.553546+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "SUNNYVALE, CA MALE ONLY Looking for affordable accommodation in a convenient Sunnyvale location? A hall-sharing space is available for a",
       "group_id": "1511607562483357"
     }
   ]
