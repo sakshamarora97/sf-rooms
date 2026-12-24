@@ -752,6 +752,10 @@
     "lat": 40.715033,
     "lon": -73.9842724
   },
+  "Lower Manhattan, Brooklyn": {
+    "lat": 40.7208595,
+    "lon": -74.0006686
+  },
   "Lower Manhattan, Jersey City & Hoboken": {
     "lat": 40.7453199,
     "lon": -74.05351259999999
@@ -898,7 +902,7 @@
   "Orange": {
     "lat": null,
     "lon": null,
-    "retries": 2
+    "retries": 3
   },
   "Ozone Park, Queens": {
     "lat": 40.6806669,
