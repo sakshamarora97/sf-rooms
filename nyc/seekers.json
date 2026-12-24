@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-23T15:18:07.696500",
-  "count": 2016,
+  "updated_at": "2026-12-23T16:20:20.366754",
+  "count": 2017,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -63077,6 +63077,36 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "partner and I (both international students) are looking for a studio or 1-bedroom apartment in Jersey City (Journal Square area",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2320386611859466",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": 3500,
+      "unit_type_wanted": [
+        "2BR"
+      ],
+      "preferred_neighborhoods": [
+        "Roosevelt Island"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 31,
+      "bio": "He works in tech and has lived in NYC for a few years. He currently lives on Roosevelt Island and is looking for someone to team up on a 2BR.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2320386611859466",
+      "posted_at": "Wednesday 23 December 2026 at 15:16",
+      "first_scraped_at": "2026-12-24T00:08:42.880997+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "roommate to go in on a 2BR Feb 1 move-in $2,500\u2013$3,500 per person budget Hi all! I'm Mark, 31, I",
+      "group_id": "149460102285472"
     }
   ]
 }
