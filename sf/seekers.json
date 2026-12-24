@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T20:06:29.607736",
-  "count": 4506,
+  "updated_at": "2026-12-23T21:09:04.970830",
+  "count": 4508,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143557,6 +143557,62 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "of SF! I live in LA and looking for a temporary stay 1 month from January to February in SF.",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2104702910221280",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants all-female roommates; prefers roommates attending SFSU",
+      "reason": "student",
+      "age": null,
+      "bio": "They were recently accepted to attend SFSU in Fall 2027 as a psychology major.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2104702910221280",
+      "posted_at": "Wednesday 23 December 2026 at 20:34",
+      "first_scraped_at": "2026-12-24T05:00:06.731805+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking for an apartment with all-female roommates, preferably attending SFSU, though that\u2019s not a strict requirement. I was recently accepted",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4473684069609010",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": 1500,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": "other",
+      "age": 27,
+      "bio": "They work the graveyard shift at Google and describe themselves as chill, spending time gaming or with friends.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4473684069609010",
+      "posted_at": "Wednesday 23 December 2026 at 20:36",
+      "first_scraped_at": "2026-12-24T05:00:06.731805+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "looking for a room to rent starting around mid-January 2027. I'm hoping to stay around $1,500-$1,600/month max, and I'm open",
+      "group_id": "1511607562483357"
     }
   ]
 }
