@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T17:07:56.501198",
-  "count": 4505,
+  "updated_at": "2026-12-23T18:06:51.198856",
+  "count": 4506,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143528,6 +143528,35 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "is Conor, and I am a graduate student at UCSD, but I am interning in the San Francisco area this",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2104592880232283",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-02-01",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "place"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "They live in Los Angeles and are seeking a temporary stay in San Francisco. They describe themselves as clean and responsible, with no bad habits.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2104592880232283",
+      "posted_at": "Wednesday 23 December 2026 at 17:54",
+      "first_scraped_at": "2026-12-24T02:00:03.211198+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "of SF! I live in LA and looking for a temporary stay 1 month from January to February in SF.",
+      "group_id": "242765489748374"
     }
   ]
 }
