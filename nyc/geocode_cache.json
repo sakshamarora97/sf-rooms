@@ -895,6 +895,11 @@
     "lat": 40.6782737,
     "lon": -73.9108212
   },
+  "Orange": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
+  },
   "Ozone Park, Queens": {
     "lat": 40.6806669,
     "lon": -73.844659
@@ -1216,6 +1221,10 @@
   "West New York, Manhattan": {
     "lat": 40.7889063,
     "lon": -74.01618119999999
+  },
+  "West Orange": {
+    "lat": 40.7882429,
+    "lon": -74.2562099
   },
   "West Village, Brooklyn": {
     "lat": 40.73468,
