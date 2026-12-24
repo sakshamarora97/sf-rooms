@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-24T11:14:04.434144",
-  "count": 6381,
+  "updated_at": "2026-12-24T12:13:03.852952",
+  "count": 6383,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -212216,6 +212216,68 @@
       "first_scraped_at": "2026-12-24T19:06:01.876587+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "Takeover Exchange Place, Jersey City February 1st Hi everyone! I'm looking for someone to take over my studio apartment lease",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2321323068432487",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1175,
+      "neighborhood": "Harlem",
+      "area": "Manhattan",
+      "available_from": "2027-01-16",
+      "available_until": "2027-07-31",
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with two roommates; wants female roommate; no other pets, cat-friendly",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2321323068432487",
+      "posted_at": "Thursday 24 December 2026 at 12:05",
+      "first_scraped_at": "2026-12-24T20:06:04.687115+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in Harlem W 114th st Hi! I am looking for a female roommate to take over my lease from January",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29444492768553529",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3690,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-02-01",
+      "available_until": "2027-12-31",
+      "unit_config": "2B1B + den/flex",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "trash_included",
+        "water_included"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Newport Parkside East",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29444492768553529",
+      "posted_at": "Thursday 24 December 2026 at 11:33",
+      "first_scraped_at": "2026-12-24T20:06:04.687115+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Parkside East, available end Jan Feb 1 3 options: 1. Whole apartment lease takeover $3690/month incl trash and water, 2",
       "group_id": "765841576845364"
     }
   ]
