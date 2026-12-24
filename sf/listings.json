@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T15:06:18.623892",
-  "count": 5238,
+  "updated_at": "2026-12-23T16:08:37.411431",
+  "count": 5239,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -174608,6 +174608,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "bath in Chinatown (both rooms available) Hi neighbors! My roommate and I are looking for someone to take over our",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2846725172389953",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1800,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2846725172389953",
+      "posted_at": "Wednesday 23 December 2026 at 15:49",
+      "first_scraped_at": "2026-12-24T00:00:03.629889+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "super close to campus! ONE BEDROOM available within this two bedroom apartment, is a Spring sublet! Includes: Double bed with",
+      "group_id": "128476910881473"
     }
   ]
 }

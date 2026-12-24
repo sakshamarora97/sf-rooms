@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-23T15:06:18.623892",
-  "count": 4503,
+  "updated_at": "2026-12-23T16:08:37.411431",
+  "count": 4504,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -143457,6 +143457,42 @@
       "first_scraped_at": "2026-12-23T21:00:03.924284+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "STUDIO OR 1-BEDROOM APARTMENT IN SAN FRANCISCO! Hey everyone! I\u2019m a working professional currently looking for a new place to",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4840792109489124",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 950,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "3B",
+        "4B",
+        "house",
+        "flat",
+        "private_room",
+        "shared_room"
+      ],
+      "preferred_neighborhoods": [
+        "Potrero Hill",
+        "Dogpatch"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Co-ed group; women founders welcome",
+      "reason": null,
+      "age": null,
+      "bio": "Two friends are seeking to co-sign a house or flat with a group of founders and tech builders.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4840792109489124",
+      "posted_at": "Wednesday 23 December 2026 at 14:45",
+      "first_scraped_at": "2026-12-24T00:00:03.629889+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "friend and I are putting together a chill co-ed group of 5+ founders and tech builders to co-sign a 3-4BR",
       "group_id": "2176716625896699"
     }
   ]
