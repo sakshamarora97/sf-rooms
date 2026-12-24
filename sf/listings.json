@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-24T12:05:58.810995",
-  "count": 5262,
+  "updated_at": "2026-12-24T13:05:07.480444",
+  "count": 5263,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -175382,6 +175382,38 @@
       "first_scraped_at": "2026-12-24T19:00:06.507732+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "HOUSING Jan\u2013June 2 Bed/1 Bath ~$1,575/person Northside My roommates and I are looking for someone to do a lease takeover",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1455849536315289",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1512,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "shared_living_room",
+        "shared_kitchen",
+        "shared_dining_area"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Welcomes exchange and international students",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1455849536315289",
+      "posted_at": "Thursday 24 December 2026 at 12:16",
+      "first_scraped_at": "2026-12-24T21:00:03.307352+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Sublease Room Available My roommate will be moving out, so I\u2019m looking for someone to take over their room for",
       "group_id": "558742412692677"
     }
   ]
