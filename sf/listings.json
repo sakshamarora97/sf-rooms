@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T12:05:41.803263",
-  "count": 5283,
+  "updated_at": "2026-12-25T13:06:17.300701",
+  "count": 5284,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176072,6 +176072,36 @@
       "first_scraped_at": "2026-12-25T19:00:06.970721+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "across from Berkeley Law Available now I\u2019ve moved out and am looking for someone to take over my room at",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1456904609543115",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 800,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": "2027-05-31",
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants female-identifying roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1456904609543115",
+      "posted_at": "Friday 25 December 2026 at 12:48",
+      "first_scraped_at": "2026-12-25T21:00:06.728819+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "LEASE TAKEOVER 1 single ($1500/mo) 1 spot in the double ($800/mo) FEMALE-IDENTIFYING Apartment is on College Ave, 1 min from",
       "group_id": "558742412692677"
     }
   ]
