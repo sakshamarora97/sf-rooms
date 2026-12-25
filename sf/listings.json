@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T13:06:17.300701",
-  "count": 5284,
+  "updated_at": "2026-12-25T14:06:24.593406",
+  "count": 5286,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176102,6 +176102,68 @@
       "first_scraped_at": "2026-12-25T21:00:06.728819+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "LEASE TAKEOVER 1 single ($1500/mo) 1 spot in the double ($800/mo) FEMALE-IDENTIFYING Apartment is on College Ave, 1 min from",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2106522550039316",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "street_parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 men and a daughter part-time; prefers a woman, open to men; has a cat",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2106522550039316",
+      "posted_at": "Friday 25 December 2026 at 13:04",
+      "first_scraped_at": "2026-12-25T22:00:07.449368+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "you looking for a clean and cozy place in the heart of the city (San Francisco) Due to a family",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1456924916207751",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1090,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-08",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "security_cameras"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1456924916207751",
+      "posted_at": "Friday 25 December 2026 at 13:23",
+      "first_scraped_at": "2026-12-25T22:00:07.449368+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Rooms starting at $1,680 Shared Rooms starting at $1,090 GET 1 MONTH FREE ON A 5 MONTH LEASE! Valid 1/8/27\u20135/31/27.",
       "group_id": "558742412692677"
     }
   ]

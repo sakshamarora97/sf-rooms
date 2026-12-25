@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T13:06:17.300701",
-  "count": 4526,
+  "updated_at": "2026-12-25T14:06:24.593406",
+  "count": 4527,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144220,6 +144220,37 @@
       "first_scraped_at": "2026-12-25T20:00:03.755420+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "is Alyssa, 22F, and am a teacher at a school in Emeryville. I\u2019m looking for a room to sublease or",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1456940216206221",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "1B1B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "She is a senior studying biomedical engineering at UC Berkeley and will be there for a summer internship.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1456940216206221",
+      "posted_at": "Friday 25 December 2026 at 13:52",
+      "first_scraped_at": "2026-12-25T22:00:07.449368+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "am looking for a place for my daughter to sublease while she\u2019s in UC Berkeley for a P&G internship this",
       "group_id": "558742412692677"
     }
   ]
