@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T06:06:17.944855",
-  "count": 4522,
+  "updated_at": "2026-12-25T07:06:19.180860",
+  "count": 4525,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144088,6 +144088,106 @@
       "first_scraped_at": "2026-12-25T06:41:35.660255+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "a 35 year old community development professional who is seeking a 6-month lease to a private studio or 1 bedroom",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "29598261589831114",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "private room",
+        "crashpad"
+      ],
+      "preferred_neighborhoods": [
+        "San Bruno",
+        "Millbrae",
+        "South San Francisco",
+        "Burlingame",
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "A newly graduated, SFO-based flight attendant without a car is looking for housing near the airport.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29598261589831114",
+      "posted_at": "Friday 25 December 2026 at 06:09",
+      "first_scraped_at": "2026-12-25T15:00:03.577592+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "Hi everyone! I'm a newly graduated, SFO-based flight attendant looking for a private room or cold-bed crashpad close to the",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4475694842741266",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "2B2B",
+        "full unit"
+      ],
+      "preferred_neighborhoods": [
+        "Mountain View"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "A new college graduate moving to Cupertino to work full time.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4475694842741266",
+      "posted_at": "Friday 25 December 2026 at 03:42",
+      "first_scraped_at": "2026-12-25T15:00:03.577592+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "new college grad moving to work full time in Cupertino. Looking for a 2 bed 2 bath near Mountain View",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4475600046084079",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-22",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Redwood City",
+        "Palo Alto",
+        "San Mateo",
+        "Mountain View",
+        "Sunnyvale"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 24,
+      "bio": "She enjoys exploring the city, trying coffee shops, running, cooking, and meeting new friends. She is moving to start working at a biotech company.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4475600046084079",
+      "posted_at": "Friday 25 December 2026 at 03:42",
+      "first_scraped_at": "2026-12-25T15:00:03.577592+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "bay in late January and looking for a private room Hey everyone, I\u2019m Angie! I\u2019m 24 and moving from Sacramento",
       "group_id": "1511607562483357"
     }
   ]
