@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T10:34:36.448086",
-  "count": 2044,
+  "updated_at": "2026-12-25T11:13:06.144798",
+  "count": 2045,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -63973,6 +63973,40 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Private Room in Jersey City Immediate Move-In Looking for a private room in Jersey City, preferably within walking distance of",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2322365618328232",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1400,
+      "unit_type_wanted": [
+        "2B1B",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Bushwick",
+        "Bed-Stuy",
+        "Crown Heights",
+        "Prospect Lefferts Gardens"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "LGBTQ+",
+      "reason": null,
+      "age": null,
+      "bio": "Two roommates are seeking housing together. One is a high school history teacher and master\u2019s student who enjoys music, museums, shows, thrifting, and cooking; the other works in fashion and enjoys music, books, and shows.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2322365618328232",
+      "posted_at": "Friday 25 December 2026 at 10:32",
+      "first_scraped_at": "2026-12-25T19:06:57.344767+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "2 bed apartment/lease takeover or 3rd roommate hey guys me and my bestie Adrian Figueroa are looking for a 2",
+      "group_id": "149460102285472"
     }
   ]
 }
