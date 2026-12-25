@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T14:13:33.473592",
-  "count": 6432,
+  "updated_at": "2026-12-25T15:34:47.378283",
+  "count": 6434,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -213855,6 +213855,71 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Available in January Journal Square, Jersey City Looking for someone to take over my lease! Stunning, spacious 1-bedroom, 1-bathroom apartment",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29457029240633215",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 900,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29457029240633215",
+      "posted_at": "Friday 25 December 2026 at 15:28",
+      "first_scraped_at": "2026-12-25T23:06:35.257802+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Available in Jersey City, NJ! Looking for a single person or a couple to occupy a spacious private master bedroom.",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "28847248098286707",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Lower East Side",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "dishwasher",
+        "courtyard",
+        "elevator",
+        "fitness_center",
+        "in_building_laundry",
+        "running_track"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28847248098286707",
+      "posted_at": "Friday 25 December 2026 at 14:13",
+      "first_scraped_at": "2026-12-25T23:06:35.257802+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "Studio Apartment located between East 3rd street and Avenue D in the lower East Village. Apartment features: Dishwasher Modern floors",
+      "group_id": "812568135514746"
     }
   ]
 }

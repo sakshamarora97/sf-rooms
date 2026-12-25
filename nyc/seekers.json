@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T14:13:33.473592",
-  "count": 2047,
+  "updated_at": "2026-12-25T15:34:47.378283",
+  "count": 2048,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -64074,6 +64074,34 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "a working professional looking for a spacious private bedroom or master bedroom with attached washroom and in-unit laundry in an",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2322481384983322",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2800,
+      "unit_type_wanted": [
+        "2-bedroom apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They both work full-time and have guarantors available.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2322481384983322",
+      "posted_at": "Friday 25 December 2026 at 13:28",
+      "first_scraped_at": "2026-12-25T23:06:35.257802+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "and I are looking for a 2-bedroom apartment with a February 1 move-in. Budget: $2,800/month max, including utilities Location: Anywhere",
+      "group_id": "149460102285472"
     }
   ]
 }
