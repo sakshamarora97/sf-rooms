@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T11:13:06.144798",
-  "count": 6422,
+  "updated_at": "2026-12-25T12:11:53.857615",
+  "count": 6424,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -213536,6 +213536,70 @@
       "first_scraped_at": "2026-12-25T19:06:57.344767+00:00",
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "with Skyline Views $4,450/mo, No Fee. Available Dec 28. One-bedroom with in-unit washer/dryer and a dishwasher in a full-service East",
+      "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "29455605207442285",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 550,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "backyard"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29455605207442285",
+      "posted_at": "Friday 25 December 2026 at 11:56",
+      "first_scraped_at": "2026-12-25T20:05:46.654127+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Street, Jersey City, New Jersey, 07307 Room Amenities Rent: Room 1: $650 Room 2 $1100 month (2 people can stay)",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "28845762755101908",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 3295,
+      "neighborhood": "Hell's Kitchen",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "dishwasher",
+        "wine_cooler",
+        "laundry_in_building",
+        "virtual_doorman"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28845762755101908",
+      "posted_at": "Friday 25 December 2026 at 10:36",
+      "first_scraped_at": "2026-12-25T20:05:46.654127+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "Hell's Kitchen $3,295/mo 1-Bed, No Fee. This One Won't Sit. Renovated 1-bedroom in the heart of Hell's Kitchen Midtown West,",
       "group_id": "812568135514746"
     }
   ]
