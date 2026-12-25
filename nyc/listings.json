@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T07:12:10.969848",
-  "count": 6408,
+  "updated_at": "2026-12-25T08:12:03.436166",
+  "count": 6410,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -213090,6 +213090,72 @@
       "first_scraped_at": "2026-12-25T15:06:24.508732+00:00",
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Lincoln Pl #1A, Crown Heights, Brooklyn $3,000/mo 1 bed 1 bath duplex No broker fee Available Dec 31 Large living",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2322211811676946",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 875,
+      "neighborhood": "Sunset Park",
+      "area": "Brooklyn",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-31",
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "air_conditioner"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Prefers vegetarian roommates",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2322211811676946",
+      "posted_at": "Friday 25 December 2026 at 07:34",
+      "first_scraped_at": "2026-12-25T16:06:38.517339+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Sunset Park, Brooklyn Jan 1st to July 31st 2027 Room 1 $975/month Fully furnished with bed frame, mattress, standing table,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1055413866929289",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 4695,
+      "neighborhood": "Bushwick",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "private_outdoor_space",
+        "in_unit_laundry",
+        "central_air",
+        "dishwasher",
+        "gym",
+        "rooftop",
+        "bike_storage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": "727 Knickerbocker Avenue",
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1055413866929289",
+      "posted_at": "Friday 25 December 2026 at 07:18",
+      "first_scraped_at": "2026-12-25T16:06:38.517339+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Bath Apartment 727 Knickerbocker Ave, Brooklyn, NY 11221, United States Luxury 3 Bed 2 Bath Apartment A seven-room 3-bedroom in",
       "group_id": "312692887868061"
     }
   ]
