@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T11:06:52.286630",
-  "count": 4525,
+  "updated_at": "2026-12-25T12:05:41.803263",
+  "count": 4526,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144189,6 +144189,38 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "bay in late January and looking for a private room Hey everyone, I\u2019m Angie! I\u2019m 24 and moving from Sacramento",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1456879206212322",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Emeryville",
+        "South Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 22,
+      "bio": "They are a teacher at a school in Emeryville and are looking for housing in the area.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1456879206212322",
+      "posted_at": "Friday 25 December 2026 at 12:02",
+      "first_scraped_at": "2026-12-25T20:00:03.755420+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "is Alyssa, 22F, and am a teacher at a school in Emeryville. I\u2019m looking for a room to sublease or",
+      "group_id": "558742412692677"
     }
   ]
 }
