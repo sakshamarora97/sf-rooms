@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T15:06:30.370707",
-  "count": 5291,
+  "updated_at": "2026-12-25T16:06:28.147993",
+  "count": 5293,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176334,6 +176334,65 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "my room in the Richmond Jan 15 through June, possible extension. $1850/month includes utilities. Furnished. Master bedroom in a 4",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "29599428386381101",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a female student and a cat; LGBTQ+ friendly; pets OK",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29599428386381101",
+      "posted_at": "Friday 25 December 2026 at 10:52",
+      "first_scraped_at": "2026-12-26T00:00:06.487194+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "for a second person to fill in a furnished room in a 2 bed/2 bath apartment with a female student!",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2106594156698822",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Rincon Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2106594156698822",
+      "posted_at": "Friday 25 December 2026 at 15:21",
+      "first_scraped_at": "2026-12-26T00:00:06.487194+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking for a roommate to share a beautiful 2 bed 2 bath apartment in a Rincon Hill condo complex (3rd",
+      "group_id": "242765489748374"
     }
   ]
 }
