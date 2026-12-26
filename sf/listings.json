@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T21:06:25.187720",
-  "count": 5295,
+  "updated_at": "2026-12-25T22:06:13.268312",
+  "count": 5296,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176451,6 +176451,36 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Male Flatmate Private Bed Bath 2B2B Milpitas, CA Hi everyone! I'm looking for a flatmate (preferably male) to occupy the",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1457203359513240",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "short_term",
+      "rent": 1350,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "BART"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1457203359513240",
+      "posted_at": "Friday 25 December 2026 at 21:25",
+      "first_scraped_at": "2026-12-26T06:00:02.214284+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Room in Berkeley, 4 Min Walk to BART and 25 Min Direct to SF ($1,350 per month) Spacious, sun filled",
+      "group_id": "558742412692677"
     }
   ]
 }
