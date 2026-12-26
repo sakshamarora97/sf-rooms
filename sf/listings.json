@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T14:05:30.980686",
-  "count": 5308,
+  "updated_at": "2026-12-26T15:05:54.329058",
+  "count": 5310,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176863,6 +176863,66 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "available January 1 $1,995/month Hi everyone, I have a spacious studio available starting January 1 on Blake Street in Southside",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4844622135772788",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1100,
+      "neighborhood": "Richmond District",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-02-01",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 4,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 4 girls",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4844622135772788",
+      "posted_at": "Saturday 26 December 2026 at 13:38",
+      "first_scraped_at": "2026-12-26T23:00:02.632887+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in spacious, sunny room in The Richmond (central), one block from GG Park. Renting for one month- available now through",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29624860977171175",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1800,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Any gender welcome",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29624860977171175",
+      "posted_at": "Saturday 26 December 2026 at 14:15",
+      "first_scraped_at": "2026-12-26T23:00:02.632887+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "looking for someone clean, respectful and easygoing to sublet my unit in a beautiful, modern apartment from the winter through",
+      "group_id": "843764532374203"
     }
   ]
 }
