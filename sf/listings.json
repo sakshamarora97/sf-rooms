@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T20:05:48.239357",
-  "count": 5293,
+  "updated_at": "2026-12-25T21:06:25.187720",
+  "count": 5295,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176393,6 +176393,64 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "looking for a roommate to share a beautiful 2 bed 2 bath apartment in a Rincon Hill condo complex (3rd",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1457160699517506",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1126,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-30",
+      "unit_config": "3B1.5B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with two roommates",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1457160699517506",
+      "posted_at": "Friday 25 December 2026 at 20:16",
+      "first_scraped_at": "2026-12-26T05:00:01.425242+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "someone to take over a lease from Jan 1 May 30 For a single bed room. The apt as a",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4477267902583960",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1860,
+      "neighborhood": "Milpitas",
+      "area": "South Bay",
+      "available_from": "2027-02-07",
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Edge Apartments",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Male; prefers male roommate",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4477267902583960",
+      "posted_at": "Friday 25 December 2026 at 20:42",
+      "first_scraped_at": "2026-12-26T05:00:01.425242+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "Male Flatmate Private Bed Bath 2B2B Milpitas, CA Hi everyone! I'm looking for a flatmate (preferably male) to occupy the",
+      "group_id": "1511607562483357"
     }
   ]
 }

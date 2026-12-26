@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T20:05:48.239357",
-  "count": 4532,
+  "updated_at": "2026-12-25T21:06:25.187720",
+  "count": 4535,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144404,6 +144404,101 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "room for spring semester Hi! My name is Zartosht, 26M, and I will come to Berkeley for exchange as a",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4843619239206411",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": "2027-06-30",
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "private room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "SoMa",
+        "South Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "They are a remote AI Product Manager, clean, respectful, and easygoing, and are already in San Francisco for in-person viewings.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4843619239206411",
+      "posted_at": "Friday 25 December 2026 at 19:19",
+      "first_scraped_at": "2026-12-26T05:00:01.425242+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a remote AI Product Manager and spending the next six months in San Francisco. I\u2019m looking for a furnished sublet",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2106813046676933",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [
+        "Dogpatch",
+        "Potrero Hill",
+        "Mission Bay",
+        "Mission District",
+        "South Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Guy; open to roommates of any gender",
+      "reason": "new_job",
+      "age": 22,
+      "bio": "He is starting a full-time software engineering job in Palo Alto and enjoys outdoor activities, sports, exploring the city, and cultural events. He describes himself as clean, tidy, organized, respectful of shared spaces, and open to befriending roommates while respecting personal space.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2106813046676933",
+      "posted_at": "Friday 25 December 2026 at 20:42",
+      "first_scraped_at": "2026-12-26T05:00:01.425242+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "$2,300/mo Looking for a room or roommates in SF Hey everyone! I\u2019m Rehan, a 22-year-old guy moving back to the",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2106771546681083",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 24,
+      "bio": "She works in tech and recently moved to San Francisco. She works hybrid and enjoys creative projects, exploring new places, and spending time with friends.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2106771546681083",
+      "posted_at": "Friday 25 December 2026 at 20:03",
+      "first_scraped_at": "2026-12-26T05:00:01.425242+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "a private room in SF, Jan 1 move-in Hi! I'm Ana, 24, and I work in tech. I recently moved",
+      "group_id": "242765489748374"
     }
   ]
 }
