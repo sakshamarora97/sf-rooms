@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T15:34:47.378283",
-  "count": 6434,
+  "updated_at": "2026-12-25T16:12:43.808235",
+  "count": 6436,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -213920,6 +213920,75 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "Studio Apartment located between East 3rd street and Avenue D in the lower East Village. Apartment features: Dishwasher Modern floors",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "29457286283940844",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2182,
+      "neighborhood": "Weehawken",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-02-01",
+      "available_until": "2027-08-31",
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "gym",
+        "pool"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29457286283940844",
+      "posted_at": "Friday 25 December 2026 at 16:08",
+      "first_scraped_at": "2026-12-26T00:06:33.104583+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "in Weehawken opens up! It\u2019s a sublease starting from February 1- end of August with option to renew. It\u2019s a",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29456217620714377",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2700,
+      "neighborhood": "Journal Square",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2026-12-31",
+      "available_until": "2027-01-31",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "pool",
+        "rooftop",
+        "concierge",
+        "security",
+        "package_receiving",
+        "residents_lounge",
+        "coworking_space"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Journal Squared",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29456217620714377",
+      "posted_at": "Friday 25 December 2026 at 13:23",
+      "first_scraped_at": "2026-12-26T00:06:33.104583+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Apartment Sublet at Journal Squared Jersey City Looking for a comfortable, luxurious place to stay near NYC? I\u2019m subletting my",
+      "group_id": "765841576845364"
     }
   ]
 }
