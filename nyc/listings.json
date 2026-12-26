@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T06:11:00.843371",
-  "count": 6445,
+  "updated_at": "2026-12-26T07:11:51.080504",
+  "count": 6446,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -214292,6 +214292,40 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "Bath Apartment 75-17 41st Ave, New York, NY 11373, United States Hello.. I\u2019m looking for a roommate (female only) to",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "1056339770170032",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2400,
+      "neighborhood": "Hell's Kitchen",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "doorman",
+        "elevator",
+        "fitness_center",
+        "residents_lounge",
+        "rooftop"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1056339770170032",
+      "posted_at": "Saturday 26 December 2026 at 06:49",
+      "first_scraped_at": "2026-12-26T15:04:38.315937+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Hell's Kitchen Doorman Building ROOMS RENT Master Bedroom (en suite): $2,700/month Middle Bedroom: $2,500/month Flex Room: $2,400/month Total rent: $7,600/month",
+      "group_id": "312692887868061"
     }
   ]
 }
