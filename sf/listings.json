@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T12:06:11.934368",
-  "count": 5305,
+  "updated_at": "2026-12-26T13:06:19.310001",
+  "count": 5306,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176757,6 +176757,43 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "be available now!!! Looking for 3- 6 months! Currently there are 3 tech girls living here $1350located in the sunset",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1457860076114235",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 2100,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-31",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "bike_storage",
+        "rooftop",
+        "air_conditioning",
+        "heat",
+        "private_bathroom",
+        "closet"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Rumi at the King",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1457860076114235",
+      "posted_at": "Saturday 26 December 2026 at 12:58",
+      "first_scraped_at": "2026-12-26T21:00:03.309248+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "AVAILABLE JANUARY IN BERKELEY! RUMI AT THE KING Rent: $2,100/month $99 flat-rate utilities Hi everyone! I\u2019m looking for someone to",
+      "group_id": "558742412692677"
     }
   ]
 }
