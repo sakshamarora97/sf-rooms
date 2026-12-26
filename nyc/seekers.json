@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T08:11:38.963586",
-  "count": 2061,
+  "updated_at": "2026-12-26T09:12:15.665543",
+  "count": 2063,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -64514,6 +64514,74 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "ROOM MOVE-IN BY JANUARY 13 Hi everyone! I\u2019m looking for a clean, comfortable room in a well-maintained and peaceful apartment.",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2323318364899624",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "sublet",
+        "lease"
+      ],
+      "preferred_neighborhoods": [
+        "Washington Heights",
+        "Harlem",
+        "Bronx"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants to live with artists and creators; 420 friendly.",
+      "reason": null,
+      "age": null,
+      "bio": "Works full time and often goes to the gym. Wants to live with other artists and creators.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2323318364899624",
+      "posted_at": "Saturday 26 December 2026 at 09:02",
+      "first_scraped_at": "2026-12-26T17:05:39.504654+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "my name is Mac, ISO a sublet or to sign a lease preferably in Washington heights( or any of the",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2323275728237221",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-27",
+      "move_out_date": "2027-01-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1 bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Lower East Side",
+        "East Village",
+        "Williamsburg",
+        "Bushwick",
+        "Ridgewood"
+      ],
+      "area": "Manhattan",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "A software tech professional from Los Angeles who has lived in NYC previously. They work remotely and describe themselves as clean and respectful.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2323275728237221",
+      "posted_at": "Saturday 26 December 2026 at 08:09",
+      "first_scraped_at": "2026-12-26T17:05:39.504654+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "sublet Dec 27\u2013Jan 31 Hey everyone! Unfortunately, my previously confirmed sublet was canceled at the last minute, so I'm back",
+      "group_id": "149460102285472"
     }
   ]
 }
