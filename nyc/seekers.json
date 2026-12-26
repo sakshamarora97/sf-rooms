@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T09:12:15.665543",
-  "count": 2063,
+  "updated_at": "2026-12-26T10:12:24.066305",
+  "count": 2068,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -64581,6 +64581,159 @@
       "first_scraped_at": "2026-12-26T17:05:39.504654+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "sublet Dec 27\u2013Jan 31 Hey everyone! Unfortunately, my previously confirmed sublet was canceled at the last minute, so I'm back",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2990160188016912",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Newport"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female roommate",
+      "reason": null,
+      "age": null,
+      "bio": "They are a working professional seeking a roommate for a 2B2B apartment, with a vegetarian or eggetarian dietary preference and no flex or converted rooms.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2990160188016912",
+      "posted_at": "Saturday 26 December 2026 at 09:56",
+      "first_scraped_at": "2026-12-26T18:05:31.171569+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "working professional looking for a female roommate for a 2B2B apartment in Newport/Jersey City starting the first week of February.",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2990132484686349",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "A working professional who is clean, responsible, and respectful of shared spaces.",
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2990132484686349",
+      "posted_at": "Saturday 26 December 2026 at 09:25",
+      "first_scraped_at": "2026-12-26T18:05:31.171569+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "a working professional looking for a private room/apartment near the **119 bus route or a PATH station**. My requirements: **Budget:**",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2323336198231174",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": "2027-02-19",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": "other",
+      "age": 25,
+      "bio": "He enjoys cooking new foods, sports, and getting to know new people.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2323336198231174",
+      "posted_at": "Saturday 26 December 2026 at 09:24",
+      "first_scraped_at": "2026-12-26T18:05:31.171569+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "name is Benjamin and I\u2019m looking for a new place after my lease ends Feb 19. I\u2019m looking for roommates",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2323323274899133",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan",
+        "Brooklyn",
+        "Queens"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2323323274899133",
+      "posted_at": "Saturday 26 December 2026 at 09:08",
+      "first_scraped_at": "2026-12-26T18:05:31.171569+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "$2000 in NYC Hey guys. Looking for a sublet in the $2,000 max range. Open to Manhattan, Brooklyn, Queens. Please",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2323323071565820",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 800,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Kensington",
+        "Prospect Lefferts Gardens",
+        "Ridgewood"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "she/her",
+      "reason": null,
+      "age": 27,
+      "bio": "She works full time for the city and describes herself as a clean, easygoing roommate with experience in cooperative housing.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2323323071565820",
+      "posted_at": "Saturday 26 December 2026 at 09:07",
+      "first_scraped_at": "2026-12-26T18:05:31.171569+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "putting out feelers for an available room with an in-building or in-unit washer and a working tub. Budget around 800-1,200/",
       "group_id": "149460102285472"
     }
   ]
