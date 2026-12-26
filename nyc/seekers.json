@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T17:14:00.313902",
-  "count": 2050,
+  "updated_at": "2026-12-25T18:12:54.550566",
+  "count": 2051,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -64164,6 +64164,39 @@
       "first_scraped_at": "2026-12-26T01:06:32.852749+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Accommodation in NYC Dec 28 Jan 2 2 People Hey everyone! My friend and I are looking for an affordable",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2322623791635748",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": 2800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Lower East Side",
+        "East Village",
+        "Financial District",
+        "Gramercy"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "Two 23-year-olds are moving to NYC. They enjoy going out, hosting, and working out, and describe themselves as clean and easygoing.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2322623791635748",
+      "posted_at": "Friday 25 December 2026 at 17:34",
+      "first_scraped_at": "2026-12-26T02:06:02.230687+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "looking for 1-2 roommates ($2.5-$2.8K budget) hii! We are Aparna and Jessica we are 23, and moving to NYC in",
       "group_id": "149460102285472"
     }
   ]
