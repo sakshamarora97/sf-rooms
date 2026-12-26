@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-25T22:13:39.546094",
-  "count": 6443,
+  "updated_at": "2026-12-26T06:11:00.843371",
+  "count": 6445,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -214232,6 +214232,66 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "for $860 in parkside east building (female only) from 11 Feb 2027 Long term fully furnished flex room Dm if",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2322931091605018",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2995,
+      "neighborhood": "NoMad",
+      "area": "Manhattan",
+      "available_from": "2027-01-27",
+      "available_until": "2027-04-02",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "elevator",
+        "in_building_laundry",
+        "internet"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "No pets",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2322931091605018",
+      "posted_at": "Saturday 26 December 2026 at 01:13",
+      "first_scraped_at": "2026-12-26T14:05:07.255949+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Studio Sublet: Furnished, Elevator Utilities Included ($2,995/mo, pro-rated) Spend Feb and March in the Heart of Nomad Manhattan! Available for",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "28848095171535333",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1355,
+      "neighborhood": "Jackson Heights",
+      "area": "Queens",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Wants female roommate; no pets",
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28848095171535333",
+      "posted_at": "Friday 25 December 2026 at 16:31",
+      "first_scraped_at": "2026-12-26T14:05:07.255949+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "Bath Apartment 75-17 41st Ave, New York, NY 11373, United States Hello.. I\u2019m looking for a roommate (female only) to",
+      "group_id": "812568135514746"
     }
   ]
 }
