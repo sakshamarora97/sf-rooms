@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T08:05:12.536080",
-  "count": 5301,
+  "updated_at": "2026-12-26T09:05:34.498733",
+  "count": 5303,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176634,6 +176634,70 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "TAKEOVER The Standard $1000/month Southside, Berkeley hi everyone! i\u2019m urgently looking for a female-identifying person to sublet or take over",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29619973314326608",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": null,
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "air_conditioning",
+        "heating"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29619973314326608",
+      "posted_at": "Saturday 26 December 2026 at 08:03",
+      "first_scraped_at": "2026-12-26T17:00:02.344492+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "in Woodland Hills Private room for rent Private Room for Rent Woodland Hills $1,100/month A cozy private bedroom is available",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2107355553289349",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": 1300,
+      "neighborhood": "Treasure Island",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B2.5B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "parking",
+        "ev_charging"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Quiet, independent, working professional roommates; no pets",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2107355553289349",
+      "posted_at": "Saturday 26 December 2026 at 08:02",
+      "first_scraped_at": "2026-12-26T17:00:02.344492+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in San Francisco today! Ideal commute to SoMa/ FiDi. Rooms available in a townhouse. 20 min bus ride/10 min drive",
+      "group_id": "242765489748374"
     }
   ]
 }
