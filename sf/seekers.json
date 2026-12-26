@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T22:06:13.268312",
-  "count": 4536,
+  "updated_at": "2026-12-26T06:05:01.839959",
+  "count": 4538,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144530,6 +144530,64 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "a private room in SF, Jan 1 move-in Hi! I'm Ana, 24, and I work in tech. I recently moved",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4843673562534312",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-26",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Jose"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male",
+      "reason": "other",
+      "age": 26,
+      "bio": "He is an SJSU alum working in tech in the South Bay. He values cleanliness, cooking, personal space, and a quiet, home-like environment.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4843673562534312",
+      "posted_at": "Friday 25 December 2026 at 20:28",
+      "first_scraped_at": "2026-12-26T14:00:02.312964+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "(26 Male) an SJSU alum working in tech in the South Bay, and I'm looking for my next place. I'm",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4477746989202718",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Wants an all-female apartment; has a cat.",
+      "reason": null,
+      "age": null,
+      "bio": "They are looking for a private room in an all-female apartment and value clean, respectful roommates who maintain clean common spaces.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4477746989202718",
+      "posted_at": "Saturday 26 December 2026 at 03:56",
+      "first_scraped_at": "2026-12-26T14:00:02.312964+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "a Private Room in an All-Female Apartment Hi everyone! I\u2019m looking for a private room in an all-female apartment and",
+      "group_id": "1511607562483357"
     }
   ]
 }
