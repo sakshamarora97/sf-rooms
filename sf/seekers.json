@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T09:05:34.498733",
-  "count": 4538,
+  "updated_at": "2026-12-26T10:05:25.613245",
+  "count": 4540,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144588,6 +144588,65 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "a Private Room in an All-Female Apartment Hi everyone! I\u2019m looking for a private room in an all-female apartment and",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2107437573281147",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-11",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Has no animals",
+      "reason": "relocation",
+      "age": 30,
+      "bio": "He is planning a 3\u20136 month stay near Big Sur to complete bucket-list activities and may attend a retreat. He does DoorDash part-time and has disability income.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2107437573281147",
+      "posted_at": "Saturday 26 December 2026 at 09:43",
+      "first_scraped_at": "2026-12-26T18:00:04.636017+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "bit about me. My name is Ryan, I'm 30 years old. I am looking for a short-term stay. 3 -6",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2107374096620828",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "She is moving to San Francisco for work and describes herself as clean, quiet, and respectful. She will work on-site and be out most of the day.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2107374096620828",
+      "posted_at": "Saturday 26 December 2026 at 08:27",
+      "first_scraped_at": "2026-12-26T18:00:04.636017+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Meghna, moving to San Francisco for work near the Mission Bay area, and I\u2019m looking for a room or sublease",
+      "group_id": "242765489748374"
     }
   ]
 }
