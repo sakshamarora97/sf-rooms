@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T07:04:33.294368",
-  "count": 5299,
+  "updated_at": "2026-12-26T08:05:12.536080",
+  "count": 5301,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176568,6 +176568,72 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "available from Jan 7th Hi everyone, female shared accommodation is available in edge apartments in Milpitas in 2b2b, monthly rent",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4843907012510967",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2200,
+      "neighborhood": "North Beach",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4843907012510967",
+      "posted_at": "Saturday 26 December 2026 at 01:25",
+      "first_scraped_at": "2026-12-26T16:00:05.307805+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "an available room in North Beach from February 1st, 2027. Here\u2019s the details: Room price: $2.2k Move-in Date: February 1st",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1457641946136048",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1000,
+      "neighborhood": "Southside Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-18",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "study_lounge",
+        "social_lounge",
+        "rooftop",
+        "courtyard",
+        "wifi"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "The Standard",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants female-identifying roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1457641946136048",
+      "posted_at": "Saturday 26 December 2026 at 07:42",
+      "first_scraped_at": "2026-12-26T16:00:05.307805+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "TAKEOVER The Standard $1000/month Southside, Berkeley hi everyone! i\u2019m urgently looking for a female-identifying person to sublet or take over",
+      "group_id": "558742412692677"
     }
   ]
 }
