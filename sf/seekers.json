@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-25T17:06:27.994716",
-  "count": 4531,
+  "updated_at": "2026-12-25T18:05:57.471567",
+  "count": 4532,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144372,6 +144372,37 @@
       "first_scraped_at": "2026-12-26T01:00:03.010029+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "a Female roommate for a Shared Space in a Large Shared Room! The room including the kitchen, bathroom, and unit",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1457042566195986",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-08",
+      "move_out_date": "2027-06-01",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 26,
+      "bio": "They are an exchange graduate student coming to Berkeley for spring semester and are currently in Germany.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1457042566195986",
+      "posted_at": "Friday 25 December 2026 at 17:09",
+      "first_scraped_at": "2026-12-26T02:00:04.894889+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "room for spring semester Hi! My name is Zartosht, 26M, and I will come to Berkeley for exchange as a",
       "group_id": "558742412692677"
     }
   ]
