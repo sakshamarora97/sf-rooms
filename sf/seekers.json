@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T18:05:53.539487",
-  "count": 4546,
+  "updated_at": "2026-12-26T19:06:32.195616",
+  "count": 4547,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -144837,6 +144837,35 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "furnished studio/1BR sublet from ~Jan 24, 8\u201310 weeks Hi! I'm relocating from DC to start a job in Sunnyvale in",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1458037932763116",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1458037932763116",
+      "posted_at": "Saturday 26 December 2026 at 18:33",
+      "first_scraped_at": "2026-12-27T03:00:06.863166+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "a studio or one bedroom apartment for Spring 2027 to sublet.",
+      "group_id": "558742412692677"
     }
   ]
 }
