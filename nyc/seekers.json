@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T11:13:52.044186",
-  "count": 2096,
+  "updated_at": "2026-12-27T12:14:56.039283",
+  "count": 2097,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -65618,6 +65618,37 @@
       "first_scraped_at": "2026-12-27T19:05:43.296691+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Angel, and I'm looking for 1-2 roommates to find an apartment with! Ideally, I'd find a 3 bedroom 2 bathroom",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2324458194785641",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-08-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "2-3 bedroom place",
+        "roommate"
+      ],
+      "preferred_neighborhoods": [
+        "New York City"
+      ],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Two friends; wants female or LGBTQ roommate; requires comfort with a cat",
+      "reason": null,
+      "age": null,
+      "bio": "Two friends are looking to move to NYC together and are seeking a third roommate. They want a tidy, mindful housemate.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2324458194785641",
+      "posted_at": "Sunday 27 December 2026 at 11:40",
+      "first_scraped_at": "2026-12-27T20:07:15.358598+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "I are looking for a third roommate to join us in NYC this late August or September 2027! We\u2019re aiming",
       "group_id": "149460102285472"
     }
   ]
