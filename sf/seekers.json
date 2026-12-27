@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T09:04:35.797478",
-  "count": 4554,
+  "updated_at": "2026-12-27T10:07:29.493371",
+  "count": 4556,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145092,6 +145092,77 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "for a room ASAP! I am returning from interning in D.C., and I am looking for a space as I",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4845690158999319",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-28",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "Sunnyvale",
+        "Mountain View",
+        "Palo Alto",
+        "San Jose"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845690158999319",
+      "posted_at": "Sunday 27 December 2026 at 09:39",
+      "first_scraped_at": "2026-12-27T18:00:02.712853+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "studio/1B1B Can take over existing lease or can sign a new lease in San Francisco, Sunnyvale, Mountain View, Palo Alto,",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29628927753431164",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "private bedroom",
+        "shared bathroom",
+        "2B1B",
+        "house"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "Berkeley",
+        "Oakland",
+        "San Leandro"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Gay man",
+      "reason": "relocation",
+      "age": null,
+      "bio": "He works as an RN in healthcare in the East Bay and recently relocated back to the Bay Area from Southern California. He describes himself as quiet, clean, and responsible.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29628927753431164",
+      "posted_at": "Sunday 27 December 2026 at 09:50",
+      "first_scraped_at": "2026-12-27T18:00:02.712853+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "looking for a private bedroom with a shared bathroom, ideally in a 2 bed/1 bath apartment shared with just one",
+      "group_id": "843764532374203"
     }
   ]
 }
