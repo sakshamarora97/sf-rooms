@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T13:15:41.196872",
-  "count": 2097,
+  "updated_at": "2026-12-27T14:14:49.012984",
+  "count": 2099,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -65650,6 +65650,76 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "I are looking for a third roommate to join us in NYC this late August or September 2027! We\u2019re aiming",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29476688025334003",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "apartment",
+        "room",
+        "studio",
+        "1-bedroom"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Bayonne"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": null,
+      "age": null,
+      "bio": "They describe themselves as responsible, clean, and respectful of shared spaces. They are open to roommates or a studio/one-bedroom.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29476688025334003",
+      "posted_at": "Sunday 27 December 2026 at 13:48",
+      "first_scraped_at": "2026-12-27T22:06:44.036791+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "for an apartment or room to rent in the Jersey City/Bayonne area, ideally for the beginning of March. My budget",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1057584350045574",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-25",
+      "move_out_date": "2027-07-05",
+      "budget_min": null,
+      "budget_max": 950,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "Bushwick",
+        "Bed-Stuy",
+        "Crown Heights",
+        "Park Slope",
+        "Prospect Heights",
+        "Sunset Park"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Has no pets; prefers furnished",
+      "reason": "internship",
+      "age": null,
+      "bio": "A French business student coming to NYC for a fashion and media internship near Penn Station. Calm, tidy, and a non-smoker, with guarantors in France.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1057584350045574",
+      "posted_at": "Sunday 27 December 2026 at 13:36",
+      "first_scraped_at": "2026-12-27T22:06:44.036791+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "room in Brooklyn Feb to June 2027 (budget up to $950) Hi! I'm Camille, a French business student coming to",
+      "group_id": "312692887868061"
     }
   ]
 }
