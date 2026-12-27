@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T06:19:30.585808",
-  "count": 6505,
+  "updated_at": "2026-12-27T07:11:54.847129",
+  "count": 6507,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -216217,6 +216217,76 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "61 Grand St, Jersey City If this rental interests you, please share your best contact number Searching for a new",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29473597572309715",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2000,
+      "neighborhood": "Downtown Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": "2028-03-31",
+      "unit_config": null,
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "rooftop",
+        "pool",
+        "gym",
+        "parking",
+        "doorman",
+        "package_lockers"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": "351 Marin",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29473597572309715",
+      "posted_at": "Sunday 27 December 2026 at 06:50",
+      "first_scraped_at": "2026-12-27T15:04:32.104214+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "looking to sublease my apartment at 351 Marin in the heart of Downtown Jersey City (351 Marin Blvd, Jersey City,",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1057300963407246",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2400,
+      "neighborhood": "Long Island City",
+      "area": "Queens",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "gym",
+        "laundry_in_building",
+        "doorman",
+        "mail_room",
+        "residents_lounge"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1057300963407246",
+      "posted_at": "Sunday 27 December 2026 at 06:39",
+      "first_scraped_at": "2026-12-27T15:04:32.104214+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "1-Bathroom in Long Island City (LIC), Queens. ROOMS RENT Bedroom: $2,400/month Flex Room: $2,400/month Total rent: $4,800/month LEASE TERMS Flexible",
+      "group_id": "312692887868061"
     }
   ]
 }
