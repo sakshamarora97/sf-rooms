@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T08:04:54.947619",
-  "count": 5318,
+  "updated_at": "2026-12-27T09:04:35.797478",
+  "count": 5319,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -177210,6 +177210,40 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "private bedroom sublease Hi! I\u2019ve confirmed my study abroad plans for next semester so I am looking for a female-identifying",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2108510393173865",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1360,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "walk_in_closet",
+        "dishwasher",
+        "in_building_laundry",
+        "in_unit_laundry",
+        "video_surveillance"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 women; wants someone at least 26",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108510393173865",
+      "posted_at": "Sunday 27 December 2026 at 08:46",
+      "first_scraped_at": "2026-12-27T17:00:03.699576+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "$1360 I have an open bedroom in a 3 bed split bath in lower nob hill. You\u2019d be living with",
+      "group_id": "242765489748374"
     }
   ]
 }
