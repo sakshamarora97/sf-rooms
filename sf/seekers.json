@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T22:06:49.660409",
-  "count": 4552,
+  "updated_at": "2026-12-27T06:08:29.382896",
+  "count": 4554,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145018,6 +145018,80 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "looking for a fully furnished sublet or room near Dogpatch, (Mission/Bernal Heights, Potrero Hill-ish) for 4 months from the second",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4845305845704417",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Marina",
+        "Cow Hollow",
+        "North Beach",
+        "Russian Hill",
+        "Nob Hill",
+        "Pacific Heights",
+        "Western Addition",
+        "Japantown",
+        "Hayes Valley",
+        "Haight-Ashbury",
+        "Cole Valley",
+        "Richmond District",
+        "Sunset District",
+        "Castro",
+        "Noe Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": null,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": null,
+      "bio": "They are moving from France to join a European company as a founding Go-To-Market hire. They enjoy hiking, want to try surfing, and value both quiet time and social evenings while respecting personal space.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845305845704417",
+      "posted_at": "Sunday 27 December 2026 at 03:43",
+      "first_scraped_at": "2026-12-27T14:00:02.701635+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "C\u00e9lian, I'm French and I'm moving to San Francisco in mid-March 2027 to join a European company as their founding",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4844979929070342",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Richmond"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a chihuahua",
+      "reason": "student",
+      "age": null,
+      "bio": "They are returning from an internship in D.C. and continuing their studies at USF.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4844979929070342",
+      "posted_at": "Saturday 26 December 2026 at 21:17",
+      "first_scraped_at": "2026-12-27T14:00:02.701635+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "for a room ASAP! I am returning from interning in D.C., and I am looking for a space as I",
+      "group_id": "2176716625896699"
     }
   ]
 }
