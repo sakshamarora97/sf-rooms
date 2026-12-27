@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T12:07:10.343889",
-  "count": 4560,
+  "updated_at": "2026-12-27T13:06:35.392437",
+  "count": 4561,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145287,6 +145287,38 @@
       "first_scraped_at": "2026-12-27T20:00:01.320909+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "2027 SF Hello! I\u2019m looking for a sublease from June to August in SF budget is around $1500-$1800 month. Open",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2108649866493251",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-06-01",
+      "move_out_date": "2027-08-15",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "Oakland",
+        "Berkeley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat; prefers a pet-friendly space",
+      "reason": "internship",
+      "age": null,
+      "bio": "They are a current law student spending summer 2027 in San Francisco for an internship. They enjoy concerts, hiking, trying new restaurants, dive bars, and video games.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108649866493251",
+      "posted_at": "Sunday 27 December 2026 at 12:10",
+      "first_scraped_at": "2026-12-27T21:00:02.901534+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "a current law student who will be spending summer 2027 in San Francisco for an internship. I am looking for",
       "group_id": "242765489748374"
     }
   ]

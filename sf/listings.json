@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T12:07:10.343889",
-  "count": 5327,
+  "updated_at": "2026-12-27T13:06:35.392437",
+  "count": 5329,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -177495,6 +177495,66 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "in Nob Hill $1,900 Utilities ASAP Jan 1st Hi everyone! I\u2019m looking for someone to rent a room in a",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2108675573157347",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 866,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "4B1B",
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": 4,
+      "amenities": [
+        "backyard"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants a woman",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108675573157347",
+      "posted_at": "Sunday 27 December 2026 at 12:57",
+      "first_scraped_at": "2026-12-27T21:00:02.901534+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "quiet, beautiful North Berkeley house has a spot available for another woman in our double starting January 1st! The sublease",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2851142121948258",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1102,
+      "neighborhood": "North Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "on_site_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Queer-inclusive household; co-ed living space",
+      "post_url": "https://www.facebook.com/groups/ucberkeleyoffcampushousing/posts/2851142121948258",
+      "posted_at": "Sunday 27 December 2026 at 12:25",
+      "first_scraped_at": "2026-12-27T21:00:02.901534+00:00",
+      "source_group": "UC Berkeley Off-Campus Housing",
+      "search_snippet": "Hey y'all! I'm a recent Cal fall graduate going into the next chapter of my life. I'm looking for someone",
+      "group_id": "128476910881473"
     }
   ]
 }
