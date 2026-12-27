@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T21:23:07.839776",
-  "count": 6501,
+  "updated_at": "2026-12-26T22:23:06.986281",
+  "count": 6502,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -216096,6 +216096,36 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": null,
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29469840599352079",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3707,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": "2027-06-15",
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "natural_light"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Parkside West",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29469840599352079",
+      "posted_at": "Saturday 26 December 2026 at 22:04",
+      "first_scraped_at": "2026-12-27T06:06:54.394287+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Newport, Jersey City Entire apartment or individual bedrooms available! My roommate and I are both moving out of our spacious",
+      "group_id": "765841576845364"
     }
   ]
 }
