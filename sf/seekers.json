@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T13:06:35.392437",
-  "count": 4561,
+  "updated_at": "2026-12-27T14:06:39.423499",
+  "count": 4563,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145320,6 +145320,71 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "a current law student who will be spending summer 2027 in San Francisco for an internship. I am looking for",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4845879152313753",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "roommate",
+        "4B/2B"
+      ],
+      "preferred_neighborhoods": [
+        "Alamo Square"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants clean and communicative roommates",
+      "reason": "relocation",
+      "age": null,
+      "bio": "The seeker is in their 20s, works in tech, and is new to the San Francisco area. They are looking for clean, communicative roommates who would like to explore the city.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845879152313753",
+      "posted_at": "Sunday 27 December 2026 at 13:30",
+      "first_scraped_at": "2026-12-27T22:00:02.913875+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "roommate(s) to join our application for 4B/2B! My roommate and I have toured and are going to sign an apartment",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4845841725650829",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": 2800,
+      "budget_max": 3400,
+      "unit_type_wanted": [
+        "2B2B",
+        "private bedroom",
+        "private bathroom"
+      ],
+      "preferred_neighborhoods": [
+        "Potrero Hill",
+        "Dogpatch",
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has two dogs",
+      "reason": "new_job",
+      "age": null,
+      "bio": "He is moving from Boston for a new job in tech and expects to commute to the South Bay three days a week while working from home otherwise. He enjoys running and soccer and hopes to join a run club and meet people.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845841725650829",
+      "posted_at": "Sunday 27 December 2026 at 12:38",
+      "first_scraped_at": "2026-12-27T22:00:02.913875+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "roommate in SF: 2-bed/2-bath, mid-January move-in Hi everyone! I'm Emilio. I'm moving to San Francisco from Boston for a new",
+      "group_id": "2176716625896699"
     }
   ]
 }
