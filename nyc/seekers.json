@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T15:15:46.576666",
-  "count": 2074,
+  "updated_at": "2026-12-26T16:15:44.741335",
+  "count": 2075,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -64916,6 +64916,37 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "name is Edi. I\u2019m currently looking for an apartment and a job out in New York since I have an",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29467489256253880",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Girl; has a senior cat that does not like other cats or dogs",
+      "reason": null,
+      "age": 27,
+      "bio": "She works fully from home and enjoys dinner and drinks, walks, theatre, and pizza nights. She hopes to be friends with her roommate but is also comfortable if they are not.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29467489256253880",
+      "posted_at": "Saturday 26 December 2026 at 15:50",
+      "first_scraped_at": "2026-12-27T00:05:53.483082+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "for a female roommate to live in a 2B2B for a Feb or March move in! My budget is around",
+      "group_id": "765841576845364"
     }
   ]
 }

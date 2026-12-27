@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T15:15:46.576666",
-  "count": 6487,
+  "updated_at": "2026-12-26T16:15:44.741335",
+  "count": 6488,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -215643,6 +215643,34 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "your own near Columbus Circle: furnished 1-bedroom, from $4,125 a month on a 12-month stay, utilities separate, no broker fee.",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2323588994872561",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "SoHo",
+      "area": "Manhattan",
+      "available_from": "2026-12-29",
+      "available_until": "2027-01-09",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2323588994872561",
+      "posted_at": "Saturday 26 December 2026 at 15:42",
+      "first_scraped_at": "2026-12-27T00:05:53.483082+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "West Village Private 1-Bedroom Apartment Dec 29 Jan 9 I\u2019m subletting my fully furnished one-bedroom apartment from December 29 to",
+      "group_id": "149460102285472"
     }
   ]
 }
