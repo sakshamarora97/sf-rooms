@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T10:07:29.493371",
-  "count": 5325,
+  "updated_at": "2026-12-27T11:05:37.869803",
+  "count": 5326,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -177433,6 +177433,38 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "2-bedroom apartment in SoMa Rincon Hill Whole furnished 2-bedroom, 1-bath apartment with city views near 568 Folsom St, San Francisco,",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2108597233165181",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1975,
+      "neighborhood": "Chinatown",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": "2027-06-30",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "kitchen",
+        "laundromat_nearby",
+        "internet"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108597233165181",
+      "posted_at": "Sunday 27 December 2026 at 10:48",
+      "first_scraped_at": "2026-12-27T19:00:02.420292+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "$1975/month Feb June 2027 Hi everyone! I\u2019ll be traveling for a few months and looking to sublease my 1 bedroom",
+      "group_id": "242765489748374"
     }
   ]
 }
