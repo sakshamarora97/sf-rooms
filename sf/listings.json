@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T15:05:54.329058",
-  "count": 5310,
+  "updated_at": "2026-12-26T16:05:48.759704",
+  "count": 5311,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176923,6 +176923,39 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "looking for someone clean, respectful and easygoing to sublet my unit in a beautiful, modern apartment from the winter through",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2107689756589262",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1650,
+      "neighborhood": "Union City",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B?",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "central_ac",
+        "central_heating",
+        "garage_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2107689756589262",
+      "posted_at": "Saturday 26 December 2026 at 15:38",
+      "first_scraped_at": "2026-12-27T00:00:02.278902+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "1-bedroom with a private bathroom available for rent in a 2-bedroom unit situated in the heart of Union City, right",
+      "group_id": "242765489748374"
     }
   ]
 }
