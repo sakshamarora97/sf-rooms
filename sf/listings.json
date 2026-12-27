@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-26T16:05:48.759704",
-  "count": 5311,
+  "updated_at": "2026-12-26T17:06:03.887383",
+  "count": 5312,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -176956,6 +176956,43 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "1-bedroom with a private bathroom available for rent in a 2-bedroom unit situated in the heart of Union City, right",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4844652702436398",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3750,
+      "neighborhood": "Potrero Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "large_closets",
+        "gas_fireplace",
+        "deck",
+        "dishwasher",
+        "garbage_disposal",
+        "hardwood_floors",
+        "coin_operated_laundry",
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Pets OK: cats; dogs require inquiry.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4844652702436398",
+      "posted_at": "Saturday 26 December 2026 at 14:21",
+      "first_scraped_at": "2026-12-27T01:00:05.562949+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "ASAP Potrero Hill/Lower Mission $3750/month Updated unit. 2 bedrooms w/ large closets 1 full bath with updated bath tub, tile,",
+      "group_id": "2176716625896699"
     }
   ]
 }
