@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T11:05:37.869803",
-  "count": 5326,
+  "updated_at": "2026-12-27T12:07:10.343889",
+  "count": 5327,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -177464,6 +177464,36 @@
       "first_scraped_at": "2026-12-27T19:00:02.420292+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "$1975/month Feb June 2027 Hi everyone! I\u2019ll be traveling for a few months and looking to sublease my 1 bedroom",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2108633666494871",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1900,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "public_transportation"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108633666494871",
+      "posted_at": "Sunday 27 December 2026 at 11:45",
+      "first_scraped_at": "2026-12-27T20:00:01.320909+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in Nob Hill $1,900 Utilities ASAP Jan 1st Hi everyone! I\u2019m looking for someone to rent a room in a",
       "group_id": "242765489748374"
     }
   ]

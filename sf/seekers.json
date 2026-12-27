@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T11:05:37.869803",
-  "count": 4558,
+  "updated_at": "2026-12-27T12:07:10.343889",
+  "count": 4560,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145224,6 +145224,70 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "an Apartment June 2027 Hey everyone! I\u2019m Anu, and I\u2019m moving to San Francisco in mid to late June 2027",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2108644163160488",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset",
+        "Mission District",
+        "Hayes Valley",
+        "Lower Haight"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Prefers guys; either or a mix works",
+      "reason": "new_job",
+      "age": 25,
+      "bio": "Works as a mechanical engineer in the South Bay on a hybrid schedule. Enjoys outdoor activities, yoga, and going out to bars, concerts, and events; seeks active, fun, sociable roommates.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108644163160488",
+      "posted_at": "Sunday 27 December 2026 at 12:01",
+      "first_scraped_at": "2026-12-27T20:00:01.320909+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "room asap Hey team, My names James! I\u2019m looking for a new spot ASAP. Primarily looking to fill a room",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2108615519830019",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-06-01",
+      "move_out_date": "2027-08-31",
+      "budget_min": 1500,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room",
+        "studio",
+        "1B1B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "They will be a summer intern and are open to any type of housing.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108615519830019",
+      "posted_at": "Sunday 27 December 2026 at 11:15",
+      "first_scraped_at": "2026-12-27T20:00:01.320909+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "2027 SF Hello! I\u2019m looking for a sublease from June to August in SF budget is around $1500-$1800 month. Open",
+      "group_id": "242765489748374"
     }
   ]
 }
