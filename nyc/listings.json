@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-26T19:24:18.482828",
-  "count": 6499,
+  "updated_at": "2026-12-26T20:22:01.096596",
+  "count": 6501,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -216034,6 +216034,68 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "to Owner. Unit 4. Murray Hill apartment! Your partner in every move. For tour requests and questions, DM or text",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "29469070692762403",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": null,
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "gym",
+        "fitness_classes",
+        "pool",
+        "sauna",
+        "game_room"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Xchange",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29469070692762403",
+      "posted_at": "Saturday 26 December 2026 at 20:04",
+      "first_scraped_at": "2026-12-27T04:06:31.665833+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "looking for a roommate to share a 2-bedroom, 2-bath apartment at Xchange in Secaucus, NJ. You\u2019ll have your own bedroom",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1056850140118995",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": 1000,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1056850140118995",
+      "posted_at": "Saturday 26 December 2026 at 19:36",
+      "first_scraped_at": "2026-12-27T04:06:31.665833+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": null,
+      "group_id": "312692887868061"
     }
   ]
 }
