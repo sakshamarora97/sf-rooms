@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T08:12:51.366770",
-  "count": 6511,
+  "updated_at": "2026-12-27T09:12:54.653163",
+  "count": 6512,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -216418,6 +216418,34 @@
       "first_scraped_at": "2026-12-27T16:05:00.278967+00:00",
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "77th for Jan 4-12 Available Jan 4th Jan 12. 1BR 1 queen bed 1 queen sofa bed (max 4 people).",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "1057395506731125",
+      "post_type": "listing",
+      "listing_type": null,
+      "duration_type": null,
+      "rent": 1350,
+      "neighborhood": "Astoria",
+      "area": "Queens",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": null,
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1057395506731125",
+      "posted_at": "Sunday 27 December 2026 at 08:38",
+      "first_scraped_at": "2026-12-27T17:04:40.678187+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": null,
       "group_id": "312692887868061"
     }
   ]
