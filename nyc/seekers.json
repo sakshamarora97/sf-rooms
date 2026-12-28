@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T17:14:54.293817",
-  "count": 2101,
+  "updated_at": "2026-12-27T18:13:31.413635",
+  "count": 2102,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -65784,6 +65784,37 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Room Apartment in Jersey City I'm looking for a place near the Journal Square (JSQ), Grove Street, or Newport PATH",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2324623664769094",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B"
+      ],
+      "preferred_neighborhoods": [
+        "New York City"
+      ],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They are a couple with multiple streams of income and a guarantor. Their current lease ends January 31, 2027.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2324623664769094",
+      "posted_at": "Sunday 27 December 2026 at 16:18",
+      "first_scraped_at": "2026-12-28T02:05:37.888797+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "cats seeking 2k nyc apartment hi! my fianc\u00e9 and i\u2019s lease is ending next month and we\u2019re looking for a",
+      "group_id": "149460102285472"
     }
   ]
 }
