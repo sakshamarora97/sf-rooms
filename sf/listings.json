@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T19:05:58.653539",
-  "count": 5333,
+  "updated_at": "2026-12-27T20:05:56.608879",
+  "count": 5335,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -177675,6 +177675,70 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "Modern 1B/1B at University Park (1709 Shattuck Ave) Moving out and looking for someone to take over my lease! IMMEDIATE",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "2108923986465839",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2500,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": "2027-01-10",
+      "available_until": null,
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "shared_backyard",
+        "in_unit_laundry",
+        "dishwasher",
+        "central_heat"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108923986465839",
+      "posted_at": "Sunday 27 December 2026 at 19:56",
+      "first_scraped_at": "2026-12-28T04:00:07.105362+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Nob Hill! Hi! I have a bedroom in Nob Hill available January 10th in a top floor 2bd2ba by the",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1459045425995700",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": null,
+      "rent": 998,
+      "neighborhood": "Hayward",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "private_bathroom"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1459045425995700",
+      "posted_at": "Sunday 27 December 2026 at 19:29",
+      "first_scraped_at": "2026-12-28T04:00:07.105362+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "with private bath Located in Hayward Hills an upscale safe neighborhood Same zip code 94542 as CSUEB DM for details",
+      "group_id": "558742412692677"
     }
   ]
 }

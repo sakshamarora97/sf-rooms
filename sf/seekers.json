@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T19:05:58.653539",
-  "count": 4570,
+  "updated_at": "2026-12-27T20:05:56.608879",
+  "count": 4571,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145604,6 +145604,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "A PLACE TO RENT JANUARY MOVE-IN Hi everyone! I'm urgently looking for a private, entire apartment, ADU, studio, or small",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4846038292297839",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-10",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "studio",
+        "1 bed"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "San Jose"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Has no pets",
+      "reason": null,
+      "age": null,
+      "bio": "The seeker describes themself as a very clean, non-smoking tenant with a great rental record and no parties.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4846038292297839",
+      "posted_at": "Sunday 27 December 2026 at 16:43",
+      "first_scraped_at": "2026-12-28T04:00:07.105362+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "1 or 2 month sublease. Starting Jan 10. Studio or 1 bed max $3000/mo. Posting anonymous for safety but will",
+      "group_id": "2176716625896699"
     }
   ]
 }
