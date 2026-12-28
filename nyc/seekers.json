@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-28T09:12:59.397374",
-  "count": 2113,
+  "updated_at": "2026-12-28T10:13:58.790478",
+  "count": 2114,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -66174,6 +66174,37 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "I\u2019m 23 and moving to NYC looking for a roommate ASAP for a February 1 lease start. I\u2019m currently working",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1058343636636312",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-10",
+      "move_out_date": "2027-01-22",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1058343636636312",
+      "posted_at": "Monday 28 December 2026 at 08:28",
+      "first_scraped_at": "2026-12-28T18:06:37.900127+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "looking for a short term sublet in NYC from January 10th through January 22nd. I\u2019m flexible on location but would",
+      "group_id": "312692887868061"
     }
   ]
 }
