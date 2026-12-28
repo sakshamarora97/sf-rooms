@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T11:06:42.771166",
-  "count": 5353,
+  "updated_at": "2026-12-28T12:06:15.789801",
+  "count": 5355,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -178319,6 +178319,72 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "looking for someone to transfer my lease to this upcoming Spring semester! The place is 3 bedroom +1bath/1kitchen/1 living room.",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2109649919726579",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1600,
+      "neighborhood": "Treasure Island",
+      "area": "San Francisco",
+      "available_from": "2027-01-02",
+      "available_until": "2027-01-14",
+      "unit_config": "1B1B + den",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "wifi",
+        "study_table",
+        "dining_table",
+        "roof_lounge",
+        "coworking_space",
+        "gym",
+        "lounges"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109649919726579",
+      "posted_at": "Monday 28 December 2026 at 11:55",
+      "first_scraped_at": "2026-12-28T20:00:05.969095+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Entire 1BR/1BA den Jan 2 to 14 $1,600 total Hi everyone! I'm subletting my entire 1 bed, 1 bath apartment",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2109628216395416",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1209,
+      "neighborhood": "Marina",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants female-identifying roommate; lives with two females",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109628216395416",
+      "posted_at": "Monday 28 December 2026 at 11:21",
+      "first_scraped_at": "2026-12-28T20:00:05.969095+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in 3 bed/1 bath apartment in the Marina District, SF Hi everyone! We have 1 room opening up in our",
+      "group_id": "242765489748374"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T11:06:42.771166",
-  "count": 4581,
+  "updated_at": "2026-12-28T12:06:15.789801",
+  "count": 4584,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145938,6 +145938,108 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "to this group. I recently joined because I\u2019m looking to move to Berkeley after this upcoming spring semester. I don\u2019t",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4847207815514220",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Castro",
+        "Duboce Triangle"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 25,
+      "bio": "They are a visual and performing artist and educator who values cleanliness, communication, and mutual respect. They enjoy painting, dancing, coffee, MMA, memes, and spending time in nature.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4847207815514220",
+      "posted_at": "Monday 28 December 2026 at 11:11",
+      "first_scraped_at": "2026-12-28T20:00:05.969095+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "name is Elizabeth. I\u2019m looking to fill a room in an existing lease or to find a sublease. A bit",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2109642343060670",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2026-12-31",
+      "move_out_date": "2027-01-05",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "entire_unit"
+      ],
+      "preferred_neighborhoods": [
+        "Richmond District",
+        "Outer Richmond",
+        "Sunset District",
+        "Pacific Heights",
+        "Marina",
+        "Hayes Valley"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a dog",
+      "reason": null,
+      "age": null,
+      "bio": "The post author is helping a friend find a furnished short-term apartment in San Francisco. The friend will travel with a dog.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109642343060670",
+      "posted_at": "Monday 28 December 2026 at 11:45",
+      "first_scraped_at": "2026-12-28T20:00:05.969095+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "sublet Dec 31 Jan 5 Hi everyone! I\u2019m helping a friend find a last-minute furnished studio or one-bedroom apartment in",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2109642139727357",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-08",
+      "move_out_date": null,
+      "budget_min": 900,
+      "budget_max": 950,
+      "unit_type_wanted": [
+        "private room",
+        "private bathroom"
+      ],
+      "preferred_neighborhoods": [
+        "Daly City",
+        "San Francisco",
+        "Oakland"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 25,
+      "bio": "He/they is a quiet, clean, reliable working professional with steady income.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109642139727357",
+      "posted_at": "Monday 28 December 2026 at 11:45",
+      "first_scraped_at": "2026-12-28T20:00:05.969095+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Bath Move-in by Jan 8 (budget $900-950) Hello, I am currently looking for a single bedroom wit@h a private bathroom",
+      "group_id": "242765489748374"
     }
   ]
 }
