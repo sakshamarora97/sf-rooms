@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T13:06:18.888511",
-  "count": 4584,
+  "updated_at": "2026-12-28T14:05:42.074938",
+  "count": 4586,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146039,6 +146039,66 @@
       "first_scraped_at": "2026-12-28T20:00:05.969095+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Bath Move-in by Jan 8 (budget $900-950) Hello, I am currently looking for a single bedroom wit@h a private bathroom",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4847292362172432",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-18",
+      "move_out_date": "2027-03-03",
+      "budget_min": 1000,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 24,
+      "bio": "He is coming to San Francisco for a program downtown. He is easygoing, keeps things clean, and is out most weekdays.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4847292362172432",
+      "posted_at": "Monday 28 December 2026 at 12:28",
+      "first_scraped_at": "2026-12-28T22:00:04.458700+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "private furnished room in SF for 1.5 months Hi! My name is Tim and I'm 24 and from Denmark. I'm",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2109704569721114",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-06-01",
+      "move_out_date": "2027-08-31",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "internship",
+      "age": null,
+      "bio": "They are a couple in their 20s doing summer internships and expect to be in the office most of the week.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109704569721114",
+      "posted_at": "Monday 28 December 2026 at 13:24",
+      "first_scraped_at": "2026-12-28T22:00:04.458700+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "a couple in our 20s looking to sublease a room in San Francisco from June August 2027 we will both",
       "group_id": "242765489748374"
     }
   ]
