@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T17:06:23.355485",
-  "count": 4569,
+  "updated_at": "2026-12-27T18:05:32.788235",
+  "count": 4570,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145572,6 +145572,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Room/Roommate(s) in SF, ASAP Hi! I'm Devica, 26F, moving to San Francisco for a job in tech in FiDi. I'm",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1458967439336832",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "private room",
+        "entire apartment",
+        "ADU",
+        "studio",
+        "small house"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1458967439336832",
+      "posted_at": "Sunday 27 December 2026 at 17:29",
+      "first_scraped_at": "2026-12-28T02:00:02.158267+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "A PLACE TO RENT JANUARY MOVE-IN Hi everyone! I'm urgently looking for a private, entire apartment, ADU, studio, or small",
+      "group_id": "558742412692677"
     }
   ]
 }
