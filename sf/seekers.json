@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T21:08:05.703375",
-  "count": 4575,
+  "updated_at": "2026-12-27T22:07:53.643341",
+  "count": 4576,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145753,6 +145753,44 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "really hoping to find a room to rent for a mid-January move-in. I lost a really close friend and roommate",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2108973523127552",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-24",
+      "move_out_date": "2027-02-05",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "sublet"
+      ],
+      "preferred_neighborhoods": [
+        "Rincon Hill",
+        "South Beach",
+        "Financial District",
+        "SoMa",
+        "North Beach",
+        "Nob Hill",
+        "Russian Hill",
+        "Pacific Heights",
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": null,
+      "bio": "She is visiting from New York to fundraise for her startup, a marketplace for local bakers. She is super clean and has allergies requiring a pet-free, carpet-free space.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2108973523127552",
+      "posted_at": "Sunday 27 December 2026 at 21:05",
+      "first_scraped_at": "2026-12-28T06:00:02.013968+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "sublet for 1-2 weeks! (January 24 February 6) Hi!! I\u2019m Angie, visiting SF from NYC to fundraise for my startup,",
+      "group_id": "242765489748374"
     }
   ]
 }
