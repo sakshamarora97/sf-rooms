@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T21:17:21.604682",
-  "count": 6557,
+  "updated_at": "2026-12-27T22:16:58.325028",
+  "count": 6559,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -217873,6 +217873,69 @@
       "source_group": "Newport Jersey City 07310",
       "search_snippet": "friend: Hey guys, I\u2019m subleasing my room in a 3B2B at *The Foundry* at 300 Communipaw Ave, Jersey City, 07306.",
       "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2324790888085705",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 3500,
+      "neighborhood": "Bed-Stuy",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "hardwood_floors",
+        "high_ceilings",
+        "dishwasher",
+        "microwave"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2324790888085705",
+      "posted_at": "Sunday 27 December 2026 at 20:45",
+      "first_scraped_at": "2026-12-28T06:07:58.377116+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Quincy St #2A, Bed-Stuy, Brooklyn $3,500/mo 2 bed 1 bath Available now Spacious, newly renovated 2-bedroom: hardwood floors, high ceilings,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1057808586689817",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1766,
+      "neighborhood": "Williamsburg",
+      "area": "Brooklyn",
+      "available_from": "2027-03-01",
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "private_backyard"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 1 roommate",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1057808586689817",
+      "posted_at": "Sunday 27 December 2026 at 20:04",
+      "first_scraped_at": "2026-12-28T06:07:58.377116+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Williamsburg 3/1 $1766 3rd roommate needed in Williamsburg 3/1 for $1766 Hello my roommate and I are looking for a",
+      "group_id": "312692887868061"
     }
   ]
 }
