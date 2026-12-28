@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-28T08:14:03.688486",
-  "count": 2112,
+  "updated_at": "2026-12-28T09:12:59.397374",
+  "count": 2113,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -66143,6 +66143,37 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "in Brooklyn or Queens Hello! looking for a 2 bedroom for me and my husband, Brooklyn or Queens Andi and",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2325312374700223",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "East Village",
+        "Lower East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "He is moving to NYC and is clean, laid back, and enjoys going out with friends, working out, exploring the city, and finding new places to eat and drink.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325312374700223",
+      "posted_at": "Monday 28 December 2026 at 08:05",
+      "first_scraped_at": "2026-12-28T17:06:01.759227+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "I\u2019m 23 and moving to NYC looking for a roommate ASAP for a February 1 lease start. I\u2019m currently working",
+      "group_id": "149460102285472"
     }
   ]
 }
