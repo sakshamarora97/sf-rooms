@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T15:06:05.206208",
-  "count": 4563,
+  "updated_at": "2026-12-27T16:06:45.455352",
+  "count": 4566,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145384,6 +145384,91 @@
       "first_scraped_at": "2026-12-27T22:00:02.913875+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "roommate in SF: 2-bed/2-bath, mid-January move-in Hi everyone! I'm Emilio. I'm moving to San Francisco from Boston for a new",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4845981308970204",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-08-15",
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants women roommates; non-smoker",
+      "reason": "internship",
+      "age": null,
+      "bio": "She is moving to San Francisco for a training program at an AI lab. She enjoys baking, crocheting, crafts, reading, girls\u2019 nights out, and jazz bars; she is vegetarian and a non-smoker.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845981308970204",
+      "posted_at": "Sunday 27 December 2026 at 15:39",
+      "first_scraped_at": "2026-12-28T00:00:04.994332+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "furnished room in SF Peninsula: Feb 1 to mid-August 2027 Hi! I'm Weronika. I'm moving to SF for a training",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4845958178972517",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a cat",
+      "reason": null,
+      "age": null,
+      "bio": "The poster is helping a family member look for a place. He has a cat and a lot of books.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845958178972517",
+      "posted_at": "Sunday 27 December 2026 at 15:13",
+      "first_scraped_at": "2026-12-28T00:00:04.994332+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "to this group. I recently joined because I\u2019m helping a family member load for a place for himself, his sweet",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4845882262313442",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-05-29",
+      "move_out_date": "2027-08-31",
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "sublet",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Financial District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": "internship",
+      "age": null,
+      "bio": "A university student will be interning in San Francisco's Financial District this summer.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4845882262313442",
+      "posted_at": "Sunday 27 December 2026 at 13:35",
+      "first_scraped_at": "2026-12-28T00:00:04.994332+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "sublet in SF (June\u2013August) Hi! I'm Rhyen, a student at Fordham University, and I'll be interning in San Francisco's Financial",
       "group_id": "2176716625896699"
     }
   ]
