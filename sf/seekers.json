@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T09:05:56.746546",
-  "count": 4578,
+  "updated_at": "2026-12-28T10:06:32.947684",
+  "count": 4580,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145855,6 +145855,61 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "be relocating back to the Bay Area in early February 2027 and am currently searching for a longer-term housing arrangement.",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29639544902369449",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "separate living space"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "They have a finance and accounting background and describe themselves as responsible, trustworthy, organized, and considerate. They are seeking rent-free accommodation in exchange for house sitting and pet care.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29639544902369449",
+      "posted_at": "Monday 28 December 2026 at 06:24",
+      "first_scraped_at": "2026-12-28T18:00:02.818584+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "planning to move back to the Bay Area in early February 2027. I\u2019m interested in connecting with homeowners who could",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2109559663068938",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Has no kids or pets",
+      "reason": null,
+      "age": null,
+      "bio": "They describe themselves as very clean and respectful.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109559663068938",
+      "posted_at": "Monday 28 December 2026 at 09:42",
+      "first_scraped_at": "2026-12-28T18:00:02.818584+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "am looking room for share and i am don't have kids or pet. I am super clean respect",
+      "group_id": "242765489748374"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T09:05:56.746546",
-  "count": 5347,
+  "updated_at": "2026-12-28T10:06:32.947684",
+  "count": 5349,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -178134,6 +178134,68 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": null,
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4846438185591183",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Dogpatch",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": "2027-11-28",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4846438185591183",
+      "posted_at": "Sunday 27 December 2026 at 23:00",
+      "first_scraped_at": "2026-12-28T18:00:02.818584+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "roommate for 2B2B in the Dogpatch Hi everyone, Im looking for a someone to to take over the lease for",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1457846426115600",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1200,
+      "neighborhood": "San Leandro",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "wifi",
+        "parking",
+        "balcony",
+        "private_entrance"
+      ],
+      "utilities_included": true,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Prefers a female roommate; pets not allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1457846426115600",
+      "posted_at": "Monday 28 December 2026 at 09:16",
+      "first_scraped_at": "2026-12-28T18:00:02.818584+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "$`1,200/month All Utilities Included Female Preferred San Leandro Hills, CA 94578 Available January 1st, 2027 Enjoy a peaceful, clean, and",
+      "group_id": "558742412692677"
     }
   ]
 }
