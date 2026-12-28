@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T08:06:18.117428",
-  "count": 5346,
+  "updated_at": "2026-12-28T09:05:56.746546",
+  "count": 5347,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -178104,6 +178104,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "a private landlady. Fully furnished Private 1B/1B 2B/2B 3B/3B APARTMENT AVAILABLE FOR RENT. I am looking to rent out private",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2109506056407632",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109506056407632",
+      "posted_at": "Monday 28 December 2026 at 08:34",
+      "first_scraped_at": "2026-12-28T17:00:05.994872+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": null,
+      "group_id": "242765489748374"
     }
   ]
 }
