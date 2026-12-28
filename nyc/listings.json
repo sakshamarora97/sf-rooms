@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T20:15:12.192034",
-  "count": 6555,
+  "updated_at": "2026-12-27T21:17:21.604682",
+  "count": 6557,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -217806,6 +217806,73 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "private room Looking for someone to take my room in Kips Bay for 3 weeks, Mar 19 to Apr 10",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2991556587877272",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-08",
+      "available_until": "2027-02-02",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "private_bathroom",
+        "skyline_view"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "Riverside",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2991556587877272",
+      "posted_at": "Sunday 27 December 2026 at 20:47",
+      "first_scraped_at": "2026-12-28T05:08:10.764954+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "Spacious, fully furnished master bedroom in a 2B2B apartment at Riverside, Newport. Dates: January 8 February 2, 2027 (flexible dates)",
+      "group_id": "1138638939835722"
+    },
+    {
+      "listing_id": "2991601957872735",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1075,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "gym",
+        "security_doorman",
+        "gated_residence",
+        "package_room",
+        "outdoor_courtyard"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "The Foundry",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/1138638939835722/posts/2991601957872735",
+      "posted_at": "Sunday 27 December 2026 at 20:46",
+      "first_scraped_at": "2026-12-28T05:08:10.764954+00:00",
+      "source_group": "Newport Jersey City 07310",
+      "search_snippet": "friend: Hey guys, I\u2019m subleasing my room in a 3B2B at *The Foundry* at 300 Communipaw Ave, Jersey City, 07306.",
+      "group_id": "1138638939835722"
     }
   ]
 }
