@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-28T06:13:57.924373",
-  "count": 2106,
+  "updated_at": "2026-12-28T07:13:19.454718",
+  "count": 2107,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -65952,6 +65952,37 @@
       "first_scraped_at": "2026-12-28T14:07:15.223397+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "roommate Near Flatiron, Manhattan Mid Jan Feb $4k budget Hey, I\u2019m Etai, 23, from LA. Looking for a roommate around",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2325239038040890",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Lower East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 23,
+      "bio": "She is moving back to NYC for grad school after working in North Carolina for the past year. She previously lived in the Lower East Side and had a positive roommate experience.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325239038040890",
+      "posted_at": "Monday 28 December 2026 at 06:41",
+      "first_scraped_at": "2026-12-28T15:06:56.944594+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "looking to join a lease/ sublet or find a roomate(s) to apartment hunt with! I\u2019m 23 and moving back to",
       "group_id": "149460102285472"
     }
   ]
