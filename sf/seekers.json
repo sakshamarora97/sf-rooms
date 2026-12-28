@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-27T22:07:53.643341",
-  "count": 4576,
+  "updated_at": "2026-12-28T06:07:09.269219",
+  "count": 4577,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -145790,6 +145790,39 @@
       "first_scraped_at": "2026-12-28T06:00:02.013968+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "sublet for 1-2 weeks! (January 24 February 6) Hi!! I\u2019m Angie, visiting SF from NYC to fundraise for my startup,",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2109071253117779",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2999,
+      "unit_type_wanted": [
+        "apartment",
+        "roommate"
+      ],
+      "preferred_neighborhoods": [
+        "Parkmerced",
+        "Lakeshore",
+        "Outer Sunset"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Wants a pet-friendly roommate; has two cats and a service dog.",
+      "reason": "student",
+      "age": null,
+      "bio": "She is transferring to SFSU next winter and enjoys fitness, swimming, boxing, writing music, and cooking. She describes an early-rising schedule and values a responsible, respectful roommate.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109071253117779",
+      "posted_at": "Sunday 27 December 2026 at 23:38",
+      "first_scraped_at": "2026-12-28T14:00:07.748473+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "names Maddie! I am transferring to SFSU next winter. I am looking for a potential roommate for an off campus",
       "group_id": "242765489748374"
     }
   ]
