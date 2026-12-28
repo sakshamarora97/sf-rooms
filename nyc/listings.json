@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T18:13:31.413635",
-  "count": 6550,
+  "updated_at": "2026-12-27T19:14:18.920949",
+  "count": 6551,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -217645,6 +217645,37 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "in a quiet and clean apartment. Bathroom would only be shared with 1 other person as we have other Bathroom",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "1057747486695927",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3050,
+      "neighborhood": "Crown Heights",
+      "area": "Brooklyn",
+      "available_from": "2027-01-12",
+      "available_until": "2027-08-31",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": false,
+      "roommates_count": 0,
+      "amenities": [
+        "rooftop",
+        "laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1057747486695927",
+      "posted_at": "Sunday 27 December 2026 at 18:31",
+      "first_scraped_at": "2026-12-28T03:06:03.773142+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "CROWN HEIGHTS, BROOKLYN, $3,050 Crown Heights, Brooklyn $3,050/month Available January 12, 2027 Lease takeover No broker fee! Unfurnished. We're looking",
+      "group_id": "312692887868061"
     }
   ]
 }
