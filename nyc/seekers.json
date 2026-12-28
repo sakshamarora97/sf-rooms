@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T15:46:14.934354",
-  "count": 2100,
+  "updated_at": "2026-12-27T16:14:59.226870",
+  "count": 2101,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -65750,6 +65750,39 @@
       "first_scraped_at": "2026-12-27T23:06:10.279480+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "JERSEY CITY MONTH-TO-MONTH LEASE Hi everyone! I\u2019m currently looking for a comfortable place to stay in Jersey City, preferably around",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29477396088596530",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Journal Square",
+        "Downtown Jersey City",
+        "Newport"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29477396088596530",
+      "posted_at": "Sunday 27 December 2026 at 15:57",
+      "first_scraped_at": "2026-12-28T00:06:50.797640+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Room Apartment in Jersey City I'm looking for a place near the Journal Square (JSQ), Grove Street, or Newport PATH",
       "group_id": "765841576845364"
     }
   ]
