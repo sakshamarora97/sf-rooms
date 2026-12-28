@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-27T22:16:58.325028",
-  "count": 2105,
+  "updated_at": "2026-12-28T06:13:57.924373",
+  "count": 2106,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -65921,6 +65921,38 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "a quality furnished sublet in a safe neighborhood of Manhattan. Would love to share a nice apartment with other kind",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2325014394730021",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 4000,
+      "unit_type_wanted": [
+        "roommate",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Flatiron",
+        "Manhattan"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "He is a software engineer who enjoys fitness, golf, occasional weekend outings, and self-improvement. He describes himself as clean and organized and hopes to become friends with a roommate.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325014394730021",
+      "posted_at": "Monday 28 December 2026 at 02:10",
+      "first_scraped_at": "2026-12-28T14:07:15.223397+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "roommate Near Flatiron, Manhattan Mid Jan Feb $4k budget Hey, I\u2019m Etai, 23, from LA. Looking for a roommate around",
+      "group_id": "149460102285472"
     }
   ]
 }
