@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T07:05:56.664551",
-  "count": 4598,
+  "updated_at": "2026-12-29T08:06:09.922735",
+  "count": 4600,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146505,6 +146505,77 @@
       "first_scraped_at": "2026-12-29T15:00:05.038292+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "to San Francisco and I'm looking for a nice room to rent for a couple of days, between the 13th-24th",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29649184551405484",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2850,
+      "unit_type_wanted": [
+        "private room",
+        "apartment",
+        "townhouse",
+        "house",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Hayes Valley",
+        "Embarcadero",
+        "Duboce Triangle",
+        "Castro",
+        "Cole Valley",
+        "West Portal",
+        "Inner Sunset",
+        "Sunset District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "They are an educator who is clean, considerate, communicative, and financially responsible. They enjoy hiking, yoga, dancing, music, exploring the city, and cozy caf\u00e9s.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29649184551405484",
+      "posted_at": "Tuesday 29 December 2026 at 07:55",
+      "first_scraped_at": "2026-12-29T16:00:02.734557+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "\ud835\uddff\ud835\uddfc\ud835\uddfc\ud835\uddfa\ud835\uddfa\ud835\uddee\ud835\ude01\ud835\uddf2 \ud835\ude01\ud835\uddfc \ud835\uddf3\ud835\uddf6\ud835\uddfb\ud835\uddf1 \ud835\uddee \ud835\uddef\ud835\uddf2\ud835\uddee\ud835\ude02\ud835\ude01\ud835\uddf6\ud835\uddf3\ud835\ude02\ud835\uddf9 \ud835\uddf5\ud835\uddfc\ud835\uddfa\ud835\uddf2 \ud835\ude01\ud835\uddfc\ud835\uddf4\ud835\uddf2\ud835\ude01\ud835\uddf5\ud835\uddf2\ud835\uddff \ud835\uddf6\ud835\uddfb \ud835\udde6\ud835\uddd9! Hi everyone! I'm Yueru, an educator currently living in San Francisco.",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2110511752973729",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-10",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "SoMa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 2,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Couple; has a dog",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2110511752973729",
+      "posted_at": "Tuesday 29 December 2026 at 07:43",
+      "first_scraped_at": "2026-12-29T16:00:02.734557+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "looking for a 4 month furnished apartment in the Soma area. Starting Jan 10th to April 31st. It will be",
       "group_id": "242765489748374"
     }
   ]
