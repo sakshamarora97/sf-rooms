@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T18:06:06.480640",
-  "count": 5368,
+  "updated_at": "2026-12-28T19:06:36.984728",
+  "count": 5370,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -178796,6 +178796,70 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Available Oakland Near Lake Merritt January 2027 Looking for someone to take over our spacious 1-bedroom, 1-bathroom apartment starting January",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2109892393035665",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 4000,
+      "neighborhood": "Mission Bay",
+      "area": "San Francisco",
+      "available_from": "2027-01-14",
+      "available_until": "2027-02-24",
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "pool",
+        "secure_package_room"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109892393035665",
+      "posted_at": "Monday 28 December 2026 at 18:21",
+      "first_scraped_at": "2026-12-29T03:00:02.582979+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "for Sublease Mission Bay, SF Looking for someone to sublease my apartment from January 14 February 24! Sub-lease Rent: $4000",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1459969575903285",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": null,
+      "rent": 950,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1459969575903285",
+      "posted_at": "Monday 28 December 2026 at 18:45",
+      "first_scraped_at": "2026-12-29T03:00:02.582979+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "bathroom sublet available $950/person (double) or private single (price negotiable) Fully furnished, unlimited utilities parking included!! Southside 3 min from",
+      "group_id": "558742412692677"
     }
   ]
 }
