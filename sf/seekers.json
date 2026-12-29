@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T09:06:32.858441",
-  "count": 4600,
+  "updated_at": "2026-12-29T10:06:06.894921",
+  "count": 4601,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146577,6 +146577,34 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "looking for a 4 month furnished apartment in the Soma area. Starting Jan 10th to April 31st. It will be",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4847848402116828",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-31",
+      "move_out_date": null,
+      "budget_min": 1600,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 26,
+      "bio": "He works remotely in pharma and periodically spends about a week at a time in an office in South San Francisco. He is looking to move from the East Bay to San Francisco.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4847848402116828",
+      "posted_at": "Monday 28 December 2026 at 23:46",
+      "first_scraped_at": "2026-12-29T18:00:03.586969+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in SF Move-in late January (flexible) Hi everyone I'm Patrick, 26, currently living in the east bay and looking to",
+      "group_id": "2176716625896699"
     }
   ]
 }
