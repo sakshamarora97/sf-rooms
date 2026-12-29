@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T20:07:06.013998",
-  "count": 5373,
+  "updated_at": "2026-12-28T21:07:14.837913",
+  "count": 5375,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -178959,6 +178959,67 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "HEART-CENTERED BERKELEY COMMUNITY HOUSE ON ASHBY AVE Hi there! We\u2019re looking for just the right housemate to join our Ashby",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4847679135467088",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1600,
+      "neighborhood": "Ingleside",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B3B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "street_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4847679135467088",
+      "posted_at": "Monday 28 December 2026 at 20:20",
+      "first_scraped_at": "2026-12-29T05:00:04.388841+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Renovated Ingleside Home $1,600/month Available now: one private bedroom in a renovated 4-bed, 3-bath house in Ingleside, just off Ocean",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2109972336361004",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": 2000,
+      "neighborhood": "Nob Hill",
+      "area": "San Francisco",
+      "available_from": "2027-01-03",
+      "available_until": "2027-02-17",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a working professional in their 20s",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2109972336361004",
+      "posted_at": "Monday 28 December 2026 at 20:14",
+      "first_scraped_at": "2026-12-29T05:00:04.388841+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "traveling from Jan-3 Feb 17 and want to rent out my furnished room in Nobhill. this rate is $2000 per",
+      "group_id": "242765489748374"
     }
   ]
 }
