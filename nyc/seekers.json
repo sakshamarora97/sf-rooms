@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-28T15:15:23.004547",
-  "count": 2121,
+  "updated_at": "2026-12-28T16:15:13.028919",
+  "count": 2123,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -66423,6 +66423,69 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Shree (M/23), and I'm looking for a private room in Manhattan, Newport, Hoboken, or Jersey City. My budget is $1000\u2013$1500",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2325587968005997",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-15",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "sublease"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn",
+        "Manhattan",
+        "Long Island City"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 23,
+      "bio": "He is seeking work in fashion executive assistance and operations after relocating from California. He describes himself as clean, respectful, positive, an early riser, and enjoys music, movies, restaurants, and meeting people.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325587968005997",
+      "posted_at": "Monday 28 December 2026 at 14:37",
+      "first_scraped_at": "2026-12-29T00:06:36.690077+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "name is Michael Gonzales, I'm 23, Full Filipino Asian American, and I'm looking to make the move from Chino Hills,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2325407034690757",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-09-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Brooklyn"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants roommates comfortable with pets at home without financial responsibility for them",
+      "reason": null,
+      "age": 32,
+      "bio": "They are a museum professional who is looking for one or two roommates to share an apartment. They describe themselves as mostly tidy, with occasional ADHD piles.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325407034690757",
+      "posted_at": "Monday 28 December 2026 at 10:03",
+      "first_scraped_at": "2026-12-29T00:06:36.690077+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "SEPTEMBER 1, 2027 MOVE-IN APARTMENT SEARCH. DO YOU WANT ALL THE COZINESS AND COMFORT OF PETS AT HOME WITHOUT ANY",
+      "group_id": "149460102285472"
     }
   ]
 }
