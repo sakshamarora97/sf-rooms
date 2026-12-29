@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T14:06:09.761111",
-  "count": 5396,
+  "updated_at": "2026-12-29T15:05:44.065665",
+  "count": 5397,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -179676,6 +179676,38 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "2027 SUBLEASE: SOUTHSIDE, BERKELEY (Posting on my daughter's behalf) Looking for one female roommate to sublet my half of a",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2110828929608678",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 800,
+      "neighborhood": "Inner Richmond",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2026-12-31",
+      "unit_config": "studio",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "private_bathroom",
+        "private_kitchen",
+        "in_unit_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2110828929608678",
+      "posted_at": "Tuesday 29 December 2026 at 14:38",
+      "first_scraped_at": "2026-12-29T23:00:03.497464+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Room, $800/mo per person, San Francisco, Private Bath Kitchen Shared studio room in San Francisco (Spruce Geary, 94118), available now.",
+      "group_id": "242765489748374"
     }
   ]
 }
