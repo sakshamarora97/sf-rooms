@@ -2234,6 +2234,10 @@
     "lat": 37.3837359,
     "lon": -121.9205071
   },
+  "North San Jose, The Peninsula": {
+    "lat": 37.3896512,
+    "lon": -121.9302449
+  },
   "North Santa Clara, South Bay": {
     "lat": 37.4191065,
     "lon": -121.940442
@@ -3484,6 +3488,11 @@
   "Union City, San Francisco": {
     "lat": 37.5933562,
     "lon": -122.0438609
+  },
+  "Union City, South Bay": {
+    "lat": null,
+    "lon": null,
+    "retries": 1
   },
   "Union District, San Francisco": {
     "lat": 37.7879363,
