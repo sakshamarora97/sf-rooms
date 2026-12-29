@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-29T07:14:32.101417",
-  "count": 6674,
+  "updated_at": "2026-12-29T08:14:11.893253",
+  "count": 6676,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -221661,6 +221661,72 @@
       "first_scraped_at": "2026-12-29T15:06:02.387269+00:00",
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": null,
+      "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "1059238763213466",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 2200,
+      "neighborhood": "Washington Heights",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "open_kitchen",
+        "stainless_steel_refrigerator",
+        "microwave",
+        "hardwood_floors",
+        "closet_space",
+        "elevator"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1059238763213466",
+      "posted_at": "Tuesday 29 December 2026 at 07:18",
+      "first_scraped_at": "2026-12-29T16:06:15.351932+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "Apartment 601 West 163rd St, New York, NY 10032, United States Luxury Studio 1 Bath Apartment A rent-stabilized studio in",
+      "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "28878144781863705",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1800,
+      "neighborhood": "Prospect Heights",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Prefers female; lives with 2 potential female roommates",
+      "post_url": "https://www.facebook.com/groups/812568135514746/posts/28878144781863705",
+      "posted_at": "Monday 28 December 2026 at 17:24",
+      "first_scraped_at": "2026-12-29T16:06:15.351932+00:00",
+      "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
+      "search_snippet": "(pref female) tenant to fill this room in this 3 bedroom 1 bathroom apartment. 1800$ KING SIZED room measuring at",
       "group_id": "812568135514746"
     }
   ]
