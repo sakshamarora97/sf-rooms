@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T13:05:41.491131",
-  "count": 4604,
+  "updated_at": "2026-12-29T14:06:09.761111",
+  "count": 4606,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146696,6 +146696,64 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "private room, studio, or 1-bedroom/1-bath apartment. Location: San Mateo, Foster City, or nearby areas. Housing: Private room, studio, or 1-bedroom.",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4848589638709371",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-07-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 21,
+      "bio": "A student currently attending school in Virginia, originally from Denver, who enjoys outdoor activities. Moving to San Francisco to work as a broker.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4848589638709371",
+      "posted_at": "Tuesday 29 December 2026 at 12:44",
+      "first_scraped_at": "2026-12-29T22:00:03.580920+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "AND APARTMENTS JULY 2027 Hiii my name is Jasper I go by Jazzy!!! I'm 21 and I'm moving to the",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2110797059611865",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-03",
+      "move_out_date": "2027-02-15",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": null,
+      "preferred_neighborhoods": [
+        "North Beach",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 24,
+      "bio": "He is working in an AI data supply and evaluation company in an MTS/Ops role and enjoys hiking, skiing, shooting, off-roading, outdoor activities, and building with AI.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2110797059611865",
+      "posted_at": "Tuesday 29 December 2026 at 13:53",
+      "first_scraped_at": "2026-12-29T22:00:03.580920+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name's Alex and I'm currently looking for a short term lease from January 3rd/4th/5th (the sooner the better) to the",
+      "group_id": "242765489748374"
     }
   ]
 }
