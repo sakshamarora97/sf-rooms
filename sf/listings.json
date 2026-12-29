@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T10:06:06.894921",
-  "count": 5386,
+  "updated_at": "2026-12-29T11:06:05.547931",
+  "count": 5388,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -179355,6 +179355,64 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "have a short term sublet available (January 15 February 27 6 weeks max but flexible within that time window) at",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2110642956293942",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 4000,
+      "neighborhood": "Pacific Heights",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "garden"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2110642956293942",
+      "posted_at": "Tuesday 29 December 2026 at 10:16",
+      "first_scraped_at": "2026-12-29T19:00:02.925718+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "1 Bedroom. Up to 12 month sublease Beautiful ground floor garden furnished one bedroom one bath in Pacific Heights. No",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1460654389168137",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1000,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-04-01",
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Lives with 1 female; wants a woman; no pets allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1460654389168137",
+      "posted_at": "Tuesday 29 December 2026 at 10:33",
+      "first_scraped_at": "2026-12-29T19:00:02.925718+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "SUBLEASE JANUARY 1, 2027 APRIL 1, 2027 3 MONTHS) SEEKING A WOMAN TO SUBLEASE MY ROOM IN A PEACEFUL AND",
+      "group_id": "558742412692677"
     }
   ]
 }
