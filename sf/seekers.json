@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-28T21:07:14.837913",
-  "count": 4589,
+  "updated_at": "2026-12-28T22:08:15.249761",
+  "count": 4591,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146194,6 +146194,74 @@
       "first_scraped_at": "2026-12-29T03:00:02.582979+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Room Female Housemates Walnut creek, Downtown SF Nearby (Move-in Jan 2027) Hi everyone! I am a clean, responsible 22-year-old female",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4847720865462915",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1900,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset",
+        "Central Sunset",
+        "Richmond District",
+        "Lower Nob Hill",
+        "Mission District",
+        "NoPa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 28,
+      "bio": "Works full-time in finance and keeps a steady weekday routine. Describes himself as clean, laid-back, and easygoing, and hopes to be friends with respectful roommates.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4847720865462915",
+      "posted_at": "Monday 28 December 2026 at 21:13",
+      "first_scraped_at": "2026-12-29T06:00:03.207860+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "room ASAP! Hello! My name is Gage and I\u2019m looking to find a new spot to call home in San",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2110036243021280",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-03-01",
+      "move_out_date": "2027-08-31",
+      "budget_min": null,
+      "budget_max": 4000,
+      "unit_type_wanted": [
+        "1B1B",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Palo Alto",
+        "Dogpatch",
+        "Potrero Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "relocation",
+      "age": null,
+      "bio": "A married couple seeking a furnished sublet for a temporary stay, with commute access to the South Bay.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2110036243021280",
+      "posted_at": "Monday 28 December 2026 at 21:49",
+      "first_scraped_at": "2026-12-29T06:00:03.207860+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Dogpatch/Potrero Hill from March July 2027 Hi! My husband and I are looking for a sublet in Palo Alto or",
       "group_id": "242765489748374"
     }
   ]
