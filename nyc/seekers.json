@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-28T16:15:13.028919",
-  "count": 2123,
+  "updated_at": "2026-12-28T17:16:00.833962",
+  "count": 2125,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -66486,6 +66486,67 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "SEPTEMBER 1, 2027 MOVE-IN APARTMENT SEARCH. DO YOU WANT ALL THE COZINESS AND COMFORT OF PETS AT HOME WITHOUT ANY",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2325665654664895",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-07",
+      "move_out_date": "2027-02-28",
+      "budget_min": null,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "private room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Hudson Yards",
+        "Hell's Kitchen",
+        "Midtown"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Prefers an all-male apartment",
+      "reason": "new_job",
+      "age": 21,
+      "bio": "Recently graduated from UT Austin and is moving to NYC for a full-time job. Describes himself as clean, respectful, and easy to live with.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325665654664895",
+      "posted_at": "Monday 28 December 2026 at 16:48",
+      "first_scraped_at": "2026-12-29T01:06:19.046741+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in Manhattan for 7 weeks! (Jan 7 Feb 28) Hey everyone! I'm Ahwar, 21, just graduated from UT Austin and",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29487659574236848",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 999,
+      "unit_type_wanted": [
+        "sublet"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Female; no pets",
+      "reason": null,
+      "age": null,
+      "bio": "She is clean, quiet, works remotely from home, and does not smoke.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29487659574236848",
+      "posted_at": "Monday 28 December 2026 at 16:27",
+      "first_scraped_at": "2026-12-29T01:06:19.046741+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "immediate 1-monthish sublet to start in end of December, <1k with utils included. about me: female, clean, quiet, wfh remote,",
+      "group_id": "765841576845364"
     }
   ]
 }

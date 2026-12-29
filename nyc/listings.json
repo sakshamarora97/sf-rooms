@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-28T16:15:13.028919",
-  "count": 6624,
+  "updated_at": "2026-12-28T17:16:00.833962",
+  "count": 6625,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -219985,6 +219985,44 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "the Upper West Side for $1,040.17 a month, available now Please note: this is one single bed in a room",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2325662277998566",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2300,
+      "neighborhood": "Long Island City",
+      "area": "Queens",
+      "available_from": "2027-01-15",
+      "available_until": "2027-08-31",
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": false,
+      "roommates_count": 0,
+      "amenities": [
+        "private_terrace",
+        "high_ceilings",
+        "stainless_steel_appliances",
+        "dishwasher",
+        "doorman",
+        "gym",
+        "rooftop",
+        "elevator",
+        "laundry_in_building"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2325662277998566",
+      "posted_at": "Monday 28 December 2026 at 16:43",
+      "first_scraped_at": "2026-12-29T01:06:19.046741+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Terrace Long Island City $2,300/month Looking to sublet my studio apartment on the Long Island City waterfront from January 15",
+      "group_id": "149460102285472"
     }
   ]
 }
