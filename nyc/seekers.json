@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-29T21:17:45.664498",
-  "count": 2156,
+  "updated_at": "2026-12-29T22:16:58.892550",
+  "count": 2158,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -67536,6 +67536,65 @@
       "first_scraped_at": "2026-12-30T05:08:17.158450+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "a 2025 Rutgers grad. I work full time and I\u2019m looking for 1 female roommate to find and share an",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2326878457876948",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 2500,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Upper East Side",
+        "Turtle Bay"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He works in finance in Midtown, enjoys board games, cards, and classic rock, and does competitive ballroom dance on weekends.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2326878457876948",
+      "posted_at": "Tuesday 29 December 2026 at 20:59",
+      "first_scraped_at": "2026-12-30T06:07:31.429215+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "name is Chris (23) and am looking for a roommate to split a two-bedroom with a Feb March 1 move-in",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29500202102982595",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29500202102982595",
+      "posted_at": "Tuesday 29 December 2026 at 21:36",
+      "first_scraped_at": "2026-12-30T06:07:31.429215+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Private Room in a Shared Apartment Carteret, NJ Hi everyone! I\u2019m looking for a private bedroom in a shared apartment/house",
       "group_id": "765841576845364"
     }
   ]
