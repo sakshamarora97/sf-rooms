@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T09:18:36.891388",
-  "count": 2164,
+  "updated_at": "2026-12-30T10:14:27.286418",
+  "count": 2166,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -67792,6 +67792,73 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "last minute call from my side Only serious inquiry! Still looking for a 2 BD 2 BA near the Harrison",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2327516297813164",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "roommate"
+      ],
+      "preferred_neighborhoods": [
+        "Upper East Side",
+        "Kips Bay",
+        "Murray Hill",
+        "Brooklyn"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants 1\u20132 roommates around their age.",
+      "reason": null,
+      "age": 27,
+      "bio": "They work full-time and describe themselves as laid-back, friendly, and considerate. They enjoy going out, watching sports, spending time with friends, and quiet nights at home.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327516297813164",
+      "posted_at": "Wednesday 30 December 2026 at 09:05",
+      "first_scraped_at": "2026-12-30T18:07:34.284391+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "a Room or Roommate Manhattan Brooklyn February Move-In Hey everyone! I'm 27 and looking for a room in Manhattan or",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1060281576442518",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "East Village",
+        "West Village",
+        "Kips Bay",
+        "Gramercy"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": null,
+      "age": null,
+      "bio": "Works in finance and enjoys fashion, traveling, museums, and exploring the city. Describes herself as clean and organized and hopes to live with clean, respectful roommates.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1060281576442518",
+      "posted_at": "Wednesday 30 December 2026 at 08:59",
+      "first_scraped_at": "2026-12-30T18:07:34.284391+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "room in the East Village, West Village, Kips Bay, or Gramercy for a February move-in. My budget is around $1,800/month,",
+      "group_id": "312692887868061"
     }
   ]
 }
