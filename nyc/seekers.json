@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T12:14:52.702653",
-  "count": 2168,
+  "updated_at": "2026-12-30T13:14:25.299544",
+  "count": 2170,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -67923,6 +67923,69 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "entire place with own bathroom for a couple in Jersey City or Union City with parking from April 1st June",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2327633087801485",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Midtown",
+        "Murray Hill",
+        "Kips Bay",
+        "Hell's Kitchen",
+        "Chelsea"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 22,
+      "bio": "A graduate moving to NYC and urgently seeking roommates or housing, with a convenient commute to Midtown.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327633087801485",
+      "posted_at": "Wednesday 30 December 2026 at 11:13",
+      "first_scraped_at": "2026-12-30T21:07:44.494381+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "starting Jan 15 Hi everyone! I\u2019m a 22 yo graduate moving to NYC mid january. I\u2019m urgently looking for roommates",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1060436189760390",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-28",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has a pug.",
+      "reason": "new_job",
+      "age": null,
+      "bio": "They are relocating from Colorado for a job at Apple and work in tech support. They enjoy socializing, going out, running, going to the gym, baking, and writing music; they play guitar and piano.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1060436189760390",
+      "posted_at": "Wednesday 30 December 2026 at 12:43",
+      "first_scraped_at": "2026-12-30T21:07:44.494381+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "apartment max $1600 ideally $1400 a month move in January 28 February 1st (flexible on dates) Looking for either solo",
+      "group_id": "312692887868061"
     }
   ]
 }
