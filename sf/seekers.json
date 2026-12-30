@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T06:07:08.432049",
-  "count": 4623,
+  "updated_at": "2026-12-30T07:07:31.282174",
+  "count": 4624,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147303,6 +147303,42 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "know where i can find studio apartments for summer housing?",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "29655993854057887",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2200,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Presidio",
+        "Pacific Heights",
+        "Richmond District",
+        "Hayes Valley",
+        "Nob Hill",
+        "Mission District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommates",
+      "reason": null,
+      "age": null,
+      "bio": "Works in biotech and describes herself as clean, easygoing, and active. Enjoys running, hiking, biking, exploring, tennis, photography, painting, cooking, and reading.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29655993854057887",
+      "posted_at": "Wednesday 30 December 2026 at 06:57",
+      "first_scraped_at": "2026-12-30T15:00:02.952372+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "an Existing Room for Feb/March Hey everyone! I'm Marie, and I'm looking to move sometime in February or March. I'm",
+      "group_id": "843764532374203"
     }
   ]
 }
