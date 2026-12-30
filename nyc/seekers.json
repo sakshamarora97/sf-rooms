@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T13:14:25.299544",
-  "count": 2170,
+  "updated_at": "2026-12-30T14:14:39.030995",
+  "count": 2171,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -67986,6 +67986,47 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "apartment max $1600 ideally $1400 a month move in January 28 February 1st (flexible on dates) Looking for either solo",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2327712584460202",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2300,
+      "unit_type_wanted": [
+        "room",
+        "sublet",
+        "lease takeover"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "East Williamsburg",
+        "Bushwick",
+        "Bed-Stuy",
+        "Greenpoint",
+        "Crown Heights",
+        "Brooklyn Heights",
+        "Clinton Hill",
+        "Lower East Side",
+        "East Village"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": null,
+      "prefs_notes": "Has two cats",
+      "reason": "relocation",
+      "age": 26,
+      "bio": "She is a nurse with 2.5 years of experience in a cardiac cath lab and is searching for a job. She enjoys coffee shops, thrifting, reading, being outdoors, bars, and a calm, tidy home with company.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327712584460202",
+      "posted_at": "Wednesday 30 December 2026 at 13:09",
+      "first_scraped_at": "2026-12-30T22:07:09.626302+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "for Feb 1st move in! hi! my name is CeCe and i\u2019m moving to NYC from Austin, TX in February",
+      "group_id": "149460102285472"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T13:14:25.299544",
-  "count": 6750,
+  "updated_at": "2026-12-30T14:14:39.030995",
+  "count": 6752,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -224125,6 +224125,70 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "service fee (includes utilities, Wi-Fi, cleaning) for a furnished Bedroom in Central Harlem, free from December 31. Full bed, built-in",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2327739337790860",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 4500,
+      "neighborhood": "Upper West Side",
+      "area": "Manhattan",
+      "available_from": "2026-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": false,
+      "roommates_count": null,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327739337790860",
+      "posted_at": "Wednesday 30 December 2026 at 13:51",
+      "first_scraped_at": "2026-12-30T22:07:09.626302+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in UWS LEASE TAKEOVER $4500/mo 1/1/2026 5/31/2027 Looking for 2 people to fill this 2 Bed 1 Bath. Prioritizing roommate",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2327737091124418",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 2725,
+      "neighborhood": "Williamsburg",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry",
+        "elevator",
+        "rooftop",
+        "modern_appliances"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a woman; any gender welcome",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327737091124418",
+      "posted_at": "Wednesday 30 December 2026 at 13:48",
+      "first_scraped_at": "2026-12-30T22:07:09.626302+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "prime Williamsburg $2725/mo Sunny furnished bedroom available in a 2-bedroom, 1-bath apartment in the prime Williamsburg. Newer building with modern",
+      "group_id": "149460102285472"
     }
   ]
 }
