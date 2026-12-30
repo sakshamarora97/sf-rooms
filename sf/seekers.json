@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T15:05:44.065665",
-  "count": 4606,
+  "updated_at": "2026-12-29T16:06:34.188633",
+  "count": 4607,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146754,6 +146754,43 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "name's Alex and I'm currently looking for a short term lease from January 3rd/4th/5th (the sooner the better) to the",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4848703865364615",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-03",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "studio",
+        "1-bedroom",
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Financial District",
+        "SoMa",
+        "South Beach",
+        "Rincon Hill",
+        "Mission Bay",
+        "North Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 26,
+      "bio": "A software engineer moving from Minneapolis to San Francisco for work. Tidy, quiet, and respectful of shared spaces.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4848703865364615",
+      "posted_at": "Tuesday 29 December 2026 at 15:11",
+      "first_scraped_at": "2026-12-30T00:00:03.405604+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Kota, a 26-year-old software engineer moving from Minneapolis to San Francisco for work. I'm looking for a studio small 1-bedroom",
+      "group_id": "2176716625896699"
     }
   ]
 }
