@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T09:06:58.223762",
-  "count": 5427,
+  "updated_at": "2026-12-30T10:07:28.253535",
+  "count": 5428,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -180694,6 +180694,39 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "to takeover a private unit through late April, renewable. It's a 1 bed and 1 bath. Utilities and parking included.",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4849670585267943",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1787,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "rooftop",
+        "courtyard",
+        "bike_storage",
+        "dog_area"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Both roommates are female; wants a female roommate",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4849670585267943",
+      "posted_at": "Wednesday 30 December 2026 at 08:56",
+      "first_scraped_at": "2026-12-30T18:00:02.648083+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "SOMA Hi everyone! Kasey and I (both 23) are looking for a third female roommate, ideally around our age (early",
+      "group_id": "2176716625896699"
     }
   ]
 }
