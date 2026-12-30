@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T06:13:20.297239",
-  "count": 6723,
+  "updated_at": "2026-12-30T07:13:22.320952",
+  "count": 6724,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -223250,6 +223250,49 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "**Master Bedroom, Journal Square, Jersey City** **Shared spot in master bedroom with attached private bathroom** **$650/month Including everything** **PSE&G and",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "1060178436452832",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "pool",
+        "fitness_center",
+        "yoga_studio",
+        "lounge",
+        "game_room",
+        "dog_run",
+        "outdoor_deck",
+        "grilling_stations",
+        "golf_simulator",
+        "attended_lobby",
+        "ev_charging",
+        "bike_storage",
+        "dry_cleaning",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1060178436452832",
+      "posted_at": "Wednesday 30 December 2026 at 06:57",
+      "first_scraped_at": "2026-12-30T15:07:36.876634+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "the World Trade Center NO BROKER FEE 1BR 765 Sq Ft, Downtown Jersey City Luxury Amenities Available Now Live in",
+      "group_id": "312692887868061"
     }
   ]
 }
