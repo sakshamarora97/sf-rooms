@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T11:07:06.130048",
-  "count": 4625,
+  "updated_at": "2026-12-30T12:07:17.870902",
+  "count": 4626,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147370,6 +147370,37 @@
       "first_scraped_at": "2026-12-30T17:00:02.732069+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "RENTAL WANTED PALO ALTO STANFORD AREA Hi everyone! My partner and I are an Italian couple looking for a private",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4849693238599011",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-13",
+      "move_out_date": "2027-05-03",
+      "budget_min": 1300,
+      "budget_max": 1700,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": 26,
+      "bio": "The seeker is interning as an engineer at a startup and will commute to the office 5\u20136 days a week. They describe themselves as clean, easygoing, and considerate, and enjoy running, hiking, and exploring the city.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4849693238599011",
+      "posted_at": "Wednesday 30 December 2026 at 09:19",
+      "first_scraped_at": "2026-12-30T20:00:02.559482+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Siddharth, 26, and I\u2019m looking for a furnished room in SF or near San Mateo from Jan 13 to May",
       "group_id": "2176716625896699"
     }
   ]

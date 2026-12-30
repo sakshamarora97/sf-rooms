@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T11:07:06.130048",
-  "count": 5430,
+  "updated_at": "2026-12-30T12:07:17.870902",
+  "count": 5431,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -180792,6 +180792,43 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "of my boyfriend Jaden Thomas Lease takeover in Hayes Valley!! 101 Polk St 2 bedroom 2 bathroom w/roommate Roommate: 26",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1461697765730466",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 800,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-01-01",
+      "available_until": "2027-07-31",
+      "unit_config": "2B2B",
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "gym",
+        "rooftop",
+        "study_rooms",
+        "lounge",
+        "game_room",
+        "courtyard",
+        "printer"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Identity Logan Park Phase 2",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Wants female-identifying roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1461697765730466",
+      "posted_at": "Wednesday 30 December 2026 at 11:25",
+      "first_scraped_at": "2026-12-30T20:00:02.559482+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "UC BERKELEY SHARED ROOM LEASE TAKEOVER IDENTITY LOGAN PARK PHASE 2 $800/MONTH EFFECTIVE RENT! Hi everyone! I'm looking for a",
+      "group_id": "558742412692677"
     }
   ]
 }
