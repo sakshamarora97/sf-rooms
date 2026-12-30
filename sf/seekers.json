@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T19:06:06.521185",
-  "count": 4612,
+  "updated_at": "2026-12-29T20:08:23.569107",
+  "count": 4615,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -146953,6 +146953,98 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "looking for a room (1500+-)starting January 1st or mid-January, for a long-term stay. I\u2019m looking for a smoke-free place with",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4848907575344244",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-06-30",
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Russian Hill",
+        "North Beach",
+        "Telegraph Hill",
+        "Financial District",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": 22,
+      "bio": "He has lived independently and with roommates in multiple cities and describes himself as clean, easygoing, and respectful of others\u2019 space. He will work extensively in an office, enjoys exploring, trying food spots, occasional DJing, and traveling.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4848907575344244",
+      "posted_at": "Tuesday 29 December 2026 at 19:28",
+      "first_scraped_at": "2026-12-30T04:00:06.781006+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "roommates in SF! (Jan-Jun 27) Hey everyone! I\u2019m Liam, 22, from Germany, moving to SF in mid-January for a six-month",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4848885555346446",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Indian; prefers Indian roommates; vegetarian household",
+      "reason": "new_job",
+      "age": null,
+      "bio": "A software engineer relocating for a new job. They are Indian, vegetarian, clean, respectful, and a working professional.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4848885555346446",
+      "posted_at": "Tuesday 29 December 2026 at 19:01",
+      "first_scraped_at": "2026-12-30T04:00:06.781006+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Private Room in a Vegetarian Household in the San Francisco Bay Area Hi everyone I'm relocating to San Francisco for",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "1459783222588587",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "lease takeover"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": null,
+      "bio": "Searching for a lease takeover on behalf of a friend.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1459783222588587",
+      "posted_at": "Tuesday 29 December 2026 at 19:46",
+      "first_scraped_at": "2026-12-30T04:00:06.781006+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "currently searching for a lease takeover on behalf of a friend. If you have a room available please send me",
+      "group_id": "558742412692677"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-29T19:06:06.521185",
-  "count": 5411,
+  "updated_at": "2026-12-29T20:08:23.569107",
+  "count": 5413,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -180164,6 +180164,72 @@
       "first_scraped_at": "2026-12-30T03:00:04.718050+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "bedroom in El Cerrito 6 min from Downtown Berkeley BART Looking for someone to sublease the other bedroom in my",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2111027382922166",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1315,
+      "neighborhood": "Richmond District",
+      "area": "San Francisco",
+      "available_from": "2027-01-01",
+      "available_until": "2027-03-31",
+      "unit_config": "4B4B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 3,
+      "amenities": [
+        "hardwood_floors",
+        "kitchen",
+        "kitchenette",
+        "deck",
+        "street_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2111027382922166",
+      "posted_at": "Tuesday 29 December 2026 at 19:46",
+      "first_scraped_at": "2026-12-30T04:00:06.781006+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Jan-March in a 4Bd 4Ba $1315/Month Utilities Hi all I\u2019m subleasing my room in a 4Bd 4Ba place in the",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1460681802498729",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1150,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "laundry_in_building",
+        "parking",
+        "bike_storage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Female only; lives with 3 female roommates",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1460681802498729",
+      "posted_at": "Tuesday 29 December 2026 at 19:46",
+      "first_scraped_at": "2026-12-30T04:00:06.781006+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "ATTN: LOOKING FOR ONE FEMALE ROOMMATE. Please do not instant message me. Instead of IM please only call text whatsapp",
       "group_id": "558742412692677"
     }
   ]
