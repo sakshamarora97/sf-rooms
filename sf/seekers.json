@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T12:07:17.870902",
-  "count": 4626,
+  "updated_at": "2026-12-30T13:07:38.676658",
+  "count": 4628,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147402,6 +147402,73 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Siddharth, 26, and I\u2019m looking for a furnished room in SF or near San Mateo from Jan 13 to May",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "29666024386388167",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": "2027-06-01",
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "Daly City",
+        "South San Francisco",
+        "Berkeley",
+        "Oakland"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": "A recent MBA graduate relocating to the Bay Area who describes themself as clean, quiet, and respectful, and is used to living with roommates.",
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29666024386388167",
+      "posted_at": "Wednesday 30 December 2026 at 12:30",
+      "first_scraped_at": "2026-12-30T21:00:02.291044+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "sublet, Jan early June 2027 Move-in: First week of January (flexible) Stay: 3\u20135 months, through early June Budget: around $1,200/month",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "2111784106179827",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "private bathroom"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley",
+        "Emeryville",
+        "Oakland"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Woman; wants female roommates; wants a social household with female young professionals or grad students",
+      "reason": "new_job",
+      "age": 22,
+      "bio": "A recent UCLA graduate starting a hybrid environmental job. She enjoys outdoor activities, cooking, basketball, and other sports, and describes herself as clean but not a neat freak.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2111784106179827",
+      "posted_at": "Wednesday 30 December 2026 at 12:17",
+      "first_scraped_at": "2026-12-30T21:00:02.291044+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name is Sasha, I\u2019m 22 and a recent ucla grad. I\u2019m moving to the bay (preferably Berkeley, Emeryville, possibly Oakland)",
+      "group_id": "242765489748374"
     }
   ]
 }
