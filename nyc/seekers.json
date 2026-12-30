@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T11:14:34.018662",
-  "count": 2167,
+  "updated_at": "2026-12-30T12:14:52.702653",
+  "count": 2168,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -67891,6 +67891,38 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Peter, 24, from the Netherlands, moving to New York this February for a new position at Nasdaq. Looking to move",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29506551472347658",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-04-01",
+      "move_out_date": "2027-06-01",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "entire place"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Union City"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": null,
+      "age": null,
+      "bio": "A couple looking for a room or entire place with a private bathroom and parking.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29506551472347658",
+      "posted_at": "Wednesday 30 December 2026 at 11:29",
+      "first_scraped_at": "2026-12-30T20:07:23.580030+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "entire place with own bathroom for a couple in Jersey City or Union City with parking from April 1st June",
+      "group_id": "765841576845364"
     }
   ]
 }
