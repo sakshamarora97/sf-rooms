@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T08:07:22.133184",
-  "count": 4624,
+  "updated_at": "2026-12-30T09:06:58.223762",
+  "count": 4625,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147339,6 +147339,38 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "an Existing Room for Feb/March Hey everyone! I'm Marie, and I'm looking to move sometime in February or March. I'm",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4849123501989318",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-01-12",
+      "move_out_date": "2027-03-31",
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Palo Alto",
+        "Menlo Park",
+        "Mountain View"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Couple",
+      "reason": "student",
+      "age": null,
+      "bio": "A PhD student is coming to Stanford for a research period with their partner. They describe themselves as quiet, responsible, clean, and respectful tenants, and are flexible about shared accommodation with a private bedroom.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4849123501989318",
+      "posted_at": "Tuesday 29 December 2026 at 23:43",
+      "first_scraped_at": "2026-12-30T17:00:02.732069+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "RENTAL WANTED PALO ALTO STANFORD AREA Hi everyone! My partner and I are an Italian couple looking for a private",
+      "group_id": "2176716625896699"
     }
   ]
 }

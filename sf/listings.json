@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T08:07:22.133184",
-  "count": 5425,
+  "updated_at": "2026-12-30T09:06:58.223762",
+  "count": 5427,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -180630,6 +180630,70 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "2-BEDROOM, 1-BATHROOM APARTMENT $1,650/MONTH UTILITIES INCLUDED Looking for a SHORT-TERM or LONG-TERM roommate in Emeryville Move-in date flexible. Private furnished",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "29657286490595290",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1500,
+      "neighborhood": "Ingleside",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "shared_laundry",
+        "kitchenette",
+        "microwave",
+        "refrigerator",
+        "induction_cooktop"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/843764532374203/posts/29657286490595290",
+      "posted_at": "Wednesday 30 December 2026 at 06:57",
+      "first_scraped_at": "2026-12-30T17:00:02.732069+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
+      "search_snippet": "for Rent Ingleside, SF, 94112 Location: Plymouth Ave x Grafton Ave, Ingleside, SF, 94112 Rent: $1500/month, *Security Deposit (1-month rent):",
+      "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "1461570375743205",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": null,
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1461570375743205",
+      "posted_at": "Wednesday 30 December 2026 at 08:53",
+      "first_scraped_at": "2026-12-30T17:00:02.732069+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "to takeover a private unit through late April, renewable. It's a 1 bed and 1 bath. Utilities and parking included.",
+      "group_id": "558742412692677"
     }
   ]
 }
