@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T10:14:27.286418",
-  "count": 2166,
+  "updated_at": "2026-12-30T11:14:34.018662",
+  "count": 2167,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -67859,6 +67859,38 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "room in the East Village, West Village, Kips Bay, or Gramercy for a February move-in. My budget is around $1,800/month,",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2327605041137623",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "studio"
+      ],
+      "preferred_neighborhoods": [
+        "Greenwich Village",
+        "Upper East Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 24,
+      "bio": "He is moving from the Netherlands for a new position at Nasdaq. He enjoys food, sports, conversations, and exploring new places, and co-founded a ginger liqueur company.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327605041137623",
+      "posted_at": "Wednesday 30 December 2026 at 10:46",
+      "first_scraped_at": "2026-12-30T19:07:11.508794+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Peter, 24, from the Netherlands, moving to New York this February for a new position at Nasdaq. Looking to move",
+      "group_id": "149460102285472"
     }
   ]
 }
