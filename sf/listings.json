@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T08:08:16.000919",
-  "count": 5467,
+  "updated_at": "2026-12-31T09:06:30.028159",
+  "count": 5468,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -181980,6 +181980,43 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "for Rent in San Francisco Please leave your phone number if you'd like additional information. Looking for a place with",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4850984071803261",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 4891,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": "2027-08-16",
+      "unit_config": "2B2B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry",
+        "rooftop",
+        "gym",
+        "courtyard",
+        "secure_entry",
+        "package_lockers",
+        "bike_storage",
+        "dishwasher"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "HQ Apartments",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4850984071803261",
+      "posted_at": "Thursday 31 December 2026 at 08:17",
+      "first_scraped_at": "2026-12-31T17:00:03.134431+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "2B Corner Apartment in West SoMa In-Unit Laundry Rooftop Deck My roommate and I are looking for someone to take",
+      "group_id": "2176716625896699"
     }
   ]
 }
