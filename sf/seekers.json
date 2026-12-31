@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T18:06:33.530984",
-  "count": 4630,
+  "updated_at": "2026-12-30T19:06:26.905366",
+  "count": 4631,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147535,6 +147535,43 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "Anupria. I'm an industrial designer building a health startup here in San Francisco, and I'm looking for my next home.",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2111997419491829",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "lease",
+        "roommate"
+      ],
+      "preferred_neighborhoods": [
+        "Bernal Heights",
+        "Noe Valley",
+        "Mission District",
+        "Castro",
+        "Hayes Valley",
+        "Western Addition",
+        "Duboce Triangle"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants girls as roommates",
+      "reason": null,
+      "age": 22,
+      "bio": "She enjoys exploring food spots, walking in the city, watching football and movies, baking, working out, hiking, and visiting cafes. She will commute to the South Bay five days a week.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2111997419491829",
+      "posted_at": "Wednesday 30 December 2026 at 18:21",
+      "first_scraped_at": "2026-12-31T03:00:02.538304+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name is Anjani (22f), and I'm looking for 1-2 other girls to find a lease near mid Feb/early March in",
+      "group_id": "242765489748374"
     }
   ]
 }

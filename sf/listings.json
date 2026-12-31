@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T18:06:33.530984",
-  "count": 5447,
+  "updated_at": "2026-12-30T19:06:26.905366",
+  "count": 5448,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -181333,6 +181333,36 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "WANTED Double Room (With attached Bathroom) Southside BERKELEY Hi, I'm Kira Chan, a Junior at Berkeley! I am subleasing my",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2111991952825709",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1700,
+      "neighborhood": "Hayes Valley",
+      "area": "San Francisco",
+      "available_from": "2027-01-15",
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "shared_laundry"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 2 females",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2111991952825709",
+      "posted_at": "Wednesday 30 December 2026 at 18:14",
+      "first_scraped_at": "2026-12-31T03:00:02.538304+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "4b Apt in Hayes Valley We are applying to a 4b2ba in Hayes Valley, and looking for someone to join",
+      "group_id": "242765489748374"
     }
   ]
 }
