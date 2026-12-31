@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T14:06:11.879228",
-  "count": 4645,
+  "updated_at": "2026-12-31T15:06:05.772162",
+  "count": 4647,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -148003,6 +148003,76 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "end of feb/early march Hi everyone! I\u2019m looking for a room or roommates in San Francisco. I\u2019m currently living in",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2112970066061231",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "roommates"
+      ],
+      "preferred_neighborhoods": [
+        "North Beach",
+        "Russian Hill"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 22,
+      "bio": "He works as an environmental consultant and enjoys sports, outdoor activities, cooking, and exploring food spots. He is interested in trying a new area.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112970066061231",
+      "posted_at": "Thursday 31 December 2026 at 14:41",
+      "first_scraped_at": "2026-12-31T23:00:02.456580+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "in SF Hey everyone! My name is Ben, I\u2019m 22, and I\u2019m looking for a room or potential roommates in",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2112956582729246",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Mission District",
+        "Potrero Hill",
+        "Bernal Heights",
+        "Noe Valley",
+        "Dogpatch",
+        "Castro",
+        "Inner Sunset",
+        "Inner Richmond",
+        "NoPa"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Woman; wants women roommates",
+      "reason": "relocation",
+      "age": 26,
+      "bio": "She recently moved from Boston and works at a startup in Bayview. She is easygoing and social, enjoys rock climbing, cooking with friends, biking, and learning Spanish.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112956582729246",
+      "posted_at": "Thursday 31 December 2026 at 14:21",
+      "first_scraped_at": "2026-12-31T23:00:02.456580+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Simrun, 26F, I recently moved to San Francisco from Boston and am looking for roommates to apply to apartments together",
+      "group_id": "242765489748374"
     }
   ]
 }
