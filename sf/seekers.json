@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T10:07:45.197951",
-  "count": 4642,
+  "updated_at": "2026-12-31T11:07:29.701346",
+  "count": 4644,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147909,6 +147909,70 @@
       "first_scraped_at": "2026-12-31T18:00:04.967201+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "am moving to SF from Boston in mid January, and I am looking to join an existing lease or find",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4851041481797520",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "apartment"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 26,
+      "bio": "He works a flexible corporate job, likely in-office 3\u20134 days per week. He enjoys biking, running, other sports, cooking, conversation, and keeping shared spaces organized.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4851041481797520",
+      "posted_at": "Thursday 31 December 2026 at 08:58",
+      "first_scraped_at": "2026-12-31T19:00:07.870099+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "looking for 2-3 month apartment anytime Jan-May Hi all! Heading out to SF for a couple months before potentially moving",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2112755376082700",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Russian Hill",
+        "Chinatown",
+        "North Beach",
+        "Telegraph Hill",
+        "Financial District",
+        "Pacific Heights"
+      ],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "He is moving from Colorado to San Francisco for a full-time role at an AI startup. He is clean, tidy, friendly, accommodating, and enjoys sports, working out, socializing, dining out, and exploring the city.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112755376082700",
+      "posted_at": "Thursday 31 December 2026 at 10:12",
+      "first_scraped_at": "2026-12-31T19:00:07.870099+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "roommates starting mid Jan 2027 in SF Hey all! Danny here, 23, currently in Colorado, and moving to SF in",
       "group_id": "242765489748374"
     }
   ]

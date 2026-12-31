@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T10:07:45.197951",
-  "count": 5469,
+  "updated_at": "2026-12-31T11:07:29.701346",
+  "count": 5470,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182047,6 +182047,36 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "name is Fernando! I\u2019m looking for a clean person that will sublease my place it is furnished pet friendly and",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4850785058489829",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2133,
+      "neighborhood": "Hayes Valley",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "in_building_laundry"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants a female roommate",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4850785058489829",
+      "posted_at": "Thursday 31 December 2026 at 05:41",
+      "first_scraped_at": "2026-12-31T19:00:07.870099+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "a 2B1B apartment in Hayes Valley starting February 1st Hi everyone! I\u2019m looking for a new roommate to share my",
+      "group_id": "2176716625896699"
     }
   ]
 }
