@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T11:07:29.701346",
-  "count": 5470,
+  "updated_at": "2026-12-31T12:07:14.778575",
+  "count": 5471,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182076,6 +182076,39 @@
       "first_scraped_at": "2026-12-31T19:00:07.870099+00:00",
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "a 2B1B apartment in Hayes Valley starting February 1st Hi everyone! I\u2019m looking for a new roommate to share my",
+      "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "4851199635115038",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1800,
+      "neighborhood": "Richmond District",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "shared_bathroom",
+        "shared_kitchen",
+        "washer",
+        "dryer"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a son and has a cat and dog",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4851199635115038",
+      "posted_at": "Thursday 31 December 2026 at 10:48",
+      "first_scraped_at": "2026-12-31T20:00:02.914324+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "Private two room attic space for rent in the Richmond district, shared bathroom and kitchen, washer and dryer out back.",
       "group_id": "2176716625896699"
     }
   ]
