@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T20:15:47.949607",
-  "count": 6770,
+  "updated_at": "2026-12-30T21:17:35.281364",
+  "count": 6771,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -224775,6 +224775,38 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "LUXURY 2-BEDROOM FOR RENT IN MIDDLE VILLAGE! Be the first to enjoy this beautifully newly constructed apartment featuring modern finishes,",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "1060679546402721",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3400,
+      "neighborhood": "Upper West Side",
+      "area": "Manhattan",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "hardwood_floors",
+        "fireplace",
+        "bookshelves"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1060679546402721",
+      "posted_at": "Wednesday 30 December 2026 at 19:47",
+      "first_scraped_at": "2026-12-31T05:08:50.983573+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "West 82nd for $3400 Charming 1BR Upper West Side $3,400/month February 1 Move-in 113 West 82nd Street, Apt 2F, New",
+      "group_id": "312692887868061"
     }
   ]
 }
