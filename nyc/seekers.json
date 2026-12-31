@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T16:15:03.438943",
-  "count": 2173,
+  "updated_at": "2026-12-30T17:14:25.023799",
+  "count": 2174,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -68088,6 +68088,41 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "3 bedroom apartment? Rego park queens Call 917 9131761",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2327801737784620",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 3000,
+      "unit_type_wanted": [
+        "room",
+        "2-bedroom apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Gramercy",
+        "East Village",
+        "Kips Bay",
+        "Williamsburg",
+        "Long Island City"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Non-smoker; prefers a pet-free home",
+      "reason": "new_job",
+      "age": 28,
+      "bio": "They are moving to the city for work and are clean, moderately social, and occasionally go out on weekends. They work in an office three to four days a week and exercise regularly, mostly running and rock climbing.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2327801737784620",
+      "posted_at": "Wednesday 30 December 2026 at 15:34",
+      "first_scraped_at": "2026-12-31T01:06:25.751748+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Moving to NYC in late Jan/early Feb, $3000 budget Hi there! I'm moving to NYC in late January or early",
+      "group_id": "149460102285472"
     }
   ]
 }
