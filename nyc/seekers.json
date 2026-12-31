@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-31T07:14:17.800951",
-  "count": 2181,
+  "updated_at": "2026-12-31T08:14:53.266963",
+  "count": 2182,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -68343,6 +68343,40 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "looking for 1-2 female roommates to find and rent an apartment together in Brooklyn. I'm in my 20s and employed",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2328595361038591",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1200,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Williamsburg",
+        "Astoria",
+        "Greenpoint",
+        "Long Island City",
+        "Lower East Side"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants women or LGBTQ+ roommates",
+      "reason": null,
+      "age": 19,
+      "bio": "They work in Times Square and enjoy vintage fashion, movies, and art. They like being out of the house and hope to have a good relationship with roommates.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2328595361038591",
+      "posted_at": "Thursday 31 December 2026 at 07:18",
+      "first_scraped_at": "2026-12-31T16:08:21.664987+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "is Lennon and I\u2019m currently looking for a long term room in Williamsburg, Astoria, Greenpoint, LIC, or LES if possible",
+      "group_id": "149460102285472"
     }
   ]
 }
