@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T22:08:27.802732",
-  "count": 4637,
+  "updated_at": "2026-12-31T06:22:04.062907",
+  "count": 4640,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147759,6 +147759,95 @@
       "first_scraped_at": "2026-12-31T06:00:02.343906+00:00",
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Shraddha P, a hardware engineer looking for a roommate and housing in San Jose, CA. I'm looking to signing a",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2112490369442534",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-17",
+      "move_out_date": "2027-05-31",
+      "budget_min": null,
+      "budget_max": 1300,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": 21,
+      "bio": "They are a French exchange student studying cinema and enjoy movies, music, writing, reading, and swimming. They are visiting San Francisco to explore bookstores and the city.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112490369442534",
+      "posted_at": "Thursday 31 December 2026 at 05:51",
+      "first_scraped_at": "2026-12-31T14:00:02.453285+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name is Ma\u00ebl, I'm 21 (turning 22 in January), and I'm a French exchange student coming to San Francisco to",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2112310756127162",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "2B2B",
+        "ADU"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112310756127162",
+      "posted_at": "Thursday 31 December 2026 at 02:03",
+      "first_scraped_at": "2026-12-31T14:00:02.453285+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "relocate to San Francisco around February/March (flexible on timing) and am starting to look for housing! Ideally, I\u2019m looking for",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4483933808584036",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Sunnyvale"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Lives with two male working professionals",
+      "reason": null,
+      "age": null,
+      "bio": "Two male working professionals are planning to lease a 2B2B apartment and seek one or two people to share it. They describe themselves as clean, quiet, responsible, and non-smokers.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4483933808584036",
+      "posted_at": "Thursday 31 December 2026 at 02:51",
+      "first_scraped_at": "2026-12-31T14:00:02.453285+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "or two people to occupy a room in The Montclaire, Sunnyvale. We are two male working professionals. We are planning",
       "group_id": "1511607562483357"
     }
   ]
