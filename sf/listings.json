@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T09:06:30.028159",
-  "count": 5468,
+  "updated_at": "2026-12-31T10:07:45.197951",
+  "count": 5469,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182017,6 +182017,36 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "2B Corner Apartment in West SoMa In-Unit Laundry Rooftop Deck My roommate and I are looking for someone to take",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2112726442752260",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": null,
+      "neighborhood": null,
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": true,
+      "roommates_count": 0,
+      "amenities": [
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112726442752260",
+      "posted_at": "Thursday 31 December 2026 at 09:44",
+      "first_scraped_at": "2026-12-31T18:00:04.967201+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "name is Fernando! I\u2019m looking for a clean person that will sublease my place it is furnished pet friendly and",
+      "group_id": "242765489748374"
     }
   ]
 }

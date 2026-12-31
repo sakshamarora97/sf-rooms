@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T09:06:30.028159",
-  "count": 4641,
+  "updated_at": "2026-12-31T10:07:45.197951",
+  "count": 4642,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147876,6 +147876,39 @@
       "first_scraped_at": "2026-12-31T16:00:03.241084+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "is Simone, 23, I am from Denver and am looking to move to SF in/after March 2027. I graduated from",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2112693226088915",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Hayes Valley",
+        "North Beach",
+        "Lower Haight"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "relocation",
+      "age": 24,
+      "bio": "He works in manufacturing engineering and enjoys sports, skiing, hiking, cooking, and socializing. He values a clean space and hopes to explore the city with like-minded roommates.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112693226088915",
+      "posted_at": "Thursday 31 December 2026 at 09:11",
+      "first_scraped_at": "2026-12-31T18:00:04.967201+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "am moving to SF from Boston in mid January, and I am looking to join an existing lease or find",
       "group_id": "242765489748374"
     }
   ]
