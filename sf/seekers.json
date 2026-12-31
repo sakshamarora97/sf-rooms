@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T20:07:16.914640",
-  "count": 4632,
+  "updated_at": "2026-12-30T21:08:46.043708",
+  "count": 4636,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147604,6 +147604,132 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Junior at UC Berkeley looking for a sublease near campus from mid January 2027 to mid May (Spring Semester). Ideally",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2112103112814593",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1600,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Inner Sunset",
+        "Sunset District"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "she/her; wants she\u2019s and theys; has an ESA cat",
+      "reason": null,
+      "age": 27,
+      "bio": "She is a freelance photojournalist whose work is mostly in person, with occasional editing at home and an irregular schedule. She is more introverted, values a calm and clean home, and is friendly with roommates while usually keeping to herself.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2112103112814593",
+      "posted_at": "Wednesday 30 December 2026 at 20:54",
+      "first_scraped_at": "2026-12-31T05:00:05.288801+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "rent in SF for Feb $1600ish budget Hi! My name is Juliana (27F, she/her) and I\u2019m looking for a private",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4483524708624946",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 500,
+      "budget_max": 600,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Pinole",
+        "San Pablo",
+        "El Sobrante",
+        "Hercules",
+        "Richmond"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Prefers female roommates",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4483524708624946",
+      "posted_at": "Wednesday 30 December 2026 at 20:08",
+      "first_scraped_at": "2026-12-31T05:00:05.288801+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "Private Room February 2027 Hi everyone! I'm looking for a clean, safe and affordable private room in Pinole, San Pablo,",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4483585485285535",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Sunnyvale"
+      ],
+      "area": "South Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female roommate",
+      "reason": null,
+      "age": null,
+      "bio": null,
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4483585485285535",
+      "posted_at": "Wednesday 30 December 2026 at 20:07",
+      "first_scraped_at": "2026-12-31T05:00:05.288801+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "looking for a female roommate to sublease 1b with shared bath with one more girl) from end of jan 2027",
+      "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4483681395275944",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "house",
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Foster City"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 3,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Three guys.",
+      "reason": "relocation",
+      "age": null,
+      "bio": "Three tech workers in their 20s are moving to the area and looking for additional housemates. They are interested in a furnished four-bedroom, two-bath house and expect to sign a lease together.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4483681395275944",
+      "posted_at": "Wednesday 30 December 2026 at 20:07",
+      "first_scraped_at": "2026-12-31T05:00:05.288801+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "three tech guys in our 20s moving to the area and looking for a fourth. The space we\u2019re interested in",
+      "group_id": "1511607562483357"
     }
   ]
 }
