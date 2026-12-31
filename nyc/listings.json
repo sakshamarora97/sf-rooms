@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-30T18:15:11.295457",
-  "count": 6765,
+  "updated_at": "2026-12-30T19:14:47.514845",
+  "count": 6766,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -224616,6 +224616,36 @@
       "source_group": "New York Apartments, Houses, Rooms For Rent & Roommates",
       "search_snippet": "with Bonus Attic Space $2,500/month Welcome to your new home! This beautifully renovated apartment offers comfort, style, and extra space\u2014perfect",
       "group_id": "812568135514746"
+    },
+    {
+      "listing_id": "1060639526406723",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "Queens Village",
+      "area": "Queens",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "1B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "free parking"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1060639526406723",
+      "posted_at": "Wednesday 30 December 2026 at 18:48",
+      "first_scraped_at": "2026-12-31T03:06:32.070893+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "available queens st Albans area great location free parking all utilities included 15 min from manhattan. $1100 monthly DM if",
+      "group_id": "312692887868061"
     }
   ]
 }
