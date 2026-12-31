@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-30T19:06:26.905366",
-  "count": 4631,
+  "updated_at": "2026-12-30T20:07:16.914640",
+  "count": 4632,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -147572,6 +147572,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "name is Anjani (22f), and I'm looking for 1-2 other girls to find a lease near mid Feb/early March in",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1462003795699863",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-15",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "1B1B",
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "Berkeley"
+      ],
+      "area": "East Bay",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "An EECS junior at UC Berkeley looking for housing for the spring semester.",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1462003795699863",
+      "posted_at": "Wednesday 30 December 2026 at 19:34",
+      "first_scraped_at": "2026-12-31T04:00:06.586304+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Junior at UC Berkeley looking for a sublease near campus from mid January 2027 to mid May (Spring Semester). Ideally",
+      "group_id": "558742412692677"
     }
   ]
 }
