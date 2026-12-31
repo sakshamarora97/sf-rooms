@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-31T12:14:09.076687",
-  "count": 2187,
+  "updated_at": "2026-12-31T13:13:53.381696",
+  "count": 2189,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -68540,6 +68540,73 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "name is Connor Cowart, and I am moving to New Jersey in July 2027 after graduating from Northwestern University. I",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2328943701003757",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-05",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 1800,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Fort Greene",
+        "Clinton Hill",
+        "Boerum Hill",
+        "Carroll Gardens",
+        "Brooklyn Heights",
+        "Park Slope"
+      ],
+      "area": "Brooklyn",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "student",
+      "age": null,
+      "bio": "She is starting a master's in social work at NYU and interning in Downtown Brooklyn. She is moving from San Diego and hopes to be friends with her roommates, while balancing school and work.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2328943701003757",
+      "posted_at": "Thursday 31 December 2026 at 12:26",
+      "first_scraped_at": "2026-12-31T21:05:53.991606+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "starting my master's in social work at NYU and interning in Downtown Brooklyn. I'm looking for a longer term room",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2328940774337383",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-03",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "studio",
+        "room",
+        "work space"
+      ],
+      "preferred_neighborhoods": [
+        "Ridgewood"
+      ],
+      "area": "Queens",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "other",
+      "age": 19,
+      "bio": "They are a designer who makes custom jeans and needs a space to set up a studio for sewing. They are currently unable to book new commissions until they find a space.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2328940774337383",
+      "posted_at": "Thursday 31 December 2026 at 12:22",
+      "first_scraped_at": "2026-12-31T21:05:53.991606+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "in nyc I have to be out of my current space in ridgewood by the 3rd and havent found anywhere",
+      "group_id": "149460102285472"
     }
   ]
 }
