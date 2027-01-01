@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-31T15:14:29.311271",
-  "count": 6816,
+  "updated_at": "2026-12-31T16:14:20.987047",
+  "count": 6818,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226275,6 +226275,74 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Jersey City, NJ Looking for someone to occupy a private room in a spacious and well-maintained 3-bedroom, 2-bathroom apartment. Suitable",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2328860784345382",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1100,
+      "neighborhood": "Ridgewood",
+      "area": "Queens",
+      "available_from": "2027-01-16",
+      "available_until": null,
+      "unit_config": "3B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 2,
+      "amenities": [
+        "dishwasher",
+        "laundry",
+        "gym",
+        "rec_room",
+        "rooftop"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with two male roommates; bed and shared furniture available for takeover",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2328860784345382",
+      "posted_at": "Thursday 31 December 2026 at 11:05",
+      "first_scraped_at": "2027-01-01T00:06:27.064110+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "for my room in a 3BR 1BA January 16th move-in in Ridgewood Queens! Rent is $1,100 before utilities. Photos attached,",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1061620056308670",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2300,
+      "neighborhood": "Williamsburg",
+      "area": "Brooklyn",
+      "available_from": "2027-01-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "dishwasher",
+        "rooftop",
+        "elevator",
+        "laundry",
+        "storage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1061620056308670",
+      "posted_at": "Thursday 31 December 2026 at 15:27",
+      "first_scraped_at": "2027-01-01T00:06:27.064110+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "the sublet didn\u2019t go through! Looking for a roommate- I work sometimes in office and some days at home, this",
+      "group_id": "312692887868061"
     }
   ]
 }
