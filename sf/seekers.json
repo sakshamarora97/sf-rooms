@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T16:06:22.298324",
-  "count": 4648,
+  "updated_at": "2026-12-31T17:06:28.282597",
+  "count": 4650,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -148103,6 +148103,69 @@
       "first_scraped_at": "2027-01-01T00:00:05.135836+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "FRANCISCO DALY CITY PENINSULA Hi everyone! Happy New YEAR!!! My name is Josephine, but I go by Joie. I'm 26,",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2113066396051598",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-25",
+      "move_out_date": null,
+      "budget_min": 2830,
+      "budget_max": 3375,
+      "unit_type_wanted": [
+        "room",
+        "2B2B"
+      ],
+      "preferred_neighborhoods": [
+        "Rincon Hill",
+        "South Beach"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants female roommate",
+      "reason": "new_job",
+      "age": 23,
+      "bio": "She is starting a new job in the Embarcadero area and enjoys restaurants, hiking, going out, relaxing at home, and photography. She is social and hopes to explore the city with a roommate.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2113066396051598",
+      "posted_at": "Thursday 31 December 2026 at 16:57",
+      "first_scraped_at": "2027-01-01T01:00:04.087438+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "roommate! Hi everyone! I'm looking for a female roommate to share a 2 bed 2 bath in Rincon Hill South",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2113052082719696",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "San Mateo"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": "Two people; non-smokers",
+      "reason": null,
+      "age": null,
+      "bio": "Two people who work full-time are looking for two rooms in the same house, from San Francisco to San Mateo.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2113052082719696",
+      "posted_at": "Thursday 31 December 2026 at 16:39",
+      "first_scraped_at": "2027-01-01T01:00:04.087438+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "rooms in the same house, SF to San Mateo. We are two people, non-smokers, no pets, both work full-time. Ready",
       "group_id": "242765489748374"
     }
   ]
