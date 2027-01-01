@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T20:06:03.727348",
-  "count": 5479,
+  "updated_at": "2026-12-31T21:06:34.753063",
+  "count": 5480,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182359,6 +182359,40 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
       "search_snippet": "internet and utilities** Large bedroom with private balcony(9X20 room 5X3 balcony), floor-to-ceiling windows, plenty of sunlight and views of the",
       "group_id": "2176716625896699"
+    },
+    {
+      "listing_id": "2113252602699644",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 770,
+      "neighborhood": "San Jose",
+      "area": "South Bay",
+      "available_from": "2027-01-06",
+      "available_until": "2027-05-06",
+      "unit_config": "2B2B",
+      "room_type": "shared_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "in_unit_laundry",
+        "full_kitchen",
+        "central_ac",
+        "gym",
+        "secure_building"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Avalon at Cahill Park",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 1 student; all-guys apartment",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2113252602699644",
+      "posted_at": "Thursday 31 December 2026 at 20:37",
+      "first_scraped_at": "2027-01-01T05:00:02.465690+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "near Downtown San Jose Jan to May 2027 I'm moving, so my spot in a shared bedroom is open at",
+      "group_id": "242765489748374"
     }
   ]
 }

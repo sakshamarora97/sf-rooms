@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T20:06:03.727348",
-  "count": 4651,
+  "updated_at": "2026-12-31T21:06:34.753063",
+  "count": 4652,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -148199,6 +148199,38 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Hi Everyone! I'm looking for a one-bed, one-bath apartment for rent or sublease starting at the end of January. Preferably",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "4484285911882159",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": "2027-05-15",
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "South San Francisco",
+        "Daly City",
+        "San Bruno"
+      ],
+      "area": "The Peninsula",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": false,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "internship",
+      "age": null,
+      "bio": "A graduate student starting an internship in South San Francisco. They are quiet, clean, do not smoke, and enjoy the gym, coffee shops, walks, and reading.",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4484285911882159",
+      "posted_at": "Thursday 31 December 2026 at 20:42",
+      "first_scraped_at": "2027-01-01T05:00:02.465690+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "Neha and I'm starting an internship in South San Francisco and looking for a furnished room from around mid-Jan to",
+      "group_id": "1511607562483357"
     }
   ]
 }
