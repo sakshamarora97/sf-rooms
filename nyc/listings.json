@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-31T21:14:37.765442",
-  "count": 6824,
+  "updated_at": "2026-12-31T22:14:17.360731",
+  "count": 6825,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226540,6 +226540,34 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "Rent Hunters Glen, Plainsboro, NJ Available Now (Female Vegetarian preferred) A private bedroom is available in a 2-bedroom, 1-bathroom apartment",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2329434150954712",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1275,
+      "neighborhood": "Washington Heights",
+      "area": "Manhattan",
+      "available_from": "2027-01-01",
+      "available_until": "2027-05-31",
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Any gender welcome",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2329434150954712",
+      "posted_at": "Thursday 31 December 2026 at 20:51",
+      "first_scraped_at": "2027-01-01T06:07:20.023763+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "Manhattan 560 W 163rd St, New York, NY 10032-5808, United States A private room sublease available in a 4 bed-2",
+      "group_id": "149460102285472"
     }
   ]
 }
