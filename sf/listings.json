@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T11:06:53.210040",
-  "count": 5494,
+  "updated_at": "2027-01-01T12:07:06.427458",
+  "count": 5495,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182841,6 +182841,36 @@
       "first_scraped_at": "2027-01-01T19:00:03.237956+00:00",
       "source_group": "Berkeley Housing",
       "search_snippet": "recently finished my journey in Berkeley and I'll be moving out of this wonderful house end of Feb. So we\u2019re",
+      "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "1464207892146120",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 1400,
+      "neighborhood": "Downtown Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": "2027-07-31",
+      "unit_config": null,
+      "room_type": "shared_room",
+      "is_furnished": true,
+      "roommates_count": 1,
+      "amenities": [
+        "in_unit_laundry"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a female roommate",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1464207892146120",
+      "posted_at": "Friday 1 January 2027 at 12:00",
+      "first_scraped_at": "2027-01-01T20:00:05.924958+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "Hearst $1,400/month with one month free Shared bedroom through July 2027 Hi! I'm looking for a tidy roommate to take",
       "group_id": "558742412692677"
     }
   ]
