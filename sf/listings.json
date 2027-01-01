@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T09:07:00.545320",
-  "count": 5488,
+  "updated_at": "2027-01-01T10:06:09.402911",
+  "count": 5489,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182638,6 +182638,44 @@
       "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (198.1K)",
       "search_snippet": "roommate for a single room for 1.8k in Inner Richmond. All Female Unit. Information about the Unit: Just an 8-minute",
       "group_id": "843764532374203"
+    },
+    {
+      "listing_id": "4485584201752330",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1850,
+      "neighborhood": "Fremont",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": null,
+      "amenities": [
+        "attached_private_bathroom",
+        "walk_in_closet",
+        "pool",
+        "jacuzzi",
+        "gated_community",
+        "patio",
+        "washer_dryer",
+        "dishwasher",
+        "wifi"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Wants a professional female",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4485584201752330",
+      "posted_at": "Friday 1 January 2027 at 03:38",
+      "first_scraped_at": "2027-01-01T18:00:03.394503+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "Available immediately in a prime fremont downtown 1850/month include utilities Spacious Private Furnished Master Bedroom Available for a Professional Female",
+      "group_id": "1511607562483357"
     }
   ]
 }
