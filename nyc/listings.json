@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-31T19:13:39.109895",
-  "count": 6821,
+  "updated_at": "2026-12-31T20:14:06.064010",
+  "count": 6822,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226442,6 +226442,41 @@
       "first_scraped_at": "2027-01-01T02:06:09.264014+00:00",
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Bath Apartment Looking for someone to takeover lease ASAP! Luxury Building in Kips Bay Looking for someone to take over",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2329087274322733",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1700,
+      "neighborhood": "Bushwick",
+      "area": "Brooklyn",
+      "available_from": "2027-01-01",
+      "available_until": "2027-03-31",
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": false,
+      "roommates_count": 1,
+      "amenities": [
+        "in_building_laundry",
+        "secure_package_area",
+        "secured_storage",
+        "gym",
+        "rooftop",
+        "balcony"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2329087274322733",
+      "posted_at": "Thursday 31 December 2026 at 15:21",
+      "first_scraped_at": "2027-01-01T04:06:09.073323+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "New Building Bushwick Ave Located 3 blocks from Gates Ave J Train and a 15 min walk to Myrtle Av",
       "group_id": "149460102285472"
     }
   ]
