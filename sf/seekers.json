@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T06:05:59.839880",
-  "count": 4654,
+  "updated_at": "2027-01-01T07:05:41.097150",
+  "count": 4655,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -148295,6 +148295,42 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "Private Room with Attached Bathroom Santa Clara Sunnyvale Hi everyone! I'm looking for a private bedroom with an attached private",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "2113665792658325",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2000,
+      "unit_type_wanted": [
+        "room",
+        "apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Nob Hill",
+        "Russian Hill",
+        "Mission District",
+        "North Beach",
+        "South Beach",
+        "Mission Bay"
+      ],
+      "area": "San Francisco",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 21,
+      "bio": "A recent Stanford graduate moving to San Francisco to play professional soccer and work on a startup. She is clean and organized, enjoys exploring, sports, reading, and music, and expects to be busy during the season.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2113665792658325",
+      "posted_at": "Friday 1 January 2027 at 05:21",
+      "first_scraped_at": "2027-01-01T15:00:05.376217+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "and moving to SF asap and looking to join an existing lease, sublet, or team up and get an apartment.",
+      "group_id": "242765489748374"
     }
   ]
 }
