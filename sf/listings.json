@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T15:06:05.772162",
-  "count": 5478,
+  "updated_at": "2026-12-31T16:06:22.298324",
+  "count": 5479,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182327,6 +182327,38 @@
       "source_group": "UC Berkeley Off-Campus Housing",
       "search_snippet": "Takeover or Sublet, Just South of Campus (Price Negotiable) I'm taking a break from school, so I'm looking for someone",
       "group_id": "128476910881473"
+    },
+    {
+      "listing_id": "4851359968432338",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 2500,
+      "neighborhood": "North Beach",
+      "area": "San Francisco",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [
+        "private_balcony",
+        "floor_to_ceiling_windows",
+        "washer_dryer"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with a cat",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4851359968432338",
+      "posted_at": "Thursday 31 December 2026 at 13:16",
+      "first_scraped_at": "2027-01-01T00:00:05.135836+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "internet and utilities** Large bedroom with private balcony(9X20 room 5X3 balcony), floor-to-ceiling windows, plenty of sunlight and views of the",
+      "group_id": "2176716625896699"
     }
   ]
 }

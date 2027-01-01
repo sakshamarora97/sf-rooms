@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T15:06:05.772162",
-  "count": 4647,
+  "updated_at": "2026-12-31T16:06:22.298324",
+  "count": 4648,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -148072,6 +148072,37 @@
       "first_scraped_at": "2026-12-31T23:00:02.456580+00:00",
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Simrun, 26F, I recently moved to San Francisco from Boston and am looking for roommates to apply to apartments together",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2113001312724773",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-25",
+      "move_out_date": null,
+      "budget_min": 700,
+      "budget_max": 1100,
+      "unit_type_wanted": [
+        "private room"
+      ],
+      "preferred_neighborhoods": [
+        "San Francisco",
+        "Daly City"
+      ],
+      "area": "San Francisco",
+      "furnished_required": false,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": null,
+      "age": 26,
+      "bio": "She works full-time in administration and describes herself as responsible, easygoing, considerate, and respectful of shared spaces. She enjoys cooking, reading, libraries, movie screenings, creative projects, friends, and volunteering with a nonprofit providing peer support to cancer patients.",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2113001312724773",
+      "posted_at": "Thursday 31 December 2026 at 15:29",
+      "first_scraped_at": "2027-01-01T00:00:05.135836+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "FRANCISCO DALY CITY PENINSULA Hi everyone! Happy New YEAR!!! My name is Josephine, but I go by Joie. I'm 26,",
       "group_id": "242765489748374"
     }
   ]
