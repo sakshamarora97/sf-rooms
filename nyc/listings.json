@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T09:11:48.570082",
-  "count": 6838,
+  "updated_at": "2027-01-01T10:11:15.270001",
+  "count": 6840,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226974,6 +226974,64 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "Apartment available FOR 4-MONTH with furniture.Small familie will be given priority. Rent\u2013 STARTING 2027 March 1st to until June 30,",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "2330105447554249",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": null,
+      "neighborhood": "Williamsburg",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2330105447554249",
+      "posted_at": "Friday 1 January 2027 at 09:15",
+      "first_scraped_at": "2027-01-01T18:06:14.832000+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "floor 2 bed near Bedford L, South 1st St Available ASAP, Jan 1 looking for a start Jan 1-5 $220/night",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2330059610892166",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1187,
+      "neighborhood": "Prospect Lefferts Gardens",
+      "area": "Brooklyn",
+      "available_from": null,
+      "available_until": "2027-09-01",
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 4,
+      "amenities": [
+        "air_conditioning"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "All genders and sexualities welcome; pets OK, no cats",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2330059610892166",
+      "posted_at": "Friday 1 January 2027 at 08:21",
+      "first_scraped_at": "2027-01-01T18:06:14.832000+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "near Prospect Park Rent: $1187 Move date: available now through September 1st, lease renewal available Neighborhood: Parkside Ave, Prospect Lefferts",
+      "group_id": "149460102285472"
     }
   ]
 }
