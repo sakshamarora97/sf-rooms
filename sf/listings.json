@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2026-12-31T22:07:15.119062",
-  "count": 5483,
+  "updated_at": "2027-01-01T06:05:59.839880",
+  "count": 5484,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -182484,6 +182484,34 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "BURLINGAME, CA Looking for someone to sublet a 1-bedroom, 1-bathroom unit in a 2-bedroom, 2-bathroom apartment in Burlingame, California. Rent:",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "1463895808843995",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 800,
+      "neighborhood": "Berkeley",
+      "area": "East Bay",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1463895808843995",
+      "posted_at": "Friday 1 January 2027 at 05:40",
+      "first_scraped_at": "2027-01-01T14:00:02.405535+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "$800/MONTH UTILITIES INCLUDED Available immediately! Room in a clean, quiet, and comfortable one-bedroom apartment. Conveniently located near UC Berkeley campus.",
+      "group_id": "558742412692677"
     }
   ]
 }
