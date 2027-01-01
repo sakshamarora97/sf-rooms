@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T07:10:39.986594",
-  "count": 6832,
+  "updated_at": "2027-01-01T08:08:59.155617",
+  "count": 6834,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226784,6 +226784,69 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "2-BEDROOM APARTMENT IN ALBANY? THIS ONE IS WORTH A LOOK! Check out 152 Manning Boulevard, Apt 4! Enjoy comfortable living",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29527545760248229",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 1517,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-01-04",
+      "available_until": "2027-01-31",
+      "unit_config": "2B2B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "free_shuttle"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": "The Beacon",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29527545760248229",
+      "posted_at": "Friday 1 January 2027 at 07:55",
+      "first_scraped_at": "2027-01-01T16:04:53.912856+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "at The Beacon for $350/week Update: Bedroom Sublease for 1 month Jan 4, 2027 to Jan 31, 2027 Available at",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "29527442256925246",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 765,
+      "neighborhood": "Jersey City",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": "5B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 4,
+      "amenities": [
+        "in_unit_laundry",
+        "central_ac",
+        "central_heating",
+        "street_parking"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": null,
+      "prefs_notes": "Lives with women; wants women",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29527442256925246",
+      "posted_at": "Friday 1 January 2027 at 07:44",
+      "first_scraped_at": "2027-01-01T16:04:53.912856+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Hello! My roommates and I are looking for someone to take one of the rooms in our house. Room for",
+      "group_id": "765841576845364"
     }
   ]
 }

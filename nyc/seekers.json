@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T07:10:39.986594",
-  "count": 2193,
+  "updated_at": "2027-01-01T08:08:59.155617",
+  "count": 2195,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -68729,6 +68729,64 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "FRIENDLY FEMALE ROOMMATE NEEDED 1 female roommate needed Preferably anti ai socialist MUST BE QUEER FRIENDLY i have found multiple",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2329954700902657",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": "2027-01-11",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Upper West Side"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Wants to share with one girl; has a cat",
+      "reason": null,
+      "age": null,
+      "bio": "The seeker is looking for a room to sublet and describes a well-kept apartment preference. They are bringing a Ragdoll cat.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2329954700902657",
+      "posted_at": "Friday 1 January 2027 at 06:27",
+      "first_scraped_at": "2027-01-01T16:04:53.912856+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "room to sublet in a beautiful, well-kept apartment on the Upper West Side, near Lincoln Center, for a January 11",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1062359346234741",
+      "post_type": "seeker",
+      "duration_type": null,
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": 2700,
+      "unit_type_wanted": [
+        "studio"
+      ],
+      "preferred_neighborhoods": null,
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": null,
+      "reason": "new_job",
+      "age": 23,
+      "bio": "Recently relocated to the city for work and has the necessary rental documents available.",
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1062359346234741",
+      "posted_at": "Friday 1 January 2027 at 07:08",
+      "first_scraped_at": "2027-01-01T16:04:53.912856+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "name is Gefen, I\u2019m 23, and I\u2019m looking for a studio apartment in NYC with a budget of up to",
+      "group_id": "312692887868061"
     }
   ]
 }
