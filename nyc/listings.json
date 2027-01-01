@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2026-12-31T16:14:20.987047",
-  "count": 6818,
+  "updated_at": "2026-12-31T17:14:07.544364",
+  "count": 6819,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226343,6 +226343,39 @@
       "source_group": "New York City Apartments & Rooms For Rent",
       "search_snippet": "the sublet didn\u2019t go through! Looking for a roommate- I work sometimes in office and some days at home, this",
       "group_id": "312692887868061"
+    },
+    {
+      "listing_id": "29520236194312519",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1300,
+      "neighborhood": "Newport",
+      "area": "Jersey City & Hoboken",
+      "available_from": "2027-03-01",
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "PATH",
+        "waterfront",
+        "mall",
+        "grocery_stores"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": "Parkside West",
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29520236194312519",
+      "posted_at": "Thursday 31 December 2026 at 17:06",
+      "first_scraped_at": "2027-01-01T01:06:33.396826+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "Rent Newport, Jersey City $1,300/month One room left! Looking for a clean, respectful roommate to share a 2-bed, 1-bath apartment",
+      "group_id": "765841576845364"
     }
   ]
 }
