@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T06:10:47.739177",
-  "count": 6830,
+  "updated_at": "2027-01-01T07:10:39.986594",
+  "count": 6832,
   "posts": [
     {
       "listing_id": "2893874110978854",
@@ -226725,6 +226725,65 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "Sublet Dec 13 Jan 25 Near PATH, 10 min to West Village I'm subletting my room while I'm in Korea",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "2329947080903419",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Upper East Side",
+      "area": "Manhattan",
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "3B",
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 2,
+      "amenities": [],
+      "utilities_included": null,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": "female_only",
+      "pets_policy": "not_allowed",
+      "prefs_notes": "Female only; pets not allowed",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2329947080903419",
+      "posted_at": "Friday 1 January 2027 at 06:19",
+      "first_scraped_at": "2027-01-01T15:05:45.750502+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "my room on the UES, located at 68th Street 1st Avenue. Available now Female only The apartment has 3 sunny",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "1062264106244265",
+      "post_type": "listing",
+      "listing_type": "entire_unit",
+      "duration_type": null,
+      "rent": null,
+      "neighborhood": "Albany",
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": "2B1B",
+      "room_type": "entire_unit",
+      "is_furnished": null,
+      "roommates_count": null,
+      "amenities": [
+        "built_in_cabinets",
+        "bedroom_storage"
+      ],
+      "utilities_included": null,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": null,
+      "post_url": "https://www.facebook.com/groups/312692887868061/posts/1062264106244265",
+      "posted_at": "Friday 1 January 2027 at 05:16",
+      "first_scraped_at": "2027-01-01T15:05:45.750502+00:00",
+      "source_group": "New York City Apartments & Rooms For Rent",
+      "search_snippet": "2-BEDROOM APARTMENT IN ALBANY? THIS ONE IS WORTH A LOOK! Check out 152 Manning Boulevard, Apt 4! Enjoy comfortable living",
+      "group_id": "312692887868061"
     }
   ]
 }
