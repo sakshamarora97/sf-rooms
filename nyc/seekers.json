@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T19:15:45.257548",
-  "count": 2205,
+  "updated_at": "2027-01-01T20:15:35.498301",
+  "count": 2207,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -69107,6 +69107,67 @@
       "first_scraped_at": "2027-01-02T03:07:15.087424+00:00",
       "source_group": "Jersey City Roommates",
       "search_snippet": "to connect. Is the Terrace Ave room still available? Could you share the exact address, total rent for the place",
+      "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2330508997513894",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": "2027-02-01",
+      "move_out_date": "2027-03-01",
+      "budget_min": null,
+      "budget_max": 1000,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [],
+      "area": null,
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Has a cat",
+      "reason": "student",
+      "age": 26,
+      "bio": "The seeker is looking for a room, preferably under $1,000 per month, and plans to attend college. They are flexible about the move date and have an 11-year-old cat.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2330508997513894",
+      "posted_at": "Friday 1 January 2027 at 19:35",
+      "first_scraped_at": "2027-01-02T04:07:35.870688+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "and Looking for a room preferably under $1000/mo. Open to any area in the city, but wanna be near the",
+      "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29532246463111492",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-03-01",
+      "move_out_date": null,
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "private room",
+        "roommate to team up for apartment"
+      ],
+      "preferred_neighborhoods": [
+        "Newport",
+        "Hoboken",
+        "Exchange Place"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Male; prefers a working professional vegetarian roommate",
+      "reason": null,
+      "age": null,
+      "bio": "He is a working professional who describes himself as clean and respectful of shared space.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29532246463111492",
+      "posted_at": "Friday 1 January 2027 at 19:31",
+      "first_scraped_at": "2027-01-02T04:07:35.870688+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "a male working professional looking for either of these in Newport, Hoboken, Grove Street or Exchange Place: 1. A private",
       "group_id": "765841576845364"
     }
   ]
