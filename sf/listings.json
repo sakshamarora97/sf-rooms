@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T17:07:21.283481",
-  "count": 5503,
+  "updated_at": "2027-01-01T18:07:13.881880",
+  "count": 5504,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -183130,6 +183130,37 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "on college really nice and quite area. Asking 1500 but flexible. Basically your own bathroom. Males only. Pm for info",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "2114170202607884",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "short_term",
+      "rent": 250,
+      "neighborhood": null,
+      "area": null,
+      "available_from": null,
+      "available_until": null,
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 1,
+      "amenities": [
+        "balcony",
+        "wifi"
+      ],
+      "utilities_included": true,
+      "pets_allowed": true,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Pets friendly",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2114170202607884",
+      "posted_at": "Friday 1 January 2027 at 18:01",
+      "first_scraped_at": "2027-01-02T02:00:06.363889+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Co Living Opportunity, with Income I have a room in a South Austin Apartment, that I'm considering opening to the",
+      "group_id": "242765489748374"
     }
   ]
 }
