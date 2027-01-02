@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T18:07:13.881880",
-  "count": 4663,
+  "updated_at": "2027-01-01T19:07:09.972582",
+  "count": 4664,
   "posts": [
     {
       "listing_id": "4601846940050310",
@@ -148587,6 +148587,35 @@
       "source_group": "Berkeley Housing",
       "search_snippet": "Oakland/Berkeley Budget: $2200-2700 Location: North Oakland, Rockridge, Shafter, Temescal, Fairview Park, Bushrod, Piedmont Ave North Berkeley, Northbrae, Westbrae, Elmwood Property",
       "group_id": "558742412692677"
+    },
+    {
+      "listing_id": "4852945211607147",
+      "post_type": "seeker",
+      "duration_type": "short_term",
+      "move_in_date": null,
+      "move_out_date": "2027-02-15",
+      "budget_min": null,
+      "budget_max": null,
+      "unit_type_wanted": [
+        "1bed apartment",
+        "private bedroom and bathroom"
+      ],
+      "preferred_neighborhoods": [],
+      "area": "San Francisco",
+      "furnished_required": true,
+      "group_size": 1,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Wants a female roommate",
+      "reason": "other",
+      "age": 25,
+      "bio": "She is currently living in San Francisco and works in strategy and operations at a startup. Her mother is visiting until January 19.",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4852945211607147",
+      "posted_at": "Friday 1 January 2027 at 17:25",
+      "first_scraped_at": "2027-01-02T03:00:02.782520+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "January sublet in SF! Hi everyone!! I'm Parnika, 25, currently living in SF and working in strategy and operations at",
+      "group_id": "2176716625896699"
     }
   ]
 }

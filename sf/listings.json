@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T18:07:13.881880",
-  "count": 5504,
+  "updated_at": "2027-01-01T19:07:09.972582",
+  "count": 5506,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -183161,6 +183161,68 @@
       "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
       "search_snippet": "Co Living Opportunity, with Income I have a room in a South Austin Apartment, that I'm considering opening to the",
       "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "2114174975940740",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "long_term",
+      "rent": 1950,
+      "neighborhood": "Lower Pacific Heights",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": "2028-01-31",
+      "unit_config": "4B3B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "in_unit_laundry",
+        "storage",
+        "backyard"
+      ],
+      "utilities_included": false,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 guys; wants a guy; ages 24\u201327",
+      "post_url": "https://www.facebook.com/groups/242765489748374/posts/2114174975940740",
+      "posted_at": "Friday 1 January 2027 at 18:09",
+      "first_scraped_at": "2027-01-02T03:00:02.782520+00:00",
+      "source_group": "San Francisco SF- Housing, Roommate, Sublet, Room Rent (86.2K)",
+      "search_snippet": "Bath in Lower Pac, near NoPa $1,950/month February 1, 2027 Hey everyone! We\u2019re looking for someone to join us in",
+      "group_id": "242765489748374"
+    },
+    {
+      "listing_id": "1464543038779272",
+      "post_type": "listing",
+      "listing_type": "sublease",
+      "duration_type": "short_term",
+      "rent": 2200,
+      "neighborhood": "South Berkeley",
+      "area": "East Bay",
+      "available_from": "2027-06-01",
+      "available_until": "2027-07-31",
+      "unit_config": null,
+      "room_type": "private_room",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "balcony"
+      ],
+      "utilities_included": false,
+      "pets_allowed": false,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Pets not allowed",
+      "post_url": "https://www.facebook.com/groups/berkeleyhousing/posts/1464543038779272",
+      "posted_at": "Friday 1 January 2027 at 18:54",
+      "first_scraped_at": "2027-01-02T03:00:02.782520+00:00",
+      "source_group": "Berkeley Housing",
+      "search_snippet": "1 to July 31 [South side, Berkeley] Location: 2541 Regent Street Rent: $2200/month electricity and Gas. Water and Garbage collection",
+      "group_id": "558742412692677"
     }
   ]
 }
