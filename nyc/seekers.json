@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T21:24:33.803772",
-  "count": 2207,
+  "updated_at": "2027-01-01T22:16:33.033785",
+  "count": 2208,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -69169,6 +69169,36 @@
       "source_group": "Jersey City Roommates",
       "search_snippet": "a male working professional looking for either of these in Newport, Hoboken, Grove Street or Exchange Place: 1. A private",
       "group_id": "765841576845364"
+    },
+    {
+      "listing_id": "2330582410839886",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": "2027-01-15",
+      "move_out_date": null,
+      "budget_min": 2000,
+      "budget_max": 2500,
+      "unit_type_wanted": [
+        "room"
+      ],
+      "preferred_neighborhoods": [
+        "Midtown"
+      ],
+      "area": "Manhattan",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": true,
+      "seeker_pets": true,
+      "prefs_notes": "Two roommates; has cats",
+      "reason": "relocation",
+      "age": null,
+      "bio": "Two roommates are relocating from Virginia and Boston, with one working from home in construction and the other in tech sales. They enjoy dining out, fitness, live music, art, volleyball, thrifting, and socializing.",
+      "post_url": "https://www.facebook.com/groups/I9150/posts/2330582410839886",
+      "posted_at": "Friday 1 January 2027 at 21:21",
+      "first_scraped_at": "2027-01-02T06:07:54.424856+00:00",
+      "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
+      "search_snippet": "for a long-term lease in Manhattan, mid-late January move in! Budget: $2-2.5K Area: midtown and below Amenities: pet friendly, laundry,",
+      "group_id": "149460102285472"
     }
   ]
 }
