@@ -1,7 +1,7 @@
 {
   "group_name": "SF Bay Area Housing Groups",
-  "updated_at": "2027-01-01T21:15:30.191721",
-  "count": 5513,
+  "updated_at": "2027-01-01T22:07:49.508275",
+  "count": 5515,
   "posts": [
     {
       "listing_id": "4601709123397425",
@@ -183414,6 +183414,45 @@
       "group_id": "1511607562483357"
     },
     {
+      "listing_id": "4486497138327703",
+      "post_type": "listing",
+      "listing_type": "room_rental",
+      "duration_type": "long_term",
+      "rent": 1925,
+      "neighborhood": "Foster City",
+      "area": "The Peninsula",
+      "available_from": "2027-01-14",
+      "available_until": null,
+      "unit_config": "4B2B",
+      "room_type": "private_room",
+      "is_furnished": true,
+      "roommates_count": 3,
+      "amenities": [
+        "pool",
+        "backyard",
+        "outdoor_seating",
+        "bbq",
+        "in_unit_laundry",
+        "wifi",
+        "air_conditioning",
+        "heating",
+        "garage",
+        "driveway"
+      ],
+      "utilities_included": true,
+      "pets_allowed": null,
+      "building_name": null,
+      "gender_restriction": null,
+      "pets_policy": null,
+      "prefs_notes": "Lives with 3 guys; wants someone clean, respectful, easygoing, ideally a friend",
+      "post_url": "https://www.facebook.com/groups/1511607562483357/posts/4486497138327703",
+      "posted_at": "Friday 1 January 2027 at 20:10",
+      "first_scraped_at": "2027-01-02T05:00:02.723306+00:00",
+      "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
+      "search_snippet": "Bedroom in Foster City Pool, Backyard, Utilities Included January Move-In Hey everyone! We\u2019re three guys in our 20s working in",
+      "group_id": "1511607562483357"
+    },
+    {
       "listing_id": "4486677761642974",
       "post_type": "listing",
       "listing_type": "room_rental",
@@ -183440,6 +183479,44 @@
       "source_group": "Bay Area Housing, Rooms, Apartments, Sublets & Roommates",
       "search_snippet": "bedroom with private toilet shared bath is available for one professional on a 6 months 1 year term lease in",
       "group_id": "1511607562483357"
+    },
+    {
+      "listing_id": "4853074624927539",
+      "post_type": "listing",
+      "listing_type": "lease_takeover",
+      "duration_type": "long_term",
+      "rent": 3475,
+      "neighborhood": "SoMa",
+      "area": "San Francisco",
+      "available_from": "2027-02-01",
+      "available_until": null,
+      "unit_config": "studio",
+      "room_type": "studio",
+      "is_furnished": null,
+      "roommates_count": 0,
+      "amenities": [
+        "in_unit_laundry",
+        "dishwasher",
+        "gym",
+        "rooftop",
+        "coworking_space",
+        "concierge",
+        "security",
+        "package_lockers",
+        "parking"
+      ],
+      "utilities_included": null,
+      "pets_allowed": true,
+      "building_name": "MOSO",
+      "gender_restriction": null,
+      "pets_policy": "allowed",
+      "prefs_notes": "Pets OK",
+      "post_url": "https://www.facebook.com/groups/2176716625896699/posts/4853074624927539",
+      "posted_at": "Friday 1 January 2027 at 19:59",
+      "first_scraped_at": "2027-01-02T06:00:03.916663+00:00",
+      "source_group": "San Francisco Housing, Rooms, Apartments, Sublets (90.4K)",
+      "search_snippet": "in SOMA, San Francisco MOSO Lease Takeover Beautiful studio apartment available at MOSO Apartments, located at Folsom 5th Street in",
+      "group_id": "2176716625896699"
     }
   ]
 }
