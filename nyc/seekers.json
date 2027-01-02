@@ -1,7 +1,7 @@
 {
   "group_name": "NYC Metro Housing Groups",
-  "updated_at": "2027-01-01T16:20:22.214761",
-  "count": 2201,
+  "updated_at": "2027-01-01T17:14:21.601904",
+  "count": 2202,
   "posts": [
     {
       "listing_id": "2893851017647830",
@@ -68985,6 +68985,38 @@
       "source_group": "NYC Rooms for Rent roommates, rooms, apartments + sublets",
       "search_snippet": "name is Matt. I\u2019m a 28-year-old represented screenwriter/filmmaker who just moved out to NYC. I love movies (obviously) and am",
       "group_id": "149460102285472"
+    },
+    {
+      "listing_id": "29531270419875763",
+      "post_type": "seeker",
+      "duration_type": "long_term",
+      "move_in_date": null,
+      "move_out_date": null,
+      "budget_min": 1000,
+      "budget_max": 1500,
+      "unit_type_wanted": [
+        "private room",
+        "2B1B"
+      ],
+      "preferred_neighborhoods": [
+        "Jersey City",
+        "Hoboken"
+      ],
+      "area": "Jersey City & Hoboken",
+      "furnished_required": null,
+      "group_size": 2,
+      "has_pets": null,
+      "seeker_pets": null,
+      "prefs_notes": "Female; wants a female-only household; two girls",
+      "reason": null,
+      "age": null,
+      "bio": "A female working professional commuting to Manhattan is seeking long-term housing. She and her female roommate are clean, quiet, respectful of shared spaces, and reliable with rent.",
+      "post_url": "https://www.facebook.com/groups/765841576845364/posts/29531270419875763",
+      "posted_at": "Friday 1 January 2027 at 16:56",
+      "first_scraped_at": "2027-01-02T01:07:26.554652+00:00",
+      "source_group": "Jersey City Roommates",
+      "search_snippet": "for a private room or a 2B1B in New Jersey I'm a female working professional commuting to the Upper East",
+      "group_id": "765841576845364"
     }
   ]
 }
